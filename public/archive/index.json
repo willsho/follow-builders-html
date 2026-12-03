@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-02T03:04:46.128Z",
+  "updatedAt": "2026-12-03T07:50:29.769Z",
   "days": [
+    {
+      "date": "2026-12-03",
+      "path": "archive/2026-12-03.json",
+      "counts": {
+        "x": 26,
+        "podcast": 1,
+        "blog": 0
+      }
+    },
     {
       "date": "2026-12-02",
       "path": "archive/2026-12-02.json",
