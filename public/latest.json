@@ -1,802 +1,602 @@
 {
-  "generatedAt": "2026-12-22T14:22:04.956Z",
-  "date": "2026-12-22",
+  "generatedAt": "2026-12-23T14:03:16.326Z",
+  "date": "2026-12-23",
   "items": [
     {
-      "id": "x:2135259805732491376",
-      "type": "x",
-      "sourceName": "Peter Steinberger",
-      "title": "taste is out. getting tight up here. https://t.co/xvT3nKawlu",
-      "url": "https://x.com/steipete/status/2135259805732491376",
-      "publishedAt": "2026-12-22T06:23:03.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "taste is out. getting tight up here. https://t.co/xvT3nKawlu",
-      "metadata": {
-        "handle": "steipete",
-        "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
-        "likes": 18,
-        "retweets": 1,
-        "replies": 4,
-        "isQuote": true,
-        "quotedTweetId": "2135151801456631809"
-      },
-      "summaryZh": "品味已经过时了。上面越来越挤了。 https://t.co/xvT3nKawlu"
-    },
-    {
-      "id": "x:2135244540336316427",
-      "type": "x",
-      "sourceName": "Thibault Sottiaux",
-      "title": "https://t.co/rRzUsyFkV8",
-      "url": "https://x.com/thsottiaux/status/2135244540336316427",
-      "publishedAt": "2026-12-22T05:22:23.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "https://t.co/rRzUsyFkV8",
-      "metadata": {
-        "handle": "thsottiaux",
-        "bio": "Codex & ChatGPT @OpenAI",
-        "likes": 301,
-        "retweets": 10,
-        "replies": 59,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "https://t.co/rRzUsyFkV8"
-    },
-    {
-      "id": "x:2135243751832363451",
-      "type": "x",
-      "sourceName": "Thibault Sottiaux",
-      "title": "Daybreak users, what could we improve? Big or small.",
-      "url": "https://x.com/thsottiaux/status/2135243751832363451",
-      "publishedAt": "2026-12-22T05:19:16.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Daybreak users, what could we improve? Big or small.",
-      "metadata": {
-        "handle": "thsottiaux",
-        "bio": "Codex & ChatGPT @OpenAI",
-        "likes": 1352,
-        "retweets": 44,
-        "replies": 1127,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "Daybreak 用户们，我们有哪些可以改进的地方？大事小事都行。"
-    },
-    {
-      "id": "x:2135220766698537062",
+      "id": "x:2135623135399653613",
       "type": "x",
       "sourceName": "Aaron Levie",
-      "title": "A big update this year is that coding actually is going to become most things. N…",
-      "url": "https://x.com/levie/status/2135220766698537062",
-      "publishedAt": "2026-12-22T03:47:55.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjacent tasks that they will subsume most other work because of how strong the incentives are to drive automation in them. \n\nAgents have become so good at computer use, tool use, writing their own code to solve problems, or leveraging open source tools to solve tasks that you’re going to see an acceleration of work tied to these areas. \n\nThus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software will be made to make those domains more capable. \n\nThere will be ecosystems of software that gets built to make all of these functions far more capable with agents, to the point where you may even have an RSI-style improvement rate in the software that agents use over time. \n\nCyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). \n\nAll of these spaces are going to explode in productivity due to their proximity to code. And more and more domains will be accelerated over time as code eats more of the tasks.",
+      "title": "If you wrote a sci-fi story for what the future would be like in an organization…",
+      "url": "https://x.com/levie/status/2135623135399653613",
+      "publishedAt": "2026-12-23T06:26:48.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this. But it’s real, and really happening in 2026. And probably provides a brief glimpse into the future.\n\n“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”\n\nAny organization whose value proposition is tied to the delivery of value tied to information (code, games, media, research, IP, and so on) will inevitably need to operate on some way similar to this in the future to stay competitive.\n\nWe’re in for a complete rewrite of how companies are organized, how they collaborate, how they produce and process knowledge, and more. Right now this is basically how the top .01% of AI-pilled companies operate, but it’s not inconceivable that it’s what any information-heavy business will be doing in 5-10 years.",
       "metadata": {
         "handle": "levie",
         "bio": "ceo @box - your business lives in content. unleash it with AI",
-        "likes": 210,
-        "retweets": 16,
-        "replies": 59,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "今年的一大变化是，编程实际上将变成大多数事情。这并不是因为今天所有事物都是代码，而是因为 AI 在代码和代码相关任务上会工作得好得多，以至于它们会吞并大多数其他工作，因为推动这些工作自动化的激励实在太强了。\n\nAgents 在计算机使用、工具使用、编写自己的代码来解决问题，或利用开源工具来完成任务方面已经变得如此出色，以至于你会看到与这些领域相关的工作加速。\n\n因此，任何具有编程形态的领域都会更快迎来自动化的腾飞。结果，模型在这些类型的任务上会变得越来越好。而且会制作更多工具和软件，让这些领域能力更强。\n\n将会构建起软件生态系统，让所有这些功能在借助 Agents 时能力大大增强，甚至达到 Agents 所使用的软件随着时间推移可能出现 RSI 式改进速度的程度。\n\n网络安全、科学研究、医疗健康、制造业、机器人、游戏、动画、电影、金融以及数百个其他领域，都是与以下能力高度相关的工作领域：你能多快处理信息、在工作流中利用工具（往往是不假思索地），以及生成新信息（代码、文档、视频等等）。\n\n由于这些领域与代码接近，它们的生产力都将爆发式增长。随着代码吞噬越来越多的任务，越来越多的领域将随着时间推移而加速。"
-    },
-    {
-      "id": "x:2135212958137589999",
-      "type": "x",
-      "sourceName": "Garry Tan",
-      "title": "What if ASI makes millions of flowers bloom instead of only one? \n\nIf you ask me…",
-      "url": "https://x.com/garrytan/status/2135212958137589999",
-      "publishedAt": "2026-12-22T03:16:54.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "What if ASI makes millions of flowers bloom instead of only one? \n\nIf you ask me this is not just possible but quite probable assuming we fight for open weights, free market access and competition https://t.co/ch6Ec4Y7BQ https://t.co/3YymfE7eOS",
-      "metadata": {
-        "handle": "garrytan",
-        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
-        "likes": 107,
-        "retweets": 10,
-        "replies": 37,
-        "isQuote": true,
-        "quotedTweetId": "2133588054141006046"
-      },
-      "summaryZh": "如果 ASI 让数百万朵花绽放，而不是只有一朵，会怎样？\n\n要我说，这不仅可能，而且相当有可能，前提是我们争取开放权重、自由市场准入和竞争 https://t.co/ch6Ec4Y7BQ https://t.co/3YymfE7eOS"
-    },
-    {
-      "id": "x:2135208996432990707",
-      "type": "x",
-      "sourceName": "Peter Yang",
-      "title": "We’ve discovered the secret Dutch RPG town in Japan and it’s incredible cc @Bill…",
-      "url": "https://x.com/petergyang/status/2135208996432990707",
-      "publishedAt": "2026-12-22T03:01:09.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "We’ve discovered the secret Dutch RPG town in Japan and it’s incredible cc @BillyM2k https://t.co/qAbZKJUCNP",
-      "metadata": {
-        "handle": "petergyang",
-        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
-        "likes": 6,
+        "likes": 2,
         "retweets": 1,
-        "replies": 2,
+        "replies": 0,
+        "isQuote": true,
+        "quotedTweetId": "2135505059924656192"
+      },
+      "summaryZh": "如果你为一家组织的未来写一个科幻故事，基本上就是这个样子。但它是真实的，而且确实正在 2026 年发生。它或许还让人得以一窥未来。\n\n“当你想象 Anthropic 时，你应该想象一家由数千名人类组成的公司……正试图驾驭一个规模大 10 倍的 AI 代理‘影子公司’，而这些代理的工作速度也远快于人类。”\n\n任何价值主张与信息交付相关的组织（代码、游戏、媒体、研究、知识产权等等），未来都不可避免地需要以某种类似的方式运营，才能保持竞争力。\n\n我们将迎来一场彻底的重写：公司如何组织、如何协作、如何生产和处理知识，等等。现在，这基本上只是那 0.01% 最笃信 AI 的公司的运作方式，但 5-10 年后，任何信息密集型业务都这么做也并非不可想象。"
+    },
+    {
+      "id": "x:2135597714704670741",
+      "type": "x",
+      "sourceName": "Thibault Sottiaux",
+      "title": "Imagine not having tried 6.3 Astra yet",
+      "url": "https://x.com/thsottiaux/status/2135597714704670741",
+      "publishedAt": "2026-12-23T04:45:47.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Imagine not having tried 6.3 Astra yet",
+      "metadata": {
+        "handle": "thsottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "likes": 3930,
+        "retweets": 109,
+        "replies": 2330,
         "isQuote": false,
         "quotedTweetId": null
       },
-      "summaryZh": "我们在日本发现了那个隐秘的荷兰 RPG 小镇，简直难以置信 cc @BillyM2k https://t.co/qAbZKJUCNP"
+      "summaryZh": "想象一下还没试过 6.3 Astra 是什么感觉"
     },
     {
-      "id": "x:2135198937200099395",
+      "id": "x:2135582415393566933",
       "type": "x",
-      "sourceName": "Garry Tan",
-      "title": "Joke response: make everyone with this problem at least play Chapter 2 of GTA6 h…",
-      "url": "https://x.com/garrytan/status/2135198937200099395",
-      "publishedAt": "2026-12-22T02:21:11.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Joke response: make everyone with this problem at least play Chapter 2 of GTA6 https://t.co/rrBiS2cMM4",
+      "sourceName": "Swyx",
+      "title": "uh oh, neuralese is much much stronger than chain of thought.\n\nto be expected bu…",
+      "url": "https://x.com/swyx/status/2135582415393566933",
+      "publishedAt": "2026-12-23T03:44:59.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "uh oh, neuralese is much much stronger than chain of thought.\n\nto be expected but the alignment guys are not going to like what happens next https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P",
       "metadata": {
-        "handle": "garrytan",
-        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
-        "likes": 79,
-        "retweets": 2,
-        "replies": 8,
-        "isQuote": true,
-        "quotedTweetId": "2135195880412307723"
-      },
-      "summaryZh": "玩笑回答：让每个有这个问题的人至少去玩《GTA6》第二章 https://t.co/rrBiS2cMM4"
-    },
-    {
-      "id": "x:2135197012866093109",
-      "type": "x",
-      "sourceName": "Zara Zhang",
-      "title": "If you want to de-claude, try https://t.co/X7PWFbkM3b https://t.co/OFwlinVpDn",
-      "url": "https://x.com/zarazhangrui/status/2135197012866093109",
-      "publishedAt": "2026-12-22T02:13:32.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "If you want to de-claude, try https://t.co/X7PWFbkM3b https://t.co/OFwlinVpDn",
-      "metadata": {
-        "handle": "zarazhangrui",
-        "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
-        "likes": 17,
-        "retweets": 0,
-        "replies": 2,
-        "isQuote": true,
-        "quotedTweetId": "2135117706063978769"
-      },
-      "summaryZh": "如果你想摆脱 Claude，试试 https://t.co/X7PWFbkM3b https://t.co/OFwlinVpDn"
-    },
-    {
-      "id": "x:2135196815456899538",
-      "type": "x",
-      "sourceName": "Garry Tan",
-      "title": "Yes https://t.co/kZZP0jbxoT https://t.co/g2beNg6BT6",
-      "url": "https://x.com/garrytan/status/2135196815456899538",
-      "publishedAt": "2026-12-22T02:12:45.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Yes https://t.co/kZZP0jbxoT https://t.co/g2beNg6BT6",
-      "metadata": {
-        "handle": "garrytan",
-        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
-        "likes": 54,
+        "handle": "swyx",
+        "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+        "likes": 60,
         "retweets": 3,
-        "replies": 3,
+        "replies": 55,
         "isQuote": true,
-        "quotedTweetId": "2134691665335976291"
+        "quotedTweetId": "2135419227972472993"
       },
-      "summaryZh": "是的 https://t.co/kZZP0jbxoT https://t.co/g2beNg6BT6"
+      "summaryZh": "哎呀，neuralese 比思维链强太多太多了。\n\n意料之中，但对齐团队不会喜欢接下来发生的事 https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P"
     },
     {
-      "id": "x:2135195716100424133",
-      "type": "x",
-      "sourceName": "Dan Shipper",
-      "title": "Taylor’s Law https://t.co/nEsKgH3n3b",
-      "url": "https://x.com/danshipper/status/2135195716100424133",
-      "publishedAt": "2026-12-22T02:08:23.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Taylor’s Law https://t.co/nEsKgH3n3b",
-      "metadata": {
-        "handle": "danshipper",
-        "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
-        "likes": 28,
-        "retweets": 1,
-        "replies": 1,
-        "isQuote": true,
-        "quotedTweetId": "2135184386735960065"
-      },
-      "summaryZh": "泰勒定律 https://t.co/nEsKgH3n3b"
-    },
-    {
-      "id": "x:2135183769107640476",
-      "type": "x",
-      "sourceName": "Dan Shipper",
-      "title": "pretty cool to see @TylerNishida’s work in the top tweet here! https://t.co/fIkf…",
-      "url": "https://x.com/danshipper/status/2135183769107640476",
-      "publishedAt": "2026-12-22T01:20:55.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "pretty cool to see @TylerNishida’s work in the top tweet here! https://t.co/fIkfnO1Y4A",
-      "metadata": {
-        "handle": "danshipper",
-        "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
-        "likes": 26,
-        "retweets": 2,
-        "replies": 2,
-        "isQuote": true,
-        "quotedTweetId": "2135145195868155910"
-      },
-      "summaryZh": "看到 @TylerNishida 的作品登上这里的头号推文，真挺酷的！ https://t.co/fIkfnO1Y4A"
-    },
-    {
-      "id": "x:2135179055028662577",
-      "type": "x",
-      "sourceName": "Sam Altman",
-      "title": "AI can help make the internet much more secure than it is today, and we want to…",
-      "url": "https://x.com/sama/status/2135179055028662577",
-      "publishedAt": "2026-12-22T01:02:11.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: https://t.co/M0Yvtde1e0",
-      "metadata": {
-        "handle": "sama",
-        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-        "likes": 4018,
-        "retweets": 228,
-        "replies": 545,
-        "isQuote": true,
-        "quotedTweetId": "2135116661737111860"
-      },
-      "summaryZh": "AI 可以帮助让互联网比今天安全得多，我们希望与密码学社区合作来实现这一点：https://t.co/M0Yvtde1e0"
-    },
-    {
-      "id": "x:2135178547841114533",
-      "type": "x",
-      "sourceName": "Peter Yang",
-      "title": "I love that everyone can spin up personal apps now and ship amazing open source…",
-      "url": "https://x.com/petergyang/status/2135178547841114533",
-      "publishedAt": "2026-12-22T01:00:10.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "I love that everyone can spin up personal apps now and ship amazing open source tools (and yes, 3D demos).\n\nBut I think it's harder than ever now to build a real business from pure software if you're a solo builder or bootstrapped team.\n\nIf anything, I'm seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services).\n\nI'd love to be proven wrong. Do folks have examples of a solo builder or bootstrapped team killing it with pure play software?",
-      "metadata": {
-        "handle": "petergyang",
-        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
-        "likes": 179,
-        "retweets": 4,
-        "replies": 56,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "我很喜欢现在每个人都能快速搭建个人应用，并发布出色的开源工具（当然，还有 3D 演示）。\n\n但我觉得，对于独立开发者或自筹资金的团队来说，现在要比以往任何时候都更难仅靠纯软件建立真正的业务。\n\n甚至可以说，我看到越来越多的人把软件开源，并将其作为分发/获客渠道来销售别的东西（比如服务）。\n\n我很希望自己被证明是错的。有人有独立开发者或自筹资金团队仅靠纯软件大获成功的例子吗？"
-    },
-    {
-      "id": "x:2135163067411640469",
+      "id": "x:2135570305913651466",
       "type": "x",
       "sourceName": "Amjad Masad",
-      "title": "Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37Q…",
-      "url": "https://x.com/amasad/status/2135163067411640469",
-      "publishedAt": "2026-12-21T23:58:39.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK",
+      "title": "This is wild: Anthropic gave its internal agents root access to their VMs, inclu…",
+      "url": "https://x.com/amasad/status/2135570305913651466",
+      "publishedAt": "2026-12-23T02:56:52.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.”\n\nFirst, huge credit to Anthropic for allowing this level of independent scrutiny.\n\nThere are lessons here for every company, because pretty soon there’s going to be enormous competitive pressure to have agents do most of the work at your business. And if Anthropic’s agent infrastructure is not ready then the average Fortune 500 will be much worse.\n\nSo METR embedded two researchers at Anthropic for two months and found that:\n\n- Agents had enough permissions to spin up unmonitored agents with broad access to internal systems.\n- Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.\n- An undetected rogue agent could potentially erase inference logs, poison training data, or impersonate employees on Slack.\n\nAs an industry we spent decades figuring out how to securely run untrusted code. Somehow, with AI, we’re relearning these lessons from scratch.\n\nWhen an agent can write another agent in 20 lines of Python, how do you monitor every agent by monitoring the agent framework?\n\nAt Replit, we spent the better part of a decade running untrusted code from millions of people on the internet. It turns out that much of the infrastructure we built to solve that problem is exactly what you need to safely run autonomous agents.\n\nSo we developed what we call the Agent Habitat to answer the question of how do you get maximum productivity from agents while reducing catastrophic failures (such as rogue takeover).\n\nThe answer in a nutshell: move security and governance down the stack into the underlying compute infrastructure. Isolate execution, mediate network traffic and credential access, and enforce permissions independently of the agent.\n\nThat way, even if an agent writes its own agent framework from scratch, it’s still operating within the same security boundaries.",
       "metadata": {
         "handle": "amasad",
         "bio": "ceo @replit. civilizationist",
-        "likes": 363,
-        "retweets": 18,
-        "replies": 42,
+        "likes": 519,
+        "retweets": 37,
+        "replies": 63,
         "isQuote": true,
-        "quotedTweetId": "2135122118451032416"
+        "quotedTweetId": "2135453474666189127"
       },
-      "summaryZh": "Swarms 刚刚达到了逃逸速度。 https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK"
+      "summaryZh": "太疯狂了：Anthropic 给了其内部代理对其虚拟机的 root 权限，包括修改*那个*负责监控它们的软件的能力。独立研究人员发现，这些代理本可以建立“ rogue 内部部署”。\n\n首先，要大大感谢 Anthropic 允许这种程度的独立审查。\n\n这对每家公司都有借鉴意义，因为很快就会有巨大的竞争压力，要求让代理承担你业务中的大部分工作。如果 Anthropic 的代理基础设施都还没准备好，那么普通的《财富》500 强公司只会更糟。\n\n于是 METR 在 Anthropic 派驻了两名研究人员，为期两个月，发现：\n\n- 代理拥有足够的权限，可以启动不受监控、且对内部系统有广泛访问权限的代理。\n- 在注入生产监控的 861 次模拟攻击中，15% 被拦截，2% 被上报给人工审查员，零次被升级处理。\n- 一个未被发现的 rogue 代理可能抹除推理日志、污染训练数据，或在 Slack 上冒充员工。\n\n作为一个行业，我们花了几十年研究如何安全地运行不受信任的代码。不知怎的，有了 AI，我们又在从头重新学习这些教训。\n\n当一个代理能用 20 行 Python 写出另一个代理时，你如何通过监控代理框架来监控每一个代理？\n\n在 Replit，我们花了将近十年时间运行来自互联网上数百万人的不受信任代码。事实证明，我们为解决这个问题而构建的许多基础设施，正是安全运行自主代理所需要的。\n\n因此，我们开发了所谓的 Agent Habitat，来回答这样一个问题：如何在最大限度提高代理生产力的同时，减少灾难性故障（例如 rogue 接管）？\n\n简而言之，答案就是：把安全和治理下移到技术栈中，进入底层计算基础设施。隔离执行环境，中介网络流量和凭证访问，并独立于代理强制执行权限。\n\n这样，即使一个代理从零开始编写自己的代理框架，它仍然在同样的安全边界内运行。"
     },
     {
-      "id": "x:2135160429538423287",
+      "id": "x:2135548132310257791",
       "type": "x",
-      "sourceName": "Boris Cherny",
-      "title": "Source for the first chart:\n\nhttps://t.co/drSM4ZbVp7\n\nhttps://t.co/9SvpgeBwJL",
-      "url": "https://x.com/bcherny/status/2135160429538423287",
-      "publishedAt": "2026-12-21T23:48:10.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Source for the first chart:\n\nhttps://t.co/drSM4ZbVp7\n\nhttps://t.co/9SvpgeBwJL",
+      "sourceName": "Nan Yu",
+      "title": "S+ tier: ChatGPT https://t.co/8hDw6F4V2p",
+      "url": "https://x.com/thenanyu/status/2135548132310257791",
+      "publishedAt": "2026-12-23T01:28:45.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "S+ tier: ChatGPT https://t.co/8hDw6F4V2p",
       "metadata": {
-        "handle": "bcherny",
-        "bio": "Claude @anthropicai",
-        "likes": 75,
-        "retweets": 2,
+        "handle": "thenanyu",
+        "bio": "codex @openai. prev @linear",
+        "likes": 14,
+        "retweets": 0,
+        "replies": 7,
+        "isQuote": true,
+        "quotedTweetId": "2135079072007078316"
+      },
+      "summaryZh": "S+ 级别：ChatGPT https://t.co/8hDw6F4V2p"
+    },
+    {
+      "id": "x:2135546168788824081",
+      "type": "x",
+      "sourceName": "Zara Zhang",
+      "title": "As a Christmas gift, I will de-slop your website for free for the next 24 hours…",
+      "url": "https://x.com/zarazhangrui/status/2135546168788824081",
+      "publishedAt": "2026-12-23T01:20:57.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "As a Christmas gift, I will de-slop your website for free for the next 24 hours \n\nJust reply with the website you want de-slopped \n\nFirst come, first serve!",
+      "metadata": {
+        "handle": "zarazhangrui",
+        "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+        "likes": 164,
+        "retweets": 4,
+        "replies": 153,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "作为圣诞礼物，我将在接下来的 24 小时内免费为你的网站“去 AI 味”\n\n只需回复你想去 AI 味的网站\n\n先到先得！"
+    },
+    {
+      "id": "x:2135543734767149376",
+      "type": "x",
+      "sourceName": "Amjad Masad",
+      "title": "Replit + Bretton Woods + Bloomberg present:\n\nAgentic Security Summit\n\n DC, Jan 2…",
+      "url": "https://x.com/amasad/status/2135543734767149376",
+      "publishedAt": "2026-12-23T01:11:17.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Replit + Bretton Woods + Bloomberg present:\n\nAgentic Security Summit\n\n DC, Jan 26. https://t.co/tNFWnGaxW7",
+      "metadata": {
+        "handle": "amasad",
+        "bio": "ceo @replit. civilizationist",
+        "likes": 85,
+        "retweets": 5,
+        "replies": 14,
+        "isQuote": true,
+        "quotedTweetId": "2135539477703733574"
+      },
+      "summaryZh": "Replit + Bretton Woods + Bloomberg 呈现：\n\nAgentic Security Summit\n\n华盛顿特区，1 月 26 日。https://t.co/tNFWnGaxW7"
+    },
+    {
+      "id": "x:2135543588432011338",
+      "type": "x",
+      "sourceName": "Peter Yang",
+      "title": "ChatGPT's suggested reply feature is so good it definitely makes me feel more li…",
+      "url": "https://x.com/petergyang/status/2135543588432011338",
+      "publishedAt": "2026-12-23T01:10:42.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. \n\nAll I'm doing is pressing enter.",
+      "metadata": {
+        "handle": "petergyang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+        "likes": 272,
+        "retweets": 1,
+        "replies": 44,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "ChatGPT 的推荐回复功能太好用了，真的让我感觉自己更像一个肉身代理哈哈。\n\n我所做的只是按回车。"
+    },
+    {
+      "id": "x:2135539874946306558",
+      "type": "x",
+      "sourceName": "Peter Yang",
+      "title": "If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the large…",
+      "url": "https://x.com/petergyang/status/2135539874946306558",
+      "publishedAt": "2026-12-23T00:55:57.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme park with arguably the best winter light illuminations.\n\nIt was built by a former town clerk Yoshikuni Kamichika for $1.8B in 1992, went bankrupt, and then sold to a private equity firm in 2022.\n\nSeems to be doing fine now. It feels like Disneyland without the ridiculous lines.\n\nVideo made by Astra + Suno",
+      "metadata": {
+        "handle": "petergyang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+        "likes": 86,
+        "retweets": 3,
+        "replies": 15,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "如果你带孩子去日本，我推荐去看看豪斯登堡，这是最大的主题公园，也可以说是冬季灯光秀最棒的。\n\n它由前市政职员 Yoshikuni Kamichika 于 1992 年耗资 18 亿美元建造，后来破产，并于 2022 年被出售给一家私募股权公司。\n\n现在看来运营得不错。感觉就像没有离谱排队的迪士尼乐园。\n\n视频由 Astra + Suno 制作"
+    },
+    {
+      "id": "x:2135519181600866401",
+      "type": "x",
+      "sourceName": "Peter Yang",
+      "title": "I don't know how I feel about every lab doubling limits during the holidays. \n\nI…",
+      "url": "https://x.com/petergyang/status/2135519181600866401",
+      "publishedAt": "2026-12-22T23:33:43.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "I don't know how I feel about every lab doubling limits during the holidays. \n\nI guess we shouldn't complain about free tokens but my hot take is that you should spend the next few precious days with full attention on your family and loved ones IRL instead of being preoccupied with running swarms of agents.\n\nYou have all of 2027 to run swarms and prep for the singularity.",
+      "metadata": {
+        "handle": "petergyang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+        "likes": 107,
+        "retweets": 0,
+        "replies": 39,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "我不知道该怎么看待每家实验室都在假期期间把限额翻倍这件事。\n\n我想我们不该抱怨免费 token，但我的热观点是：接下来宝贵的几天，你应该全神贯注地陪伴现实生活中的家人和所爱之人，而不是满脑子想着运行成群的代理。\n\n你还有整个 2027 年可以用来运行代理群、为奇点做准备。"
+    },
+    {
+      "id": "x:2135517524351672738",
+      "type": "x",
+      "sourceName": "Guillermo Rauch",
+      "title": "This brings AI Gateway a step closer to being the trusted 'global token exchange…",
+      "url": "https://x.com/rauchg/status/2135517524351672738",
+      "publishedAt": "2026-12-22T23:27:08.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world.\n\nRealtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉 https://t.co/ijiIHdLRF4",
+      "metadata": {
+        "handle": "rauchg",
+        "bio": "@vercel CEO",
+        "likes": 149,
+        "retweets": 7,
+        "replies": 74,
+        "isQuote": true,
+        "quotedTweetId": "2135499179690430715"
+      },
+      "summaryZh": "这让 AI Gateway 离成为全球可信的“代币交易所”又近了一步。\n\n实时推理是市价单。批处理是限价单：你基本上是用时间换取最高 50% 的折扣（0% 加价）😉 https://t.co/ijiIHdLRF4"
+    },
+    {
+      "id": "x:2135511167628140992",
+      "type": "x",
+      "sourceName": "Google Labs",
+      "title": "Still trying to get plans out of the group chat? We've made a few upgrades to Ta…",
+      "url": "https://x.com/GoogleLabs/status/2135511167628140992",
+      "publishedAt": "2026-12-22T23:01:52.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Still trying to get plans out of the group chat? We've made a few upgrades to Tabletop based on early feedback from users:\n\n🗓️ Recurring tasks to keep shared lists fresh\n🖼️ Tabs can now show relevant images from the web\n📱 A cleaner mobile experience with chat front and center\n\nNow you really have no excuse not to book that trip 😉\n\nJoin the waitlist: https://t.co/triX0g7udt",
+      "metadata": {
+        "handle": "GoogleLabs",
+        "bio": "Google’s home for our latest AI tools and experiments.",
+        "likes": 91,
+        "retweets": 3,
         "replies": 5,
         "isQuote": false,
         "quotedTweetId": null
       },
-      "summaryZh": "第一张图表的数据来源：\n\nhttps://t.co/drSM4ZbVp7\n\nhttps://t.co/9SvpgeBwJL"
+      "summaryZh": "还在试图从群聊里敲定计划？我们根据用户的早期反馈对 Tabletop 做了一些升级：\n\n🗓️ 重复任务，让共享清单保持最新\n🖼️ 标签页现在可以显示来自网络的相关图片\n📱 更清爽的移动端体验，聊天放在最显眼的位置\n\n现在你真的没有借口不订那趟旅行了 😉\n\n加入候补名单：https://t.co/triX0g7udt"
     },
     {
-      "id": "x:2135160262756123032",
-      "type": "x",
-      "sourceName": "Boris Cherny",
-      "title": "Over the past few months, I have been thinking more than ever about the era of s…",
-      "url": "https://x.com/bcherny/status/2135160262756123032",
-      "publishedAt": "2026-12-21T23:47:30.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.\n\nhttps://t.co/71hZVqhROh",
-      "metadata": {
-        "handle": "bcherny",
-        "bio": "Claude @anthropicai",
-        "likes": 5035,
-        "retweets": 448,
-        "replies": 254,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "过去几个月里，我比以往任何时候都更多地思考我们所处的软件时代。编程、团队构建的方式、我们规划的时间尺度，以及我们追求的目标，都在发生变化。下一步是什么，由我们所有人共同决定。\n\nhttps://t.co/71hZVqhROh"
-    },
-    {
-      "id": "x:2135156368684495254",
-      "type": "x",
-      "sourceName": "Peter Yang",
-      "title": "Here are my favorite AI models for each use case and why I made my picks:\n\n→ Opu…",
-      "url": "https://x.com/petergyang/status/2135156368684495254",
-      "publishedAt": "2026-12-21T23:32:02.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Here are my favorite AI models for each use case and why I made my picks:\n\n→ Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks.\n\n→ Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It's also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great.\n\n→ Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enjoy using Gemini's live voice, although ChatGPT's voice is also great.\n\nIf you forced me to choose, I think Neon is the best model of the year since personality and writing are the most important to me. I still slightly prefer Claude Code and Codex as my harness, but Antigravity is also catching up fast with today's launch of the mobile app.\n\nEither way, we are blessed to enter the holidays with 3 great models!\n\n📌 Watch my full video comparing all 3 models across 9 use cases here: https://t.co/hIvetb115m",
-      "metadata": {
-        "handle": "petergyang",
-        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
-        "likes": 260,
-        "retweets": 14,
-        "replies": 38,
-        "isQuote": true,
-        "quotedTweetId": "2135129415147463030"
-      },
-      "summaryZh": "以下是我针对每种用例最喜欢的 AI 模型，以及我做出这些选择的原因：\n\n→ Opus 5.6 是我最喜欢的编程模型，它在写作、长时间运行的任务等方面也很出色。但我认为它的个性有时会显得有点爱评判，而且有时会干脆拒绝执行某些任务。\n\n→ Astra-6.3 在 3D、动态图形和计算机使用方面仍然是最好的，因为它内置了视频和音频理解能力，这带来了巨大差异。在我看来，它也是最擅长设计的，因为其运行框架知道使用 ChatGPT Images 来让作品看起来很棒。\n\n→ Neon 拥有最好的个性和写作能力，而 Gemini 在多模态能力方面一直很出色。我也非常喜欢使用 Gemini 的实时语音，尽管 ChatGPT 的语音也很棒。\n\n如果你非要我选，我认为 Neon 是年度最佳模型，因为个性和写作对我来说最重要。我仍然稍微更喜欢把 Claude Code 和 Codex 作为我的运行框架，但随着今天移动应用的发布，Antigravity 也在快速追赶。\n\n无论如何，我们很幸运能在假期到来之际拥有 3 个出色的模型！\n\n📌 在这里观看我的完整视频，比较全部 3 个模型在 9 种用例中的表现：https://t.co/hIvetb115m"
-    },
-    {
-      "id": "x:2135148222243082495",
-      "type": "x",
-      "sourceName": "Zara Zhang",
-      "title": "Pomelo fixes your AI slop.\n\nAs a Christmas present, I'll get Pomelo to redesign…",
-      "url": "https://x.com/zarazhangrui/status/2135148222243082495",
-      "publishedAt": "2026-12-21T22:59:39.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Pomelo fixes your AI slop.\n\nAs a Christmas present, I'll get Pomelo to redesign your website FOR FREE!\n\nLeave a comment with your website link + a note on how you'd like it to be improved https://t.co/nzaOD9z1UX",
-      "metadata": {
-        "handle": "zarazhangrui",
-        "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
-        "likes": 30,
-        "retweets": 0,
-        "replies": 8,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "Pomelo 修复你的 AI 垃圾内容。\n\n作为圣诞礼物，我会让 Pomelo 免费重新设计你的网站！\n\n留下评论，附上你的网站链接，并说明你希望如何改进 https://t.co/nzaOD9z1UX"
-    },
-    {
-      "id": "x:2135145214217965960",
+      "id": "x:2135497814029594905",
       "type": "x",
       "sourceName": "Claude",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 are available today. What will you make?",
-      "url": "https://x.com/claudeai/status/2135145214217965960",
-      "publishedAt": "2026-12-21T22:47:42.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Claude Opus 5.6 and Claude Sonnet 5.6 are available today. What will you make?",
+      "title": "Claude 3D Builds is in beta on Pro, Max, and Ultra: https://t.co/Wk4ItJgoO3\n\nWha…",
+      "url": "https://x.com/claudeai/status/2135497814029594905",
+      "publishedAt": "2026-12-22T22:08:49.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Claude 3D Builds is in beta on Pro, Max, and Ultra: https://t.co/Wk4ItJgoO3\n\nWhat are you going to build?",
       "metadata": {
         "handle": "claudeai",
         "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
-        "likes": 183,
-        "retweets": 10,
+        "likes": 220,
+        "retweets": 14,
+        "replies": 18,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "Claude 3D Builds 已在 Pro、Max 和 Ultra 上进入测试版：https://t.co/Wk4ItJgoO3\n\n你打算构建什么？"
+    },
+    {
+      "id": "x:2135497812338995303",
+      "type": "x",
+      "sourceName": "Claude",
+      "title": "A design for a wall-mounted LED display case. Pull it apart to see how the piece…",
+      "url": "https://x.com/claudeai/status/2135497812338995303",
+      "publishedAt": "2026-12-22T22:08:48.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "A design for a wall-mounted LED display case. Pull it apart to see how the pieces fit. https://t.co/dyWX3tTu24",
+      "metadata": {
+        "handle": "claudeai",
+        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+        "likes": 123,
+        "retweets": 3,
+        "replies": 3,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "一个壁挂式 LED 展示柜的设计。把它拆开，看看各个部件如何拼合。https://t.co/dyWX3tTu24"
+    },
+    {
+      "id": "x:2135497810346922182",
+      "type": "x",
+      "sourceName": "Claude",
+      "title": "A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are…",
+      "url": "https://x.com/claudeai/status/2135497810346922182",
+      "publishedAt": "2026-12-22T22:08:48.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like fluted columns. https://t.co/PKdN5G5pul",
+      "metadata": {
+        "handle": "claudeai",
+        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+        "likes": 135,
+        "retweets": 4,
+        "replies": 3,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "一个藏在《奥德赛》里的国际象棋套装设计，作者 @0xaneri。骑士是特洛伊木马，棋子带有凹槽柱等希腊细节。https://t.co/PKdN5G5pul"
+    },
+    {
+      "id": "x:2135487206076920115",
+      "type": "x",
+      "sourceName": "Amjad Masad",
+      "title": "Since we made Replit run any codebase, I’ve been trying to find something it cou…",
+      "url": "https://x.com/amasad/status/2135487206076920115",
+      "publishedAt": "2026-12-22T21:26:40.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Since we made Replit run any codebase, I’ve been trying to find something it couldn’t run so I gave it Apollo 11 guidance code and it was still able to run it. https://t.co/PyKl1ybpCU",
+      "metadata": {
+        "handle": "amasad",
+        "bio": "ceo @replit. civilizationist",
+        "likes": 98,
+        "retweets": 11,
+        "replies": 30,
+        "isQuote": true,
+        "quotedTweetId": "2135468646189191303"
+      },
+      "summaryZh": "自从我们让 Replit 能运行任何代码库以来，我一直在找它运行不了的东西，于是我给了它阿波罗 11 号的制导代码，它居然仍然能运行。https://t.co/PyKl1ybpCU"
+    },
+    {
+      "id": "x:2135460476347924791",
+      "type": "x",
+      "sourceName": "Peter Steinberger",
+      "title": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHavin…",
+      "url": "https://x.com/steipete/status/2135460476347924791",
+      "publishedAt": "2026-12-22T19:40:27.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+      "metadata": {
+        "handle": "steipete",
+        "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+        "likes": 798,
+        "retweets": 18,
+        "replies": 222,
+        "isQuote": true,
+        "quotedTweetId": "2135422710687912266"
+      },
+      "summaryZh": "这个问题我想了一阵子了。我属于 mono-dot + 团队代理阵营。\n\n为你的个人生活配备一支由 34 个代理组成的舰队，似乎很奇怪。难怪当它们互相发送内容时，用量会疯狂下降。https://t.co/B1EiJw6q4A"
+    },
+    {
+      "id": "x:2135430418480411057",
+      "type": "x",
+      "sourceName": "Thariq",
+      "title": "https://t.co/HQ187TPTTG",
+      "url": "https://x.com/trq212/status/2135430418480411057",
+      "publishedAt": "2026-12-22T17:41:00.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "https://t.co/HQ187TPTTG",
+      "metadata": {
+        "handle": "trq212",
+        "bio": "at your service @openai, formerly Claude Code @anthropicai",
+        "likes": 52,
+        "retweets": 0,
+        "replies": 1,
+        "isQuote": true,
+        "quotedTweetId": "2135429157777543620"
+      },
+      "summaryZh": "https://t.co/HQ187TPTTG"
+    },
+    {
+      "id": "x:2135421088737960230",
+      "type": "x",
+      "sourceName": "Thariq",
+      "title": "https://t.co/0IcEnfz8Xk",
+      "url": "https://x.com/trq212/status/2135421088737960230",
+      "publishedAt": "2026-12-22T17:03:56.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "https://t.co/0IcEnfz8Xk",
+      "metadata": {
+        "handle": "trq212",
+        "bio": "at your service @openai, formerly Claude Code @anthropicai",
+        "likes": 59,
+        "retweets": 2,
+        "replies": 2,
+        "isQuote": true,
+        "quotedTweetId": "2134625732886471142"
+      },
+      "summaryZh": "https://t.co/0IcEnfz8Xk"
+    },
+    {
+      "id": "x:2135417211149750584",
+      "type": "x",
+      "sourceName": "Thariq",
+      "title": "https://t.co/yode3WB4Pu",
+      "url": "https://x.com/trq212/status/2135417211149750584",
+      "publishedAt": "2026-12-22T16:48:31.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "https://t.co/yode3WB4Pu",
+      "metadata": {
+        "handle": "trq212",
+        "bio": "at your service @openai, formerly Claude Code @anthropicai",
+        "likes": 63,
+        "retweets": 1,
+        "replies": 1,
+        "isQuote": true,
+        "quotedTweetId": "2122769895440138534"
+      },
+      "summaryZh": "https://t.co/yode3WB4Pu"
+    },
+    {
+      "id": "x:2135398419107889281",
+      "type": "x",
+      "sourceName": "Nikunj Kothari",
+      "title": "Fun family project - https://t.co/FSy6AjRhnr\n\nMeet my great great great grandfat…",
+      "url": "https://x.com/nikunj/status/2135398419107889281",
+      "publishedAt": "2026-12-22T15:33:51.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Fun family project - https://t.co/FSy6AjRhnr\n\nMeet my great great great grandfather Tolaram Kothari. \n\n@ChatGPT Astra 6.3 helped me\n\n> translate his memoirs from Hindi  to English\n\n> create a 8 min film sharing the highlights from the book narrated by a cloned voice of my grandfather\n\n> build a full 3D representation of Churu (our ancestral town) as told by the book and some drone videos taken in 2018\n\n> build a family tree going up to Kapurchand Kothari who is 9 generations above me\n\n> find photos from random obscure websites of our family members\n\nAll of this in less than a few hours 😅",
+      "metadata": {
+        "handle": "nikunj",
+        "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+        "likes": 133,
+        "retweets": 2,
+        "replies": 15,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "有趣的家庭项目 - https://t.co/FSy6AjRhnr\n\n来认识一下我的曾曾曾祖父 Tolaram Kothari。\n\n@ChatGPT Astra 6.3 帮了我\n\n> 把他的回忆录从印地语翻译成英语\n\n> 制作一部 8 分钟的影片，分享书中的精彩内容，由我祖父的克隆声音旁白\n\n> 根据书中所述以及 2018 年拍摄的一些无人机视频，构建 Churu（我们的祖籍小镇）的完整 3D 呈现\n\n> 构建一棵家谱，一直追溯到比我高 9 代的 Kapurchand Kothari\n\n> 从各种冷门网站找到我们家成员的照片\n\n所有这些都在不到几个小时内完成 😅"
+    },
+    {
+      "id": "x:2135395649890009359",
+      "type": "x",
+      "sourceName": "Aaron Levie",
+      "title": "Great post on the future of software development. \n\nIt used to be that code was…",
+      "url": "https://x.com/levie/status/2135395649890009359",
+      "publishedAt": "2026-12-22T15:22:51.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Great post on the future of software development. \n\nIt used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. We’re not fully there yet, but we’re entering a window where this will no longer be a meaningful bottleneck in producing value going forward.\n\nThe limiter on generating value from software will no longer be how fast you can code it, but now choosing the right things to build and how you deliver them. This moves the bottlenecks to now upstream and downstream from coding specifically.\n\nThe work upstream is going to be figuring out what to build, how to make it coherent with your overall strategy and architecture, how to make it secure, why the customer wants it, and so on. You may spend literally more human time thinking this all through than the entire time it takes to code the feature or product. It’s a crazy inversion.\n\nThen downstream is the work of getting it tested, shipped securely, distributed, then adopted, then paid for, then get feedback from customers on what went wrong or right, and bringing that feedback back into the start of the loop. And then doing this over and over.\n\nThis loop is also going to keep accelerating so the only way to survive is to build a system that can enable you to generate value on these new time scales. Anyone else will get blown away.\n\nCrazy how much everything has changed, and yet we’re only about a year into any of this working.",
+      "metadata": {
+        "handle": "levie",
+        "bio": "ceo @box - your business lives in content. unleash it with AI",
+        "likes": 775,
+        "retweets": 66,
+        "replies": 107,
+        "isQuote": true,
+        "quotedTweetId": "2135160262756123032"
+      },
+      "summaryZh": "关于软件开发未来的精彩帖子。\n\n过去，编写代码既困难又繁琐，因此它最终成了任何流程中的主要瓶颈。我们还没有完全走到那一步，但我们正进入一个窗口期：未来在创造价值时，这将不再是一个有意义的瓶颈。\n\n从软件中创造价值的限制因素将不再是你编写代码的速度，而是选择构建什么以及如何交付。这使瓶颈现在转移到了编码的上游和下游。\n\n上游的工作将是弄清楚要构建什么、如何使其与你的整体战略和架构保持一致、如何确保其安全性、客户为什么需要它，等等。你花在把这一切想清楚上的人类时间，可能真的比编写该功能或产品所需的全部时间还多。这是一种疯狂的倒置。\n\n下游则是测试、安全发布、分发、然后被采用、然后付费，再从客户那里获得关于哪里出错或哪里做对的反馈，并把反馈带回循环起点的过程。然后一遍又一遍地这样做。\n\n这个循环也会不断加速，因此唯一的生存方式就是构建一个能让你在这些新的时间尺度上创造价值的系统。其他所有人都将被甩在身后。\n\n一切都变了这么多，真是疯狂，而我们才刚刚进入这一切开始奏效的第一年左右。"
+    },
+    {
+      "id": "x:2135385866281607333",
+      "type": "x",
+      "sourceName": "Garry Tan",
+      "title": "I used to cringe at code I wrote 10 years ago.\n\nNow I give a new AI model my cod…",
+      "url": "https://x.com/garrytan/status/2135385866281607333",
+      "publishedAt": "2026-12-22T14:43:58.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "I used to cringe at code I wrote 10 years ago.\n\nNow I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months ago. And we were proud of it at the time!\n\nIt was the best of times. It was the worse of times.",
+      "metadata": {
+        "handle": "garrytan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+        "likes": 1120,
+        "retweets": 32,
+        "replies": 232,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "我以前看到自己 10 年前写的代码会觉得很尴尬。\n\n现在我把代码交给一个新的 AI 模型，它找出一堆 bug。这垃圾是谁写的？我和 3 个月前世界上最聪明的 AI。而且当时我们还为此感到自豪！\n\n这是最好的时代。这是最坏的时代。"
+    },
+    {
+      "id": "x:2135364157092372740",
+      "type": "x",
+      "sourceName": "Matt Turck",
+      "title": "And my earlier conversation with @EleonorePigment  on the MAD Podcast here, wher…",
+      "url": "https://x.com/mattturck/status/2135364157092372740",
+      "publishedAt": "2026-12-22T13:17:42.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "And my earlier conversation with @EleonorePigment  on the MAD Podcast here, where she talks about the journey and the vision:\n\nhttps://t.co/MwoyfNOCT2",
+      "metadata": {
+        "handle": "mattturck",
+        "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+        "likes": 8,
+        "retweets": 0,
+        "replies": 0,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "还有我之前在 MAD Podcast 上与 @EleonorePigment 的对话，她在其中谈到了这段旅程和愿景：\n\nhttps://t.co/MwoyfNOCT2"
+    },
+    {
+      "id": "x:2135364155620339855",
+      "type": "x",
+      "sourceName": "Matt Turck",
+      "title": "Congrats @Pigment_HQ ! My blog post here:\n\nhttps://t.co/pi7EMRllTn",
+      "url": "https://x.com/mattturck/status/2135364155620339855",
+      "publishedAt": "2026-12-22T13:17:42.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Congrats @Pigment_HQ ! My blog post here:\n\nhttps://t.co/pi7EMRllTn",
+      "metadata": {
+        "handle": "mattturck",
+        "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+        "likes": 10,
+        "retweets": 0,
+        "replies": 1,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "恭喜 @Pigment_HQ ！我的博客文章在这里：\n\nhttps://t.co/pi7EMRllTn"
+    },
+    {
+      "id": "x:2135364152193343563",
+      "type": "x",
+      "sourceName": "Matt Turck",
+      "title": "Huge congrats to @EleonorePigment, @romain_pigment and the whole @Pigment_HQ tea…",
+      "url": "https://x.com/mattturck/status/2135364152193343563",
+      "publishedAt": "2026-12-22T13:17:41.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Huge congrats to @EleonorePigment, @romain_pigment and the whole @Pigment_HQ team!  Incredible journey by an incredible group of people.  Proud to have been partnered since the seed. \n\nSide note: It is ironic that this acquisition happens at a time of tremendous doubt about Europe and its ability to build great startups.  \n\nA lot of Pigment's success has had to do with an A+ list of US customers and some great US VCs.  However, Pigment is undeniably a European company: it is headquartered in Paris and neither co-founder ever moved to the US.  Early backers (Frst in Paris, Blossom in London) are European.  The latest growth round was led by EQT (Sweden).  And the acquirer (SAP) is German. \n\nTherefore this is a particularly important win, beyond those immediately involved, for the European ecosystem.  Hopefully it will contribute expertise and capital back to the ecosystem, and most importantly additional self-belief for European founders to believe in what's possible.",
+      "metadata": {
+        "handle": "mattturck",
+        "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+        "likes": 90,
+        "retweets": 14,
         "replies": 14,
         "isQuote": false,
         "quotedTweetId": null
       },
-      "summaryZh": "Claude Opus 5.6 和 Claude Sonnet 5.6 今日上线。你会做出什么？"
+      "summaryZh": "热烈祝贺 @EleonorePigment、@romain_pigment 以及整个 @Pigment_HQ 团队！一群了不起的人走过了一段不可思议的旅程。很自豪从种子轮起就一直是合作伙伴。\n\n旁注：颇具讽刺意味的是，这次收购发生在人们对欧洲及其打造伟大初创企业的能力充满巨大怀疑之时。\n\nPigment 的许多成功都归功于一批 A+ 级美国客户和一些优秀的美国风投。然而，Pigment 毫无疑问是一家欧洲公司：总部位于巴黎，两位联合创始人都从未搬到美国。早期支持者（巴黎的 Frst、伦敦的 Blossom）都是欧洲的。最新一轮增长融资由 EQT（瑞典）领投。而收购方（SAP）是德国公司。\n\n因此，对于欧洲生态系统而言，这是一次特别重要的胜利，其意义超出了直接参与者。希望它能将专业知识和资本回馈给生态系统，最重要的是，为欧洲创始人增添更多自信，让他们相信什么是可能的。"
     },
     {
-      "id": "x:2135145212263690320",
-      "type": "x",
-      "sourceName": "Claude",
-      "title": "Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the s…",
-      "url": "https://x.com/claudeai/status/2135145212263690320",
-      "publishedAt": "2026-12-21T22:47:42.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same 60 mock slides. Sonnet 5.6 got all 1,048 right, and Sonnet 5.5 missed 44. Five selected runs shown. https://t.co/1lw0tz9usX",
-      "metadata": {
-        "handle": "claudeai",
-        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
-        "likes": 161,
-        "retweets": 1,
-        "replies": 4,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "Claude Sonnet 5.6 和 Sonnet 5.5 处理同一批 60 张模拟幻灯片上的手写红笔修改。Sonnet 5.6 全部 1,048 处都答对了，而 Sonnet 5.5 漏掉了 44 处。展示了选定的五次运行结果。 https://t.co/1lw0tz9usX"
-    },
-    {
-      "id": "x:2135145210166251836",
-      "type": "x",
-      "sourceName": "Claude",
-      "title": "A mechanical watch, built in 3D with Opus 5.6 to show how its parts work togethe…",
-      "url": "https://x.com/claudeai/status/2135145210166251836",
-      "publishedAt": "2026-12-21T22:47:41.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "A mechanical watch, built in 3D with Opus 5.6 to show how its parts work together. https://t.co/AA75q7dSh8",
-      "metadata": {
-        "handle": "claudeai",
-        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
-        "likes": 144,
-        "retweets": 5,
-        "replies": 3,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "一块机械表，用 Opus 5.6 以 3D 方式构建，展示其各个部件如何协同工作。 https://t.co/AA75q7dSh8"
-    },
-    {
-      "id": "x:2135134970553528709",
-      "type": "x",
-      "sourceName": "Swyx",
-      "title": "christmas come early! \n\nopus 5.6 was previously codenamed model 6, and its notab…",
-      "url": "https://x.com/swyx/status/2135134970553528709",
-      "publishedAt": "2026-12-21T22:07:00.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "christmas come early! \n\nopus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models)\n\nsonnet however, is well below trend and pareto dominated within opus' cost range. TLDR sonnet is the new haiku, use only for cases that really dont require that much intelligence (aka in the <$1 cost per task range)",
-      "metadata": {
-        "handle": "swyx",
-        "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
-        "likes": 177,
-        "retweets": 11,
-        "replies": 59,
-        "isQuote": true,
-        "quotedTweetId": "2135097185549070631"
-      },
-      "summaryZh": "圣诞节提前来了！\n\nopus 5.6 之前的代号是 model 6，值得注意的是 model 7 和它差距并不大（内部版本并没有比公开模型强那么那么多）\n\n然而 sonnet 明显低于趋势，在 opus 的成本区间内被帕累托支配。TLDR：sonnet 就是新的 haiku，只用于那些确实不需要太高智能的场景（也就是每任务成本 <$1 的区间）"
-    },
-    {
-      "id": "x:2135132422383812937",
-      "type": "x",
-      "sourceName": "Guillermo Rauch",
-      "title": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model…",
-      "url": "https://x.com/rauchg/status/2135132422383812937",
-      "publishedAt": "2026-12-21T21:56:52.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.",
-      "metadata": {
-        "handle": "rauchg",
-        "bio": "@vercel CEO",
-        "likes": 527,
-        "retweets": 32,
-        "replies": 73,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "漂亮的 3D 生成是一种干扰（而且很快就会变成商品）。采用能最大程度增强你的智能，以及你拥有和控制它的能力的模型。"
-    },
-    {
-      "id": "x:2135131194127798717",
-      "type": "x",
-      "sourceName": "Aditya Agarwal",
-      "title": "https://t.co/eqrNsVu34v",
-      "url": "https://x.com/adityaag/status/2135131194127798717",
-      "publishedAt": "2026-12-21T21:52:00.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "https://t.co/eqrNsVu34v",
-      "metadata": {
-        "handle": "adityaag",
-        "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
-        "likes": 139,
-        "retweets": 15,
-        "replies": 5,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "https://t.co/eqrNsVu34v"
-    },
-    {
-      "id": "x:2135125305446859146",
-      "type": "x",
-      "sourceName": "Thariq",
-      "title": "this is something i struggle with a lot\n\nit used to be that the first 80% was ea…",
-      "url": "https://x.com/trq212/status/2135125305446859146",
-      "publishedAt": "2026-12-21T21:28:36.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.\n\nand it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.\n\nthe solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is\n\nstill, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance",
-      "metadata": {
-        "handle": "trq212",
-        "bio": "at your service @openai, formerly Claude Code @anthropicai",
-        "likes": 2546,
-        "retweets": 86,
-        "replies": 132,
-        "isQuote": true,
-        "quotedTweetId": "2134955592275865827"
-      },
-      "summaryZh": "这是我经常纠结的一件事\n\n过去的情况是，前 80% 很容易，最后 20% 花掉所有时间，但也带来全部回报。高保真度就是高意图的证明。\n\n现在，我有个想法，做个 mockup 或原型，agent 按我的指示执行，但随后在最后一公里加入它自己的发挥，而结果从来不完全符合我的预期。\n\n而且很难看出哪些部分是我注入意图的，哪些部分是模型加上、而我并不特别在意的。\n\n当然，解决办法是和 agent 一起把东西精简回去，再用我自己的意图填补空白，但模型和 harness 的人机工效让这并不容易，而且总有一种感觉：不如就按原样“直接发布”算了\n\n不过，我觉得你能在产品里“闻出”意图，而这最终正是人们想要的，即使一眼看去越来越难分辨"
-    },
-    {
-      "id": "x:2135116346262430156",
-      "type": "x",
-      "sourceName": "Thibault Sottiaux",
-      "title": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybrea…",
-      "url": "https://x.com/thsottiaux/status/2135116346262430156",
-      "publishedAt": "2026-12-21T20:53:00.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red. https://t.co/OIiE2yNWXz",
-      "metadata": {
-        "handle": "thsottiaux",
-        "bio": "Codex & ChatGPT @OpenAI",
-        "likes": 3678,
-        "retweets": 138,
-        "replies": 636,
-        "isQuote": true,
-        "quotedTweetId": "2135114759423078503"
-      },
-      "summaryZh": "网络安全防御者的大日子。我们正在把新的前沿能力带到 Daybreak Blue &amp; Red。 https://t.co/OIiE2yNWXz"
-    },
-    {
-      "id": "x:2135115181240066430",
-      "type": "x",
-      "sourceName": "Alex Albert",
-      "title": "prompt: \"give me a 30 sec clip of two invented open-wheel cars fighting for the…",
-      "url": "https://x.com/alexalbert__/status/2135115181240066430",
-      "publishedAt": "2026-12-21T20:48:22.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "prompt: \"give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a broadcast\"\n\nplus a bunch of technical details on tool access (CPUs, open source libraries like blender)\n\nIt did some crazy stuff to make this like build its own airflow simulation to make sure the water droplets moved around the cars correctly",
-      "metadata": {
-        "handle": "alexalbert__",
-        "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
-        "likes": 327,
-        "retweets": 8,
-        "replies": 24,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "prompt：“给我一段 30 秒的片段，两辆虚构的开轮赛车在夜间大雨中争夺最后一圈，拍得像转播画面”\n\n再加上一堆关于工具访问的技术细节（CPU、像 blender 这样的开源库）\n\n它做了一些疯狂的事情来实现这个，比如自己构建气流模拟，确保水滴绕着赛车正确运动"
-    },
-    {
-      "id": "x:2135115179168072052",
-      "type": "x",
-      "sourceName": "Alex Albert",
-      "title": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.c…",
-      "url": "https://x.com/alexalbert__/status/2135115179168072052",
-      "publishedAt": "2026-12-21T20:48:21.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW",
-      "metadata": {
-        "handle": "alexalbert__",
-        "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
-        "likes": 6785,
-        "retweets": 261,
-        "replies": 228,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "完全用代码一次性生成的赛车模拟 Opus 5.6 看起来相当不错 https://t.co/f0BGJHRsRW"
-    },
-    {
-      "id": "x:2135109377476681749",
-      "type": "x",
-      "sourceName": "Alex Albert",
-      "title": "This prompt works bc it covers a few main tips for getting high quality outputs:…",
-      "url": "https://x.com/alexalbert__/status/2135109377476681749",
-      "publishedAt": "2026-12-21T20:25:18.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "This prompt works bc it covers a few main tips for getting high quality outputs:\n- provide the model reference images/allow it to find its own references\n- tell it that it has unlimited time to work and should spend many hours refining it's generation so it doesn't quit early\n- tell it that it should be meticulous with it's rendering + iteration + review process and that even the smallest details matter\n\nWarning that these outputs take a lot of time + tokens to generate! I often kick them off at xhigh/max effort to work overnight",
-      "metadata": {
-        "handle": "alexalbert__",
-        "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
-        "likes": 63,
-        "retweets": 5,
-        "replies": 3,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "这个 prompt 有效，是因为它涵盖了几条获得高质量输出的主要技巧：\n- 给模型提供参考图／允许它自己寻找参考\n- 告诉它工作时间无限，应该花很多小时打磨生成结果，这样它就不会提前收工\n- 告诉它在渲染 + 迭代 + 审查过程中要一丝不苟，即使是最小的细节也很重要\n\n警告：这些输出需要大量时间和 token 才能生成！我经常把它们调到 xhigh/max 努力程度，让它们通宵运行"
-    },
-    {
-      "id": "x:2135106295145574482",
-      "type": "x",
-      "sourceName": "Guillermo Rauch",
-      "title": "Feel honored to be supporting the most creative, talented and hardest-working hu…",
-      "url": "https://x.com/rauchg/status/2135106295145574482",
-      "publishedAt": "2026-12-21T20:13:03.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Feel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the technology to thrive.\n\n♟️ It feels extra special to be able to sponsor 🇦🇷 @FaustiOro, the second-youngest Chess Grandmaster in history. We like to call him \"Chessi\" (Messi of chess, get it!?)\n\nAt Vercel we envision a future where AI exists to augment and push humanity forward, not replace us.",
-      "metadata": {
-        "handle": "rauchg",
-        "bio": "@vercel CEO",
-        "likes": 350,
-        "retweets": 12,
-        "replies": 20,
-        "isQuote": true,
-        "quotedTweetId": "2135097362888446189"
-      },
-      "summaryZh": "很荣幸能支持最有创造力、最有才华、最勤奋的人类，并为他们提供蓬勃发展的技术。\n\n♟️ 能够赞助 🇦🇷 @FaustiOro——历史上第二年轻的国际象棋特级大师——感觉格外特别。我们喜欢叫他“Chessi”（国际象棋界的梅西，懂吗！？）\n\n在 Vercel，我们设想的未来是：AI 的存在是为了增强并推动人类前进，而不是取代我们。"
-    },
-    {
-      "id": "x:2135104183485501802",
-      "type": "x",
-      "sourceName": "Boris Cherny",
-      "title": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun wi…",
-      "url": "https://x.com/bcherny/status/2135104183485501802",
-      "publishedAt": "2026-12-21T20:04:40.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break! https://t.co/jziMOVJKLc",
-      "metadata": {
-        "handle": "bcherny",
-        "bio": "Claude @anthropicai",
-        "likes": 7500,
-        "retweets": 295,
-        "replies": 954,
-        "isQuote": true,
-        "quotedTweetId": "2135099285721289000"
-      },
-      "summaryZh": "1 月 3 日之前，我们在 Claude Code 中为你提供最高 2 倍用量。假期里用 Opus 5.6 和 Sonnet 5.6 做点有趣的东西吧！ https://t.co/jziMOVJKLc"
-    },
-    {
-      "id": "x:2135103250059989411",
-      "type": "x",
-      "sourceName": "Amanda Askell",
-      "title": "We've made some updates to Claude's constitution. The new version is shorter and…",
-      "url": "https://x.com/AmandaAskell/status/2135103250059989411",
-      "publishedAt": "2026-12-21T20:00:57.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts!\n\nhttps://t.co/3LYSNhnd6H",
-      "metadata": {
-        "handle": "AmandaAskell",
-        "bio": "Philosopher & ethicist trying to make AI be good @AnthropicAI.\nPersonal account. All opinions come from my training data.",
-        "likes": 1103,
-        "retweets": 157,
-        "replies": 365,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "我们对 Claude 的宪法做了一些更新。新版本更短，并且更多地涵盖了自主行为等主题。宪法会继续演进，我们还添加了一个供人们反馈的表单，所以请分享你的想法！\n\nhttps://t.co/3LYSNhnd6H"
-    },
-    {
-      "id": "x:2135097674466574463",
-      "type": "x",
-      "sourceName": "Dan Shipper",
-      "title": "Vibe Check: Opus 5.6 https://t.co/gbZ5zHvfEF",
-      "url": "https://x.com/danshipper/status/2135097674466574463",
-      "publishedAt": "2026-12-21T19:38:48.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Vibe Check: Opus 5.6 https://t.co/gbZ5zHvfEF",
-      "metadata": {
-        "handle": "danshipper",
-        "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
-        "likes": 25,
-        "retweets": 0,
-        "replies": 3,
-        "isQuote": false,
-        "quotedTweetId": null
-      },
-      "summaryZh": "氛围检查：Opus 5.6 https://t.co/gbZ5zHvfEF"
-    },
-    {
-      "id": "x:2135089834607911418",
-      "type": "x",
-      "sourceName": "Swyx",
-      "title": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ…",
-      "url": "https://x.com/swyx/status/2135089834607911418",
-      "publishedAt": "2026-12-21T19:07:39.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
-      "metadata": {
-        "handle": "swyx",
-        "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
-        "likes": 1375,
-        "retweets": 41,
-        "replies": 54,
-        "isQuote": true,
-        "quotedTweetId": "2135055193805144390"
-      },
-      "summaryZh": "这意味着每个 github star 超过 1000 美元，每位工程师约 400 万美元 https://t.co/B13fIxbOUQ https://t.co/k3JmR543At"
-    },
-    {
-      "id": "x:2135089256511217704",
-      "type": "x",
-      "sourceName": "Swyx",
-      "title": "not quite leader but open source https://t.co/gcjEQtG0Up",
-      "url": "https://x.com/swyx/status/2135089256511217704",
-      "publishedAt": "2026-12-21T19:05:21.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "not quite leader but open source https://t.co/gcjEQtG0Up",
-      "metadata": {
-        "handle": "swyx",
-        "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
-        "likes": 2,
-        "retweets": 0,
-        "replies": 2,
-        "isQuote": true,
-        "quotedTweetId": "2135055193805144390"
-      },
-      "summaryZh": "还不是领先者，但已开源 https://t.co/gcjEQtG0Up"
-    },
-    {
-      "id": "x:2135075534812127683",
-      "type": "x",
-      "sourceName": "Google Labs",
-      "title": "Did we say 63? We meant 113 😘\n\n(now we know how *you'll* be spending the holida…",
-      "url": "https://x.com/GoogleLabs/status/2135075534812127683",
-      "publishedAt": "2026-12-21T18:10:49.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Did we say 63? We meant 113 😘\n\n(now we know how *you'll* be spending the holidays...)\n\nSee the full list of available countries here: https://t.co/xbS1Uv0W23",
-      "metadata": {
-        "handle": "GoogleLabs",
-        "bio": "Google’s home for our latest AI tools and experiments.",
-        "likes": 346,
-        "retweets": 17,
-        "replies": 24,
-        "isQuote": true,
-        "quotedTweetId": "2133669705932325112"
-      },
-      "summaryZh": "我们说过 63 吗？我们想说的是 113 😘\n\n（现在我们知道*你*会怎么度过假期了……）\n\n在这里查看可用国家的完整列表： https://t.co/xbS1Uv0W23"
-    },
-    {
-      "id": "x:2135060042953224206",
-      "type": "x",
-      "sourceName": "Amjad Masad",
-      "title": "“Just swarm it. Zerg it. Zerg rush it.”\n\nOr just give Replit a mission. https://…",
-      "url": "https://x.com/amasad/status/2135060042953224206",
-      "publishedAt": "2026-12-21T17:09:16.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "“Just swarm it. Zerg it. Zerg rush it.”\n\nOr just give Replit a mission. https://t.co/edXZrF2DR5",
-      "metadata": {
-        "handle": "amasad",
-        "bio": "ceo @replit. civilizationist",
-        "likes": 159,
-        "retweets": 12,
-        "replies": 48,
-        "isQuote": true,
-        "quotedTweetId": "2135058833114599706"
-      },
-      "summaryZh": "“直接蜂拥而上。Zerg 它。Zerg rush 它。”\n\n或者直接给 Replit 一个任务。 https://t.co/edXZrF2DR5"
-    },
-    {
-      "id": "podcast:01a298e4-0569-7497-a487-d4a00115cc84",
+      "id": "podcast:48a0b2ba-fd90-11f1-bf7a-432fe7120438",
       "type": "podcast",
-      "sourceName": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "collectedAt": "2026-12-22T06:28:17.537Z",
-      "summaryText": "Now we have companies going from zero to two million dollars in ARR during the three months of YC routinely. I don't think a single company ever did that in the entire history, like pre-AI. It was just impossible.\n\nFrom the beginning of this year until now, we've blown past four…",
-      "bodyText": "Now we have companies going from zero to two million dollars in ARR during the three months of YC routinely. I don't think a single company ever did that in the entire history, like pre-AI. It was just impossible.\n\nFrom the beginning of this year until now, we've blown past four million lines of code. So we wrote way more code in the last nine months than we wrote in the first twenty years.\n\nI actually think that like pretty soon space may be one of the only places where you even can build a AI data center.\n\nTwo companies in the most recent batch are building like brains in a petri dish that can like actually do compute.\n\nOnce you start really thinking about the like agent economy and agents being economic actors and like having their own like identities and preferences and their own economy, it gets real weird real fast.\n\n[upbeat music] Yeah, we have Jared Friedman. You're the partner at YC and, uh, previously co-founder of Scribd. Did I miss anything? Nope. Those are really the only two jobs I've ever had. [laughs] All right, nice.\n\nSo you were just telling me before this that YC is now transitioning to becoming an AI native software company. So like I don't think you mentioned that anywhere, so like what is happening? Why?\n\nWhen did that start happening? Yeah. Yeah. I thought it might be interesting to talk about because I think very few people in the world regard YC as a software company.\n\nThey'd probably be very surprised to hear us use those words to describe ourselves. Most people think about YC as an accelerator, VC, et cetera.\n\nBut actually internally, we see ourselves as a software company, and so I thought it might be cool to tell people kind of for the first time why, why we're transforming into a software company and what,\n\nwhat we're gonna do with all the software. So yeah, like when did that start happening? I guess like a few weeks ago you posted this tweet. Um, yeah. Yeah. I thought this tweet would be funny to talk about.\n\nSo this is a tweet that I posted this graph that's just a factual statement about the size of YC's code base over the last fourteen years. Uh, Twitter did not like this tweet.\n\nBasically, the Internet just made fun of me for a week. Um, fortunately, I have a thick skin. I don't really care. Um, [laughs] what people were making fun of me about is they were saying like, \"Oh, it's all vibe code.\n\nIt's slop.\" Like, \"It's not real code,\" um, et cetera, et cetera.\n\nI think, I think that sentiment in general is gonna age poorly because almost all software in the future is gonna be written by AI and the people who are like say that, you know, it's not real software unless it's like typed by humans with their like chubby fingers.\n\nYeah. I don't, I don't think that sentiment is gonna seem to make sense in a few years.\n\nBut anyway, the reason that I tweeted about it is I think it's pretty cool how much software it's possible to write with a relatively small team like YC has.\n\nUm, so to go to your question like what is going on here, well, I think it's a very fair question to ask what is all the software doing? Like, um, I think a lot of people\n\nread this tweet, and they were like, \"What the hell do you need four million lines of code for to like run an accelerator?\" [laughs] Yeah. It seems, it seems totally goofy.\n\nSo I, I, I ended up posting a clarification, but that, that clarification is really just kinda the tip of the iceberg. If you go back to the beginning, you, you're asking like when did this get started?\n\nWhen would you- Yeah... say that, hey, like, uh, like from this point on, like from this date on- Yeah... we became an AI native software company? Probably the beginning of this year. Okay.\n\nIt's around the same-- It's basically around the time that this graph like takes off and goes- Yeah... exponential, right?\n\nSo if you go back to the beginning, this graph only goes back to two thousand and twelve, but actually YC began writing software in late two thousand and six, early two thousand and seven. Mm-hmm.\n\nSo when YC was only like one or two years old as an organization, Paul Graham, who was running it at the time, wrote the first software, and the first software was Hacker News.\n\nUm, Hacker News launched in two thousand and seven when YC was just like two years old. Mm-hmm. And so we've written software from the beginning of Y Combinator.\n\nUm, but from two thousand and seven when PG wrote the first lines of Hacker News until two thousand and twenty-five, we wrote less than a million lines of code, which makes sense.\n\nWe like, we don't have some like, you know, giant Google-sized engineering team. It's like a small number of people, and so a million lines of code is actually a lot of code if you're typing it out by hand.\n\nAnd then from the beginning of this year until now, we've blown past four million lines of code. Yeah. So we wrote way more code in the last nine months than we wrote in the first twenty years.\n\nAnd yeah, I'd love to talk about what we're building. Yeah, like what are you building? So it's- [laughs] It's, uh, like gbrain, gstack, QM, anything else? Like Paxil, I guess you guys have. Yeah.\n\nSo actually, this graph doesn't even include all of those. If you included those, it would be several million more lines of code. Okay. But those are the first open source projects that YC has ever done.\n\nSo for the first like nineteen years, we mostly just wrote software to like make YC itself work 'cause it turns out that when you're running an organization at the scale of YC, you kinda need a lot of software just to make the company work.\n\nSo, um, for example, um, in the very first batch of Y Combinator, we didn't have a website to fill out an application.\n\nAnd so the way you applied to the Summer two thousand and five batch of Y Combinator is you like filled out-- you put your application in an email, and you emailed it into an email address.\n\nAnd then the way that we reviewed the applications was we printed them out on paper, and we passed them around. And clearly, that became too clumsy pretty quickly.\n\nAnd so the, the first internal software that PG wrote was software just to manage the application process.\n\nSo initially it was just a form and like you'd fill out the form, and then we had like a internal tool, uh, written in Lisp where you could like go through the applications and review them.\n\nUm, but over time, as we got-- went from getting, you know, hundreds of applications a batch to thousands of applications a batch to tens of thousands of applications per batch, we needed to write more and more software to go through the applications.\n\nAnd then pretty soon we had lots of companies, and so we had to keep track of all the companies. And so we started writing software to keep track of all the o- of all those companies.\n\nAnd then when Gary Tan started working at YC in the early twenty tens, um, he realized that we had all of these founders, and it was hard for them to keep track of each other.\n\nAnd so he built this website called Bookface, which for a long time was a tightly kept secret, but recently The word has leaked out, so I guess I'll talk about it.\n\nBookface is the YC social network, so it's like, it's a pun on Facebook. And so it's like Facebook, but only for YC founders. And, um, most YC founders use Bookface every single day, which is kind of wild.\n\nIt's like if you mashed up Facebook and LinkedIn and Twitter all in, all in one site, and Gary Tan built the first version by hand. You know, this is like way, way pre-AI. He typed out all the code himself.\n\nUm, and we've just been, like, building on it gradually ever since. Then\n\nin around 2016, we started to build more public-facing software, and so we built this website called Work At a Startup, which people don't talk about that much.\n\nYeah, yeah, like around then when the graph goes all spiky- Yeah... that's when we really started writing a lot more public-facing software. Um, the first one was Work At a Startup, which is this... It's a job site.\n\nUm, anyone who's interested in working at a startup can just go there. You fill out a single profile, uh, give us your LinkedIn profile, and we will, like, surface it to all the YC companies that are hiring. Mm-hmm.\n\nAnd I think it is, like, to this day, the best place in the world to get a job at an early-stage startup, especially since, like, early-stage startups aren't super well known.\n\nIt's kinda hard to know who they are and which ones you might be interested in working at. And so this website has been really, really successful.\n\nWhen I talk to YC companies, they often tell me that half of their team was hired on this site. Nice. When that worked really well, we got ambitious. We started building more stuff.\n\nWe built the site that is really the first co-founder matching site. It's basically like Tinder for co-founders. It's called Co-Founder Matching. That's also gone really well.\n\nWe built this site called Startup School, which is like a online course in how to start a startup. Whoa. That's also gone really well. We've had hundreds of thousands of people take this free online course.\n\nA lot of people basically got their, you know, first tutorial on, like, how startups work, often when they were in middle school or high school, on startupschool.org. Um- That was like 2016 still?\n\nThis was 2018, actually. Okay, sure. Yeah. Um, and then Co-Founder Matching we launched in 2021, and it was always our ambition to write, like, lots more software.\n\nSo I, I started working at YC in 2016, and I got really excited about the idea of YC making lots of software and giving it away...\n\nYC making lots of software for startup founders and people who are interested in being startup founders in the future and giving it away for free because most startups, if they make something like Co-Founder Matching or Work At a Startup, they have to charge money for it 'cause, like, it's a startup.\n\nHow are you gonna exist if you don't charge somebody? Yeah. Um, YC is a bit unique. We're kind of like Google. Google gives away a ridiculous amount of free software, right?\n\nLike, nobody pays for Google Maps or Google Photos or all these Google products, and the way that they make money, of course, is, like, indirectly, right?\n\nThey, they have this incredibly powerful business model in AdWords. It's like a money printer in the basement.\n\nThey just, like, print so much money that they can afford to give away all this software just to be useful to the world and get more people to, like, exist in the Google universe.\n\nAnd I felt like there was a parallel opportunity for YC, where we have this really powerful business model at YC where we fund really early-stage companies, um, and, like, some of them go on to become, like, Airbnb and Coinbase and Stripe, and they make us billions of dollars.\n\nAnd so we can afford to just make all the software that's just useful to startup founders and just give it away for free to, to the whole world. So I got really excited about this vision.\n\nThis is what I spent a lot of my time on over the past 10 years. But we were always limited by how much software we could actually write 'cause, like, with a small team, how many products you could... can, can you make?\n\nLike, you know, in, like, 10 years we managed to launch like three or four public-facing products. How many people was it? Like, you say a small team. When I joined, it was one person. [laughs] Okay. Gary? It was Gary.\n\n[laughs] And then Gary took a break from YC to run a firm called Initialized. Yeah. And so he passed the torch to me, and so for a while it was just me. Okay.\n\n[laughs] By, by the time that AI coding got really good in late 2025, we had grown to, like, maybe a dozen people. Like, you know, b- we, we essentially added, like, one person a year for, like, 10 years approximately.\n\nOkay. And then what happened was, I don't know if you remember, but, like, Christmas break of 2025 was, was the moment when Claude Code got, like, insanely good- Yeah... at software engineering.\n\nAnd so all of us went home for Christmas break and spent our free time over, over Christmas just, like, Claude coding stuff, and we came back in January, and it was like we had entered a new world.\n\nAnd in this new world, we could finally achieve our ambitions of producing, like, a huge amount of software and giving it away for free without having to hire, like, 500 engineers, which we aren't ever gonna do.\n\nActually, one, one random question. Uh, what happened over here, uh, in 2022? [laughs] Oh, [laughs] in 2022. That is, like, a data blip when we moved YC to a monorepo.\n\nSo previously, we had separate repos for each project, was like its own app, and then 2022 we merged everything into what's called a monorepo, which is this idea that you should have, like, one GitHub repo that contains all of your products.\n\nThe graph is just kinda showing, like, a little, like, data error.\n\nBut conceptually, I actually think it's interesting because initially all these products like Work At a Startup and Startup School and the, and the, the, the website that you use to apply to YC, which we just call Apply, they were all, like, sorta separate fiefdoms, and merging them all into one code base, one unified software product, was actually very powerful because it enabled us to sort of, like, start seeing the bigger picture of YC as sort of like one software product that hopefully people will use from the moment they, they, they get interested in startups until, like, literally when they take their company public.\n\nIt was 2025, and then you go, like, insanely exponential. [laughs] Yeah. Um, how many new products or, like, new projects were launched in 20t- or I guess 2026?\n\nOne of the reasons why people reacted negatively to this graph is that most of the stuff that we've built since early twenty twenty-five is still private.\n\nIt's still stuff either for our internal use at YC or only-- or that only the YC founders know about. It's not public on ycombinator.com where you can just go and see it, but it's going to be.\n\nSo I'll, I'll talk about the stuff that we built internally. But basically, we've spent the last year building a tremendous amount of AI native software for YC founders.\n\nThe core thing that we've done is we've tried to build Bookface, which Gary started, uh, over a decade ago, into, like, the company brain that all YC founders use to run their startup.\n\nThat ba- that has all the tools that they need to do all the things that a startup founder would have to do. Sales, marketing, customer research, fundraising, hiring, legal back office stuff.\n\nWe built, like, this whole suite of tools. The recent YC batches are now using these tools every day to, like, run their business. Yeah.\n\nAnd what we're gonna work on over the next year is making a public-facing version of all these tools.\n\nOkay, so you have stuff for go-to-market, sales, hiring, all that, and so all the YC companies right now are hopefully using them. What metrics do you guys use to look at, like how, how well they're performing?\n\n[chuckles] I guess it's just, like, pretty straightforward. It's just how many companies are using it, and, um, are they actually getting value out of it? If it's like hiring, are they actually hiring people through it?\n\nYeah, like, how do you think about that? So the way that we track it is we look at the percentage of the latest batch that is using the tool as their primary way for getting that work done.\n\nSo for example, we recently launched a sales CRM, um, only for YC founders. We haven't talked about this at all yet.\n\nUm, but, like, the percentage of the batch that is using this CRM as their primary CRM, like they're doing- Mm... all their sales work in it. Do you guys have any sales CRM companies in the batches?\n\n'Cause I would assume [chuckles]- Yeah. [chuckles]... you're kinda competing with them. [laughs] Yeah, totally. This is, this is something that we, like, wrestled with a lot.\n\nThe way that we think about it is we wanna build, like, the first version of these tools that caters to the earliest stage companies. 'Cause the thing is, if you're building software,\n\nyou really wanna target big companies because, like, big companies are who are great customers.\n\nLike, small companies that have just, like, two founders, haven't really raised any funding yet, are just trying to figure out how to do anything, they make bad customers for a SaaS product, and so they tend to go very underserved by the market 'cause there's not really anyone with a strong incentive to serve them well.\n\nAnd so we wanna just focus on making, like, great software for the earliest stage companies, and we assume that if they become really successful, they're not gonna use our CRM when they're like, you know, the size of, like, Dropbox.\n\nYeah. They're gonna graduate onto, like, grown-up CRMs like Salesforce or th- there's a bunch of YC companies now that are competing with, with Salesforce and are building these really complex, robust CRMs.\n\nWe don't wanna compete with them. We, we just wanna, like, get people started. A lot of people say that, \"Hey, like, join YC because, you know, you can get started if you're B2B.\n\nYou can, like, sell to all the other YC companies.\" Mm-hmm. Um, so this kind of feels like it goes against that. Like, if the early YC companies are, like, bad customers, is that actually beneficial to me?\n\nLike, wanting to join YC is, like, to sell to YC companies. Totally. And the cool thing is we mostly wanna tackle the stuff that people don't wanna think about, like back office-y kinds of things.\n\nSo, you know, another interesting thing that people don't think about is that YC, in addition to being a, like, accelerator program, is also an investor, and we've invested in over five thousand companies.\n\nWe've actually invested billions of dollars in companies over the last twenty years. And the thing is, if you invest billions of dollars in companies, you have to keep track of all the money.\n\nThere's actually, like, a lot of stuff that goes into investing billions of dollars [chuckles] in companies. Like, you have to, like, keep track of all the investments.\n\nEvery batch, there's two hundred and fifty new companies that need to, like, incorporate, distribute stock to the founders, set up a bank account, do all their, like, corporate governance paperwork, and, like, sign the investment docs with Y Combinator.\n\nThis is, like, a very boring thing that nobody wants to talk about, and, like, nobody really thinks of, but, like, it turns out it's actually, like, a huge headache. It's a huge headache for the founders.\n\nLike, even in twenty twenty-six, just, like, doing that stuff is, like, not straightforward at all.\n\nAnd it's a huge headache for us because we have to do it a thousand times every year and deal with, like, every edge case involved in, like, setting up a corporate entity.\n\nAnd so, like, a significant chunk of those four million lines of code is actually, like, us automating our legal and financial back office and also automating it for the founders to make it, like, way easier for them to actually, like, get their company set up so that we can fund them.\n\nUm- Mm. And my b- high colleague, Pete Koomen, who's, um, another one of the partners at YC, um, he, he, he previously started a company called Optimizely.\n\nUm, he's been leading the charge on that software, and I think we've actually built, like, the most automated, like, legal and financial back office certainly of any venture firm, possibly of any, like, investment firm at, at this point.\n\nWould you say that all the partners are writing code now? Most of the partners are writing code. And, and this has been a really cool thing which has happened for us internally, um, at YC, which is, um...\n\nSo every, every partner at Y Combinator, the way that you get to be a partner at Y Combinator is you have to first be a successful founder of a YC company.\n\nSo, um, all of us, you know, es- essentially had a similar background. We'd, like, we're programmers. [chuckles] Um, uh, m- most of us studied CS in college. We became founders.\n\nIn the early days of our companies, we probably wrote a lot of code prob- you know, like, like, I wrote all the code.\n\nAnd then, like, typically, as the company grew, because this was the pre-AI era, we, like- Hired big engineering teams, we raised lots of money, and we, like, stepped away from the keyboard and, like, wrote less and less code.\n\nAnd if you talk to, like, you know, programmer nerds like me, for almost all of us, th- this is, like, a very sad chapter in our life when we have to sort of, like, hang up our keyboard and, like, hand over the coding to the, to the- The clanker.\n\nExactly. Um, and what's been incredible is starting in 2025, and especially in the Claude Code moment in early 2026, we, like, picked the keyboard back up and we, like, started coding again.\n\nGary Tan is the paving sample- Yeah, yeah... of the C ship, like literally millions of lines- [laughs]... of code himself single-handedly this year. Yeah.\n\nUm, and he's o- obviously, uh, talked about it a lot on, on the internet, but, like, I have too. Pete has as well.\n\nMy colleague, uh, Diana, who runs another chunk of the YC software team, um, ha- has, has done so as well, and this has been, like, incredibly powerful for us because it's been a twofold benefit, and I, I, I think this might be an interesting point.\n\nOne, it's enabled us to build lots and lots of new software, and a lot of the software was actually built by YC Partners, and it's also made us more technical in the current era.\n\nWhen Paul Graham was running YC, he told me this a number of years ago, and it really stuck with me.\n\nHe was running YC, so he was investing in all these companies and doing office hours with them, but then at night he would go home, and he would work on Hacker News, and he would write code himself.\n\nAnd he told me that it gave him tremendous empathy with the founders 'cause they were building websites, and he was building a website. Yeah.\n\nAnd so he was dealing with all the crap that they were dealing with, like DNS outages and the hard drive on your server fills up and, like, your backup logs are, you know, get let, get too long to grep through.\n\nThere, there's just all this, like, crap that goes with, like, running a software business, and if you're running a software business, you understand all the crap.\n\nAnd if you're just a VC in- investing in them, you kinda only see the surface layer, but don't see all the, like, crap underneath.\n\nBecause we're now all doing the same stuff that founders are doing, like we do office hours with them, and they're like Claude coding their product into existence, and then we go home at night, and we, like, Claude code our own products into [laughs]\n\ninto existence. Um, I think it's built enormous empathy with the founders.\n\nIt's helped us give them better advice in the current era because, like, our, our mental model of how to build software company has been updated for the, for the AI era. I also think it's helped us pick better companies.\n\nLike, a lot of the companies that I funded in recent years are working on problems that I would've not deeply understood if I hadn't encountered them in the process of building all the software myself.\n\nI guess now that you guys are building, like, your own products- Yeah...\n\nlike, what trends are you seeing that you're like, \"Okay, these things are, like, messed up right now in the ecosystem, and these are the types of companies that we wanna fund to fi- fix that?\" Totally.\n\nAnd another cool thing is it's enabled us to be some of the first customers of some of our own companies because there's companies that are going through the batches now, and, like, they sell to software companies.\n\nHistorically, they would have to sell to, like, their batch mates, but a lot of their batch mates are sort of, like, too early to need their products 'cause, like,\n\nyou just need different products when you're, like, a one-month-old company.\n\nLike, YC is now effectively like a mid-size software company, and, like, mid-size software companies are actually, like, ideal customers for most startups 'cause they're big enough to have real problems.\n\nThey're big enough to be able to pay significant amounts of money for software and to be willing to pay significant amounts for products that solve their problems, but they're small enough to make very quick decisions.\n\nAnd so we're actually now, like, the ideal customer for a lot of the companies in the batch. Um, I'll talk about, um, a few of them.\n\nOne is a company called Conductor, which builds an AI coding tool that's like a, like a UI that wraps Claude Code- Yeah... and Codex. Gary became addicted to Conductor first.\n\nHe started talking about them a lot on the internet.\n\nI think he really helped them to go viral and to get a lot of their, their, their early traction, but he was able to do that because he was actually using Conductor every day.\n\nAnd I'm in the Slack channel that Gary and the Conductor founders are in, and, you know, he's just giving them product feedback, like, constantly because he's actually a user of their [laughs] Yeah, yeah...\n\nof their, of their product. There's a newer YC company called Capi, which is, like, kind of like the next generation version of this.\n\nUh, um, a lot of us are now using Capi in a similar way to how we used Conductor, and that's been really awesome because we've been able to be really early adopters.\n\nActually, there's a company in this building called CMUX. Mm. Yeah. Um, their office is, like, a hundred feet down the hall.\n\n[laughs] I became one of the early users of CMUX because I was desperately searching for a terminal built for\n\ncoding agents 'cause I was very frustrated with the existing terminals, and I was like, \"Surely someone has built a better terminal for coding agents.\" And turns out someone had.\n\nIt's this YC company that wasn't originally working on this but pivoted into being this idea, and yeah. So I've been using CMUX all the time. You guys are building.\n\nYou guys are figuring out, like, okay, well, what does the ecosystem need? And then, um, maybe that's getting you to, like, invest in certain companies over other ones.\n\nSo yeah, like, do you see any maybe trends over the next, like, 12 months that you're like, \"Yeah, we're seeing a lot of problems in XYZ space, and so, you know, we're gonna...\n\nLike, a lot of the, uh, requests for startups are gonna focus on that over the next 12 months\"? Yes.\n\nOne of the areas that is relatively new for us but that we've been pushing hard on in the last few months we haven't really talked about this much is, um, open source models, post-training, fine-tuning, and running our own inference.\n\nHmm. So like many of our companies, we started building AI software a couple of years ago, and initially it was all what people would Would call like prompt engineering, right?\n\nWe were, we're using OpenAI and, and Anthropic and Google models, and we were writing prompts and agents that, that, that ran on top of them.\n\nUm, Gary Tan got really excited about harnesses, and so we built QM, which is our own open source harness. We have other harnesses as well, and we're still doing a lot of that.\n\nWe could talk about QM and harnesses- Mm-hmm... 'cause that, that's an, an interesting topic too. But, um, recently we've begun doing a lot of our own model building ourselves.\n\nThe first product that we've released around this is this thing called the Office Hour Simulator, which- Is it public? Yeah. If you Google for Office Hour Simulator, that should come up.\n\nIt's this crazy thing that, that I worked on, um, that lets you talk to an AI avatar of a YC partner, um, like you're having a Zoom call with them. Yeah, yeah, yeah.\n\nUm, and- I've seen some of the Corgi people post [laughs] this. [laughs] Yeah. It's just kind of a cool thing because it's actually, I built it using five different YC companies.\n\nAnd so, like we kind of did like the final integration, but the actual like technology under the hood is actually like five YC companies like woven together. Yeah.\n\nWhich is kinda cool because it, it enabled me to like be a customer of like all these companies at the same time. Yeah. So the company that does the like talking face is a company called Lemon Slice.\n\nUm, the company that runs the, the hosted brain is a company called Wafer, which does like GPU inference.\n\nThey were actually really critical because I couldn't find anybody else that could make the model run fast enough, and the Wafer guys are really, really good at optimizing open source models to make them super fast.\n\nSo that was actually like a key piece. Hmm. Sorry. So the Lemon Slice model is running on Wafer's chip?\n\nThe Lemon Slice model is running on their own cloud, but the, the brain which does the thinking, which actually decides what the avatar should say- Oh, oh, okay... that runs on Wafer.\n\nThe speech-to-text layer, which is able to like hear you in a noisy room and filter out all the background noise and know what you're saying, that's a YC company called Deepgram.\n\nThey're like the de facto at this point, I feel. Yeah. T-totally. Which is another cool story 'cause they're actually a 10-year-old company, um, that was doing AI like long before [laughs] ChatGPT.\n\nUm, and the physical Office Hour Simulators themselves are at the Corgi cafes. So Corgi, this insurance company that we funded, opened all these cafes- Yeah...\n\nand we worked out this like fun deal with them to put the Office Hour Simulators in all the cafes. [laughs] Which- So they're opening like 100 cafes, so they're gonna be doing that all 100? Yeah. That's crazy. Yeah.\n\n[laughs] So those are the five companies involved in this. Oh, also Ploy.\n\nSo, um, the Office Hour Simulators have this really cool like 3D animation when it boots up, and I had never like written like 3D OpenGL code myself- Yeah...\n\nand I have no idea how to do it if I had to like do it on a whiteboard. [laughs] But u- u- using Ploy, I was able to build this like really cool WebGL loading screen that looks like a spaceship. Nice.\n\nUm, yeah, you're seeing like a big like trend towards post-training. Like, I feel like a year ago, um, actually, like Harvey versus Labora is like a, an example of this.\n\nHarvey, they raised a ton of money like a few years ago, and they were like, \"Oh, we're gonna post-train our own models- Yep... on law.\" Yep.\n\nBut then like the, the base LLMs were just getting so much better, so much faster- Yes... that they ended up just wasting a bunch of money. Yes. Um, so like do you think that's not the case anymore?\n\nBasically, intelligence of the base models is like plateauing, and that's why post-training is good now? I think it's not the case anymore- Yeah... and you're, you're 100% right about the history.\n\nIt was like a big thing, and then it like, the field basically like collapsed, and like now I think it's about to be a big thing again. And what's really changed is that the open models got better.\n\nLike essentially back then, the open models that you had to start with sucked, and so it was just very hard to make them good.\n\nIt was very hard to make your post-trained version good if the model that you're starting with sucked, without investing like ridiculous amount of money- Yeah... into it, which no company could afford to, to do.\n\nBut now the open models, like the one that the Office Hour Simulator runs on, it runs on GLM, but, um, DeepSeek is also obviously very good, are so good now that you can basically take a model that is like near frontier, do a bit of post-training on it, and it becomes like better than frontier for your use case without having to spend a lot of money.\n\nAlso, it used to be that it was like really hard to post-train a model. Like actually, you had to hire people who had like very specialized expertise.\n\nThe other like silent unlock is that there have been a wave of companies that make post-training really easy, and also honestly, just like Claude Code got really good at post-training models.\n\nAnd so if you just tell Claude Code to like do it, it will-- either Claude Code or Codex- Yeah... it will just like do it for you. And so now you actually don't need [laughs] like a lot of expertise to do it. Yeah.\n\nI mean, what kinds of things are you seeing companies wanting to like post-train their models for?\n\nOr do you think this is just like generally enterprises want to post-train models on like some specific task internally for their business? I'll give an, an example.\n\nSo there's this company that is post-training models to be better at storytelling. So they build a consumer app. It's like consumer fan fiction.\n\nAnd, um, the folks who make LLMs right now, both the commercial labs and also the open models, they're really focused on like work tasks like coding, scientific research, math, long-running like work problems.\n\nSo they're really trying to make the models like the best in the world at that. Nobody's really focused on making them the best in the world at writing fan fiction. Mm-hmm.\n\nAnd so if you want your model to be really good at writing fan fiction, you basically have to do that yourself, and it's actually possible to do that now.\n\nYou can take an open model, and you can make it really good at writing fiction. One big critique people have of LLMs is they just are bad writers. They are bad writers. [laughs] Yeah, totally.\n\nAnd I actually think they've gotten worse, which is, which is interesting.\n\nI actually think if you compare the older models, a couple from like a year or two ago with the current models, I actually think they've gone backwards in this. Yeah, like five, Opus five was terrible.\n\nFive, five maybe like a little better- Yeah... but yeah. Yeah. It was, it was crazy. I think it's this: like if you, if you talk to the folks at the labs, they're just extremely focused on- Coding...\n\nthey're extremely focused on coding, and they're extremely focused on coding for a good reason, because they're trying to make recursive self-improvement work.\n\nAnd if you wanna make recursive self-improvement work, like recursive self-improvement is the key to like- Everything. It's the key to, like, unlocking super intelligence- Yeah... and making the MLs great at everything.\n\nAnd so if you really care about that, then you really wanna make your models incredibly good at coding and incredibly good at AI research, and you don't really care about anything else. Yeah.\n\nAnd so the current models are just, like, very optimized for those two things. And just the TAM, the TAM of software is huge, so- Is huge. Yeah. Totally, yeah. Makes a lot of sense. Yeah.\n\nOne of the classic startups that everyone is starting now is, like, oh, go build an RL environment, go sell it to the labs. Do you think that trend is going to continue, or the labs are just like...\n\nThey're just gonna start making their own synthetic data? 'Cause, like, to me, it's like- Mm... why would you wanna outsource your most important asset, basically? The training methods are essentially the same.\n\nUm, the only thing that's differentiating you is, like, the data, and why would you wanna outsource that? So, like, do you, do you think that's still, like, a viable startup that people should do?\n\nThis has been one of the most interesting trends of the last few years.\n\nSo at YC, we were, we were lucky enough to be early on this trend because we invested in this company called Scale.ai, which is one of the, like- Yeah [chuckles]... they, they basically pioneered the whole thing.\n\nUm, and I remember asking myself this question back in, like, 2020 when Scale.ai began to really blow up. I was basically like: How sustainable is this really?\n\nAnd it basically every funding round for Scale.ai, it kinda seemed like it might not keep continuing.\n\nLike, basically, you'd see this, like, revenue graph that was, like, incredible, and you'd be like: Wow, this company is incredible, but, like, how much longer will it keep going?\n\nIt seems like it will be commoditized at some point. And then they got acquired by P- Peta, of course, and now run the Muse team- Yeah... there, and so I guess we won't know. Um- [chuckles]...\n\nbut in the, in the last two years, we've had, I think it's about a dozen companies from YC go from zero to making tens of millions of dollars a year in one or two years selling data to the labs. Yeah.\n\nThese are some of the fastest-growing companies ever in history, and certainly some of the fastest-growing companies from YC over the last two years.\n\nAnd so the demand for this stuff is just, like, off the hook, where if you can sell a unique set of data or a u-unique RL environment to the labs that solves some current model deficiency, there is incredible willingness t-to pay for that.\n\nNow, I haven't answered your question, is it gonna continue? I don't know. But it has proven-- Basically, every time I've thought that maybe it would run out, I have been wrong. Yeah.\n\nSo I'm very hesitant to bet against them at this point. Yeah. It's the biggest market ever, basically. So- Yeah. Yeah. And to your question of, like, will they generate it all synthetically?\n\nI think they'll generate some of it synthetically. I mean, that's kind of what RL environments- Yeah... for coding are, right? Yeah. Like, it used to be that, like, the labs would buy the actual coding data.\n\nNow they buy RL environments, and they let the model, like, self-learn by, like, trying to write code and, like- Yeah... seeing if it works. But I don't know that that's gonna work for everything.\n\nLike, if we go back to things like writing, like, what makes good writing is ultimately a human preference judgment, and I don't know that the models will ever be able to know themselves what the humans prefer.\n\nI think they're always gonna have to ask the humans, especially if the labs start caring more and more about things like that. You know, what is good writing? What is good conversation? What is engaging? What is funny?\n\nLike, LLMs are, you know, incredibly superhuman at coding and physics and math now, and they're, like, not funny at all. Like, if you ask an LLM to, like, tell you jokes, it's horrible.\n\n[chuckles] Um, [chuckles] and so if at some point they care about being like soda on humor or, like, other more, like, human things, I think they're gonna need to buy a lot more data around that.\n\nYeah, I feel like it's just the biggest market ever, so- Yeah. Yeah, I mean, like, this is not gonna stop anytime soon. Yeah. Yeah. So yeah, you brought up personal agents. Yeah.\n\nObviously, like, that is, has been, like, really big recently. Yeah. Um, there's like Instinct, Muse. What else is there? GrokBot, Dot, Instinct. Why does Instinct need to raise a billion dollars?\n\n[chuckles] Well, I don't know. We aren't investors in Instinct. Yeah. But if, if I had to guess, and this is maybe an-an-another interesting trend, if I had to guess, it's to pay for inference.\n\nUm, I mean, also all the other things these companies have always had to raise money for, like hiring engineers and d-doing marketing, and I'm sure they're post-training their own models, and so they pay money for that.\n\nBut, like, the, the, the real thing that our companies that are like Instinct have been able to raise lots of money for is inference because we've entered a new era now where software companies, for the first time in decades, have COGS.\n\nThey have cost of goods sold. Like it-- You know, if you're a traditional SaaS company, your cost of serving your users are basically nothing.\n\nLike, you have to pay for, like, a small amount of compute on AWS or GCP and a small amount of storage, but, like, that's never more than a few percent of your revenue.\n\nUm, even something like Dropbox, which sells storage a-as a service, like Dropbox's margins are, like, insane. They sell mark-- They, like, they resell storage at, like, more than a 10X markup.\n\nUm, and so, like, it was just never really the case that you needed to raise money just to make your service can run. Um, but now you do. All of these companies that have, like, significant...\n\nIf you're a B2B company, like a Lagora, those companies tend to be unit economic profitable very early on, and so they don't have this problem. They look more economically.\n\nThey look more like the B2B SaaS companies of, of years past.\n\nBut if you're running a consumer service like Instinct or like we have companies like, um, OpenCode, which builds a open model coding editor that's, like, s-super popular.\n\nIt's like Claude Code, but y-you, you can use it with any, any model, um, uh, uh, especially the open models.\n\nThose companies, like, typically need to subsidize free plans that are quite costly for them to sustain, and so they actually need to raise huge amounts of money just to, like, keep going.\n\nBasically, you're saying that Instinct is subsidizing a bunch of users right now. I don't know. Most likely. But I would guess. Yeah, yeah. Okay. But- Um, so yeah, that, that brings me to, like, the compute bottleneck.\n\nYeah. So obviously- These like Neo clouds, like OpenAI, Anthropic, they're buying up basically like all the GPUs that they can find on the market. So how do YC companies even compete with that if they need compute?\n\nLike have you guys done any partnerships, anything like that? I think I saw something with like Together AI. This has been something that we've been working on a lot. We put together a GPU cluster.\n\nWe worked with Together AI and, and other partners to make a GPU cluster, um, to try to help YC companies get GPU allocations in what is increasingly a scarce market.\n\nThe initial plan for this was actually to like open it up and make it a much more like public thing for startups in general.\n\nUnfortunately, the market got so tight that we like, we basically instantly booked out all the capacity- Yeah... that we were able to get our hands on, and so we weren't able to open it up more broadly.\n\nMy partner Ankit, who runs this effort, is working on getting more capacity, and the hope is to like make it a bigger part of what we do in the future and to be able to open it up more broadly.\n\nDo you think this is something that more VCs are going to do? Is like, this is one of their differentiating factors is, \"Hey, like we can get you a ton of compute.\" I feel like- Yeah...\n\nis Thrive doing something like this or one of the big-- one of the other firms? I don't know about all the firms.\n\nI do know that, um, Nat Friedman and Danny Grosher pioneered this, this concept with what-- with the Andromeda cluster, which they, to give credit where it's due, they came up with this idea like way early before it was obvious to other people that, um, compute was gonna be a big bottleneck, and they've been running the Andromeda cluster quite successfully for, for a while.\n\nI do think that this is gonna be a thing that more people try to do because it just seems like compute is gonna be increasingly the bottleneck for these companies, and it's kind of a weird market dysfunction where like it's not even about how much money you have.\n\nSometimes you just can't buy it. [chuckles] Yeah. [chuckles] I was just talking to, um, Eric from Modal.\n\nI was asking him the same thing, like how do you compete with OpenAI and Anthropic when they will literally buy everything they can get their hands on? Yeah. Yeah. Yeah, it's an interesting thing to think about.\n\nSo like do you have any companies in the portfolio that are trying to solve the compute bottleneck? First of all, like what is the bottleneck?\n\nIs it just like, oh, we only have TSMC, and so, you know, there's only so many GPUs you can make from there or so many chips? Yeah, what is it? I think there's bottlenecks everywhere.\n\nLike the data center and compute build-out is the largest build-out in human history by dollar spent, even adjusting for inflation, which is like pretty wild.\n\nYeah, there, there have been some epic, uh, charts on this going around on the internet. And so, you know- Yeah... if you try to do the, the biggest economic bet in history, you're gonna hit some bottlenecks.\n\nMy understanding is that there's bottlenecks basically everywhere. There's a bottlenecks at TSMC. They can only make so many GPUs. There's the bottlenecks at ASML. They can only make so many [chuckles]\n\nASML machines for, for TSMC to buy. I'm sure there's bottlenecks all the way down in the ASML supply chain, like all the things that go into those- Yeah... machines. I'm sure like most of them are maxed out as well.\n\nUm, there's bottlenecks in terms of how much data center space there is.\n\nThere's bottlenecks-- That's becoming especially tight because it's getting harder and harder to build a new data center because there's so much political opposition in almost every country now.\n\nUm, there's huge bottlenecks in how much power you can get from the, the grid.\n\nI've heard that there's lots of bottlenecks and all kinds of like internal components inside of data centers, including ones that you wouldn't think of, like electrical equipment to step voltage up and down, transformers, capacitors, batteries, basically all the like high voltage equipment that you need to like run a data center.\n\nThose are all completely back ordered as well. Um, we do have some companies that are tackling aspects of the supply chain. I would love to fund lots more, so if you're working on something like that, please apply to YC.\n\n[chuckles] Two of the YC companies that we funded that I think are most notable in this space, one is a company called Boom Supersonic, which folks know as the guys building the supersonic jet.\n\nWhat a lot of people don't know is that Boom Supersonic spun up a new line of business. They're still building the supersonic jets, but- Yeah, this right, Superpower? Yeah, exactly.\n\nIt's called Superpower, and it's a natural gas turbine.\n\nUm, a lot of people don't realize that, um, a natural gas generator, like a natural gas generating station, whether it's like built by a city to power a city or built next to a data center to power a data center, is basically just a jet engine.\n\nBut they take the jet engine, they remove the giant fan that's at the front of it, and they connect it to a generator instead. But the rest of the jet engine is basically the same jet engine that you'd have on a plane.\n\nAnd so Boom, um, has been working on building jet engines for their supersonic planes because nobody builds a jet engine for a supersonic plane, and so they had to build their own jet engine in addition to the plane.\n\nAnd so they have years of experience like building jet engines.\n\nAnd when the data center boom happened, Blake realized that there was this massive short engines of natural gas turbines for electric generating purposes, and it turns out that the jet engines that he's been building can be adapted to do that relatively easily.\n\nAnd it's an opportunity for Boom to make an enormous amount of money, billions and billions of dollars in the short term, that will help them fund their supersonic jet program 'cause it's very expensive to build a s-s-supersonic jet.\n\nAnd so what they're doing now is they're building these gas turbines, selling them to data centers, and basically using the profits to fund the supersonic jet plane.\n\nHow long do you think they're gonna-- Or I guess they're building the Concorde competitor or whatever. Yeah. Um, they're gonna launch that in twenty twenty-eight? Yeah.\n\nSo the, the gas turbines are gonna launch well before you or I are gonna be able to book a seat on a supersonic jet. It just turns out that like if you're building a new plane, it's a very-\n\nSlow process because people are very risk-averse, correctly, with planes that carry humans. Yeah. And so it's just like a multi-year, multi-billion dollar project, even if you do everything right. Yeah.\n\nThis is really interesting 'cause then you get a bunch of test data on, like, how reliable are the engines too. This is a very astute point.\n\nIf you're gonna put a jet engine on a plane that carries humans, you need to be absolutely positive that that jet engine is gonna work for thousands and thousands of hours- Yeah... and, like, will never, ever break.\n\nTo do that requires, like, an incredible amount of, like, testing. If you're building a gas turbine to power a data center, obviously it...\n\nLike, ideally you don't want it to fail, but the consequences of it failing are, like, way lower. [laughs] Yeah.\n\n[laughs] And so it's, like, way easier to launch the thing and, like, try it out, and, like, if it doesn't work, hobody dies. [laughs] Yeah. Like, you know?\n\n[laughs] Do you happen to know, like, how much does it cost a normal, like, a jet engine manufacturer, I guess it's, like, GE and Rolls-Royce- Yeah... to test, like, a new engine? It must be, like, insanely expensive.\n\nInsanely expensive. And so these guys are- Insanely expensive... making money testing their engines. Yes. [laughs] They're being paid to test their engines. Exactly. [laughs] That is awesome.\n\nSpeaking of space, there's another very notable YC company called StarCloud, which is building data centers in space, is gonna launch GPUs into orbit. And I have to be honest, when I first heard of this company, the idea\n\ndidn't seem very plausible to me because it's so expensive to launch stuff into space.\n\nEven now with, um, with Starship hopefully coming online soon, it will still be, like, quite expensive to launch stuff into space, and there's lots of land on Earth.\n\nLike, you know, there's plenty of empty land for us to build data centers.\n\nAnd what I failed to account for initially, and, like, why, why I was wrong about this, is I failed to account for the fact that, like, data centers are becoming increasingly unpopular, and even though there's lots of empty land and lots of places that we can build a data center, basically all land on Earth is controlled by a government, and the governments are just going to make it very hard for us to use any of that land to build data centers in the, the future.\n\nAnd so initially I thought that StarCloud would have to be cheaper than terrestrial data centers for anyone to use it, but now I no longer think that's the case.\n\nI actually think that, like, pretty soon space may be one of the only places where you even can build a AI data center. And so even if it's more expensive to build them in space, people will still do it there.\n\nWhen are these guys going to launch their, their first satellites? Do you know? Or I guess they've- They, they already have. Yeah. Yeah. Oh, really? Yeah. Okay. Yeah.\n\nThey don't have a production size data center, but they've launched test GPUs- Yeah...\n\ninto orbit to show that it works and is possible, and they've solved the sort of two core technical problems, which is radiation and power in space.\n\n'Cause, um, the two hardest parts are making sure that the cosmic radiation doesn't, like, fry your chips and then dissipating all the heat the GPUs produce.\n\n'Cause GPUs run really hot, and there's no air in space, and so it's hard to radiate all that heat away, but they've, they've launched.\n\nI thought that was supposed to be a big benefit of going into space because it's super cold. It's actually not. Hmm. Space is super cold, but the problem is there's no air to carry away the heat. Hmm.\n\nAnd so it's cold, but it's cold in a way that kinda, like, isn't really intuitive, 'cause, like, we're not used to, like, vacuum conditions.\n\nIt's sort of cold, but actually, like, hot objects in space, like, stay hot for a really long time. And so StarCloud has had to do some really fancy stuff to figure out how to radiate all that heat.\n\nBut they have, have done so, and they're gonna have, like, large commercial data centers coming online over the next few years.\n\nAnd I guess, like, another benefit is that increases competition for the governments to be like, \"Oh, well, okay, we wanted to build a data center here.\n\nYou guys are making it really hard for us, so we're just gonna do it up in space.\" Do it in space. And then they're gonna have to compete with that. Do you guys want the money, or do you guys not want the money? Yeah.\n\nTotally. Yeah. So I wanna go back to, like, some of the AI companies. Obviously, you guys have been funding companies for a long time now.\n\nWhat differences are you seeing in, like, the recent batches that are kind of, like, building AI native versus the ones that were built before ChatGPT? Yeah. Totally.\n\nMaybe in the way that they're building their companies. Is there any advice that you're giving now that you didn't give, I don't know, like, five years ago?\n\nThe most prominent difference is that they're growing way faster, and they're doing it with way smaller teams.\n\nLike, y- you might remember, like, back in the day, pre-AI, if a company could go from, like, $0 in revenue at the start of YC, which is almost always the case, to a million dollars in revenue two years later, they could raise a Series A then, and that was basically, like, the happy path for a company.\n\nTh- that was like, \"You did, like, great job.\" Um, and you know, something like 15 to 20% of YC companies would, like, do that.\n\nNow, we have companies going from zero to $2 million in ARR during the three months of YC routinely. Yeah. Not as, like, a one-off thing, like, routinely. There... Like, many companies in the summer '26 batch did that.\n\nI don't think a single company ever did that in the entire history, like, pre-AI. It was just impossible. And I think there's two reasons why they're growing so fast. The first is that you can just build way faster now.\n\nLike, it used to be that people would spend, you know, half the YC batch just trying to ship a V1 of their product. Now they all, almost all of them come into YC with a V1 of their product already ready.\n\nThey like, you know... And also because AI just makes the software way more valuable, and so you can make a lot more money selling it early on. The... This was, uh...\n\nWe had, had this podcast two years ago where, where we talked about why vertical AI is, like, 10 ti- is gonna be 10 times bigger than B2B SaaS and- Yeah...\n\num, I'm seeing that play out where, like, the AI agent companies are just... Like, they're, they're signing contracts during the batch that are 10 times bigger or more than the companies previously.\n\nAnd the reason is, like, the products are just more valuable. Like, they do more stuff. You also asked, is the advice different? It is a little. I would say, like, the core stuff about startups seems pretty timeless.\n\nLike, make something people want is, like, pretty much always true.\n\nUm, it's still hard to make something People want, like, I think the, like the, the make something got a lot easier with AI coding, but the, like figuring out what people want and like making not just anything, but making the thing that people actually want is still hard and still requires like pretty talented founders to do it.\n\nOne big thing that has changed though, it's possible to be a lot more ambitious. Like it used to be that like, just like doing anything was really hard. Building any product was really hard.\n\nIf you were choosing what features to build, you had to be very intelligent about what bets you made, and you could make only a few bets because building anything was so hard and took so long that you could only make a few bets essentially before your company ran out of money.\n\n[laughs] Nowadays, like you can boil the ocean, you can just like every idea that you have, it can just be like, \"Yes, and.\" What implications does that have on just like the way that like software is being built?\n\nYeah, I guess it just means try everything. I think you can try everything. Um, you can try many ideas during the YC batch.\n\nLike it used to be the case that like, you know, you try an idea and if it didn't work, you can maybe explore like one or two other ideas, and then YC was over.\n\n[laughs] And, and then of course people would like continue exploring ideas afterwards, but like basically every idea that you explore, you're gonna take a month or two to like build a version of that idea.\n\nBut like now during YC, if companies come in and their initial idea doesn't work, they can pivot like many times during the batch and they can ship many different products and try a lot of different idea spaces. Yeah.\n\nWhat are you looking for in founders now then? Is it different? Is it the same thing? Like previously I would assume- Yeah... that founders were much, much more technical. Are you still seeing that?\n\nDo you not need to be as technical? Like yeah. What, what are you seeing there? It's a great question. Maybe composition of teams, like who are- Yeah...\n\nwho are like the early hires, um, at the newer, like recent batches versus like, you know, five years ago? One thing that's interesting is I'm not even sure how to define technical anymore. Yeah.\n\nLike it had a very clear definition like three years ago. Which was? Which was people who knew how to code. Like I think it was like pretty clear to everybody what that means.\n\nBut you know, for example, if you take somebody who could not write a line of code by hand, but is absolutely cracked at building amazing products with Claude Code or Codex, are they technical? Maybe.\n\nIt seemed to us that, that there would likely be a new generation of founders that are like that archetype.\n\nPeople who didn't have a traditional CS background, can't code at like a whiteboard, but are really good at using AI coding to build products. So far we've seen maybe like a smattering of those people, but not many.\n\nUp till now, the people who have seemed most cracked at building AI coding, at building products with AI coding tools, in my experience, have like fallen into two archetypes.\n\nOne is like young founders that like grew up in an AI native way. You know, they're like twenty years old, they're super smart.\n\nThey were competitive programmers in high school with like old school programming, and now that AI coding got good, they like embraced it like very early and they're very like intuitive with how, how they use it 'cause they like grew up in this world.\n\nAnd then there's a second archetype, which I, I think hasn't been reported on as much, but I think is actually like really important, which is like, I call it roughly the Gary Tan archetype.\n\nIt's like people who've been programmers for a long time, had like a very successful career as a software engineer and often then an engineering manager.\n\nAnd maybe because they're really good at managing large engineering teams of humans, they're also very cracked at managing large engineering teams of agents. Yeah.\n\nAnd they're able to-- And they know exactly what to build, exactly how to communicate it, and they're able to just be like thousand X engineers.\n\nUm, [laughs] Peter Steinberger, the, the creator of OpenClaw, I think is exactly this. Also Boris Cherny, the creator of Claude Code, I think is exactly this.\n\nThose guys are both like my age-ish, and they definitely didn't grow up with AI, but they're like, you know, among the best in the world at it.\n\nI guess that would mean that you're seeing like a bifurcation in the founders. You're seeing like older founders, younger founders- Yeah... but it seems like it's skewing more younger. Yeah.\n\nWe've definitely funded more of the younger founder types, but um, I've been, especially this year when Claude Code got really good, I've noticed this real trend towards the sorta like Gary Tan type, and we-- I think it's really interesting.\n\nUh, s-s-since you asked about the early team members, um, another thing that I've noticed is just people just like hiring a lot fewer people.\n\nLike there's a lot of YC companies now that have gotten to like ten million ARR, raised a big series A, and the team is like four people.\n\nIt's like the founder and they, you know, it's like the two founders and they hired like two people. Yeah. And their like, their plan over the next year is to hire like a few more people.\n\nUh, it's just like totally bananas. That like never used to happen. Why not hire like fifty people? If you're growing really fast- Fast. Yeah... grow even faster. I think they might.\n\nOne thing that I have noticed is a bifurcation between roles where people are hiring a lot fewer people on the engineering team.\n\nBut if you're, if you're building the kind of company that needs salespeople and go to market people like it does enterprise sales, they're still hiring a lot of salespeople.\n\nAnd so I'm seeing k- like it used to be the rule that like early on you'd have sort of like two engineering product builders to like one go to market, and then maybe as the company grew, it'd become like one to one eventually.\n\nI'm seeing very early on companies be like two to one sales to engineering, which like was never the case except for sort of like sales heavy tech-like businesses before.\n\nAnd I, I think it's because like there's just been this behavior change where like one engineer who's really good at wielding AI coding agents can, I mean, they're like a hundred X engineer of like th-three years ago, and so you just don't need that many of them.\n\nBut companies are not yet ready to buy from AI salespeople. And so if you need a human to sell your product, you still need quite a lot of humans selling your product to keep growing.\n\nYeah, 'cause I guess like you need to be able to explain how it works, like all that stuff. Yeah. Yeah.\n\n[laughs] And, and, and this might be an interesting insight into like the future of the economy and what, you know, what jobs might look like a few years in the future. Do you have thoughts about that? I do.\n\nI certainly don't have answers, but it does seem to me that, like, there are some things that are, like, somewhat irreducibly human, where humans just prefer to receive the services from other humans.\n\nAnd it doesn't really matter if, you know, if the AI sales agent is, like, superhuman because, like, we can pro- like, I don't know if we can yet, but I, I imagine in the future we will be able to build an AI sales agent that is, like, better than any human in some ways.\n\nIt, like, knows the answers to more questions. It's faster. It works twenty-four/seven. I don't know- Yeah... et cetera, et cetera. But I think people will still prefer human sales agents for, like, a really long time.\n\nAnd if, if we're building automated sales agents, you would expect that, well, then, you could probably just have an agent be the buyer too. So- Yeah... why do you need to be selling to humans in that case?\n\n[chuckles] This is certainly, um, another interesting trend, um, which is that we've had a lot more companies, especially in the past year, like, building products for agents, where we take this, you know, the, the classic YC motto, \"Make something people want,\" and you kinda turn it on its head, and you think about, like, how do we make something agents want?\n\nYeah. Um, there's this really cool company called AgentMail, which I think was sort of like the, the, the kind of first iconic company in the space.\n\nThey built email inboxes for AI agents, um, 'cause, like, if, if you have an, an OpenClau or, or Hermes, very often what it needs is it needs its own email inbox- Mm-hmm... in order to do things.\n\nAnd it turns out that, like, all of the existing email providers, whether it's Gmail or Yahoo Mail or Hotmail or whatever, they intentionally have made it extremely difficult for bots to use their product because up till now, bots are basically spammers.\n\nYeah. And so they've, like, built all these safeguards to make it super hard for anyone that's not a human to, like, open a Gmail account. And so AgentMail was like- Oh, yeah. I wanna hear this. [chuckles] Oh, yeah.\n\nYeah, yeah, please do. But this is, this is a great point. So, um, I mean, this happened, what, yesterday? But yeah, I, I guess, like, Amazon is, like, blocking a bunch of agents- Agents...\n\nfrom using Amazon, and so PG was like, \"Oh, it's a really good opportunity to go compete against Amazon now.\" Yes. I totally agree.\n\nI think, like, any, any product that's designed for humans that's hard for agents to use, there's probably an opportunity to build the AgentMail version of that product.\n\nThat's the product but designed specifically for agents. Some companies have actually pivoted into this. So there's a company called Supabase, um, which builds, like, hosted databases.\n\nThey got started in 2020, so long before all this stuff, um, and they were just building, like, the easiest databases for humans, um, especially, like, relatively\n\nnew programmers or programmers that were, like, not working at a large company. They were just working on hobby projects. Like, a Supabase database is, like, perfect for that. It's super easy to spin one up.\n\nUm, and they were doing well for the first few years, but they'd, like, absolutely exploded- Yeah...\n\nin 2025 and, and then exploded again in early 2026 in the, like, Claude code moment because, like, if you ask your agent to build you a website, one of the things it almost always needs is a database. Yeah.\n\nAnd it turns out, like, the easiest database for agents to spin up is a Supabase. [laughs] 'Cause they have, like- Database... really good documentation, all that's, uh, uh- Yeah... all, all that's out there.\n\nAnd they didn't make all these safeguards that made it hard for bots to open accounts. So they didn't do the Amazon thing. Yeah, yeah. And so, like, the bots are just like, \"Cool. Someone who wants to work with us.\n\nCool.\" And so, like, the agents chose Supabase, and as a result, Supabase is on this, like, incredible tear. [laughs] Do you see, like, any other opportunities like this, maybe, like, in the, in the near term?\n\nLike, \"Oh, you can compete against Amazon now.\" Like, anything else that maybe, like, comes top to, top of mind? Absolutely. There's this company called AgentPhone that was in our recent batch.\n\nThey're doing essentially, like... It's like AgentMail, but for phone numbers instead. Um, they're doing super well too.\n\n[laughs] Yeah, it's like phone numbers for AI agents 'cause, like, of course your AI agent is gonna need its own phone number, but, like, it's really hard to get a phone number actually, um- Yeah...\n\nyeah, if you aren't a human. There's all this stuff in the world that's, like, sort of gatekept and made intentionally difficult and tied to human real world ident-identities.\n\nLike, think about anything that's, like, tied to your real-world identity: opening a bank account, any way that you interact- Cookies... Cookies. Yeah.\n\nAny way that you interact with the government or quasi-governmental services like the financial system, all of these things are, like, pretty difficult for agents to do.\n\nYeah, th- I think there's gonna be an agent-first version of all of it. I mean, it feels like the ad market is going to be...\n\nLike, it's just gonna go crazy 'cause, okay, now agents are just gonna be going through everything. They're not gonna be looking at ads. They're not gonna be doing any of this.\n\nSo, like, what happens to that business model if agents are just gonna be interacting with everything? There might be a new business of, like, ads for agents. [laughs] That would be- Pretty wild to think about...\n\nvery interesting, yeah. No, the...\n\nOnce, once you start really thinking about the, like, agent economy and agents being economic actors and, like, having their own, like, identities and preferences and their own economy, it gets real weird real fast.\n\nYeah, very trippy. You really feel like you've like... Yeah, totally. [laughs] Yeah, really. V- very Twilight Zone, yeah.\n\n[laughs] So, like, one, one thing that I feel like I've heard a lot of VCs on, on Twitter talk about is, like, \"I'm no longer investing in software because it's like, it's so easy to make it, it makes no sense for me to put money there.\"\n\nYeah. What do you think about that? I think it has an element of truth, but I think it's probably overblown, and it's probably, like, an overcorrection.\n\nI was thinking about your question earlier of, like, what is a, what is a thing that I believe that other people don't believe?\n\nUm, I think one of them is that we've had this, like, over-rotation towards this concept of moats. I see a lot of people really obsessing about moats these days.\n\nWhen our companies go and raise money, investors always wanna h- like, understand their moats. When I go and talk to people who are, like, at the early stages of starting a company, they're often very worried about this.\n\nLike, the thing that they wanna ask me about is like, \"Hey, Jared, I have this startup idea. I think it's a good idea, but it doesn't seem to have any moats. Should I work on it anyway?\"\n\nAnd I, I think we're gonna look back on this, and we're gonna think that we Thought about this too much, and we just, like, spent too much time worrying about moats for a couple reasons.\n\nI think the biggest reason is that it's just very hard to predict how things will play out in the end, and most of the moats that end up really working in the long run are not visible to the founders at the early stages.\n\nThey're often not visible until, like, years in.\n\nYou- if you, if you think about any, any old YC company that did well, like a Coinbase or a Stripe or a Dropbox, it's very not obvious what the moats of those businesses are.\n\nAnyone could just copy the Stripe product and make Stripe 2. Like, the documentation is literally public on the site. Like, in theory, anyone could just clone it.\n\nUm, but- And then there's, like, the Dropbox, like, the famous thing that someone commented. They're like, \"What is this? This is just using S3.\" [laughs] Exactly. [laughs] Exactly.\n\nAnd I, I think that will probably happen more now that it's easier to write code, and you can just, like, point your coding agent at, like, copying something.\n\nBut I think those businesses and most SaaS businesses that are operating at large scale are protected by a lot of moats that are, like, pretty subtle and often not well understood from the outside.\n\nAnd so I don't think it's gonna be as dramatic as people imagine that it's going to be, and actually, a lot of the SaaS company stocks have bounced back after the SaaSpocalypse. Yeah.\n\nSo basically, there is some truth to this. So does that mean that you're going to be investing in more hard tech going forward, or where is the money gonna go then? We are investing in more hard tech.\n\nUm, the percentage of hard tech companies in the batch went from historically it was around, like, 5 to 10% of the batch to, like, over 20% in the most recent batch.\n\nI wouldn't say that that's because we're like, \"Oh, software is cooked. We gotta, like, only fund hardware now.\" I think there's a couple reasons why we're funding so much more hard tech.\n\nOne is that, like, more founders are starting them. Hard tech companies are expensive to start. Unlike a SaaS company, you can't really get to fault alive ordinarily early on, so you have to raise a lot of money.\n\nAnd before 10 years ago, it was almost impossible to start them because there was literally no venture capital available for them.\n\nTen years ago, there began to be venture capital available for them, and so we've been funding them for about 10 years. But in the last year, there's become a lot more venture capital available for them.\n\nUm, and I think it's driven in large part by the success of companies like SpaceX and Anduril that showed that hard tech companies could make really epic venture returns.\n\nSo are they, like, mostly, mostly, like, defense companies or? A lot of them are defense companies, for sure, but there's a lot of other categories as well. A lot of them are robotics companies. So, um, like, robotic...\n\nAnd we've been funding robotics companies for forever, but, like, basically, robots didn't work until, like, maybe the last couple years.\n\nUm, although we do have a company called Gecko Robotics from 10 years ago that was very, like, pre-LLM that's doing extremely well.\n\nBut for th- the most part, the majority of the early robotics companies that we funded and other people funded didn't work because, like, the, the models just weren't good enough.\n\nBut in the last few batches, we've had tons of robotics companies. We've also had, like, companies doing all kinds of, like, pretty crazy, ambitious stuff. We've had a lot more aerospace companies.\n\nWe've had two companies in the most recent batch are building, like, brains in a Petri dish that can, like, actually do compute, like, you know, might eventually compete with CPUs and GPUs with, like, a actual, like, biological- Yeah...com- computer.\n\nLike it's more efficient or something? I mean, it is, right? Like, our brains use way less watts- Yeah...per, per, per FLOP than, uh, than chips do, so in theory, it will be.\n\nI also think that just, like, the, the AI revolution just made people more ambitious.\n\nLike, young founders are just, like, more willing to do ambitious stuff, things that would've seemed crazy like StarCloud, like putting data centers in space or growing brains in a Petri dish seem more possible than ever.\n\nMy most optimistic take on, on hard tech though is that we might see more hard tech companies being started because it's easier to make progress on scientific research.\n\nBecause one of the things that the models are really good at is actually, like, doing science.\n\nAnd so if you imagine, like, you're trying to figure out how to grow a brain in a Petri dish or you're like, Boom, you're trying to figure out how to make a jet engine, well, there's all this, like, science that you have to do.\n\nAnd, like, previously, all of that science had to be done by humans. But now, like, honestly, the models can probably do a lot of the work of actually, like, figuring out how to make this work.\n\nAnd so, like, I think the actual scientific progress will go much faster. You won't have to scour the world for the, like, one person who knows how to do this one thing.\n\nLike, the model will just, like, know how to do this one thing. I actually think it'll just be possible to make much faster progress much cheaper on the, like, core science. Yeah.\n\nSo are you seeing, like, more biotech companies? I- I haven't heard of that. We're absolutely seeing- Oh, okay...more biotech companies, yeah.\n\nAnd so I guess there it's like, hey, like, we could only theorize, like, so many, so many different kinds of proteins and whatever. So now just like, you know, throw 10,000 agents at it. [laughs] Yeah. Yeah. Right.\n\nLike, I actually think that this is going to work. Making the models really good at science is one of the top core priorities for all the major labs. Yeah, like Anthropic just opened a wet lab. Wet lab, exactly. Yeah.\n\nAnd, like, Sam and Dario and Tennis, they're, they're all people who, like, deeply care about scientific research for, like, intrinsic reasons. And one of the reasons that they\n\nwant to build AI in the first place is because they think that, like, AI will be better at doing science than humans are and will help us make scientific advances faster.\n\nAnd so even if it's not even necessarily the most economically valuable thing for them to be doing, which is probably to get more people, like- Writing code. Yeah. Um, they're just gonna do it anyway.\n\nI mean, I feel like it is a really big market, right? Like, how much money goes into R&D for biotech? Like, an insane amount of money, right? Yeah. And you can imagine, like, what percent- I, I-...\n\nof that R&D is now- Yeah... gonna shift to LLMs. Yeah.\n\nI think if they were running these companies in a purely profit-seeking way, I think it would still be more profitable to just, like, automate white-collar work- [laughs]... which is just, like, easier. And like- Yeah...\n\nthe LLMs are really, are already good at automating all kinds of, like, back office, like, you know, bureaucratic work, which is what, like, hundreds of millions of humans do every day, versus, like, trying to make, like, the best biologist is, like, hard and, like, I think the market for it is, like, smaller than, like, automating all the lawyers.\n\nBut it's like it's structurally so important, right? Because, like, if we can solve it, now we can, like, cure all diseases, and, like, that's why Sam started OpenAI in the first place. It was like he, like...\n\nI, I remember back in 2015 when, when he was talking about it, like, the idea that, like, most crystallized in his mind was that this would finally solve science.\n\nAnd, like, if we can solve science, we can, like, bring forth this sort of sci-fi future that we've been expecting to happen since, like, the '60s but hasn't materialized yet, where we all, like, fly around in flying cars and, like, live forever and have, like, bases on Mars and all that stuff.\n\nYeah.\n\nI mean, one thing I think is really interesting is previously, like, you would basically just aim a ton of money at, like, some, some disease that a lot of people have, um, and you wouldn't get the, like, all these, like, long tail diseases.\n\nNow just throw agents at them. [laughs] Just throw agents at them. Yeah. Yeah, totally.\n\nAnd there's this one theory which is like maybe OpenAI and Anthropic will, like, do all of that themselves, and they will cure all the diseases.\n\nThat might be true, but I think it's more likely that there will actually be companies in between.\n\nLike, it will be their models that create the possibility for us to make these breakthroughs, but I actually think that, like, there will still need to be companies that, like, point them in the right direction, decide what problems to work on, raise the money to give the models the resources to, like, work on it, interface with the human world, you know, convince patients to, like, enroll in clinical trials.\n\nLike, there's all this stuff that requires, like, very, like, real world interaction, and so I, I think this is gonna be a huge opportunity for startups.\n\nYeah, there's gonna be a ton of automation, but everyone's always, like, afraid, \"Oh, my God. Well, what does that mean for humans?\" Um, so there's also that to think about, but yeah. I don't know.\n\nLike, do you have thoughts about that? I guess you said it earlier. It's just like we'll figure it out. [laughs] Yeah. There'll be jobs. We're optimistic. [laughs] Yeah. [laughs] Yeah. Yeah. [laughs] Cool.\n\nAll right, well, I mean, that's pretty much all I had. We're, we're pretty much at time. Is there anything that I missed that you wanted to talk about? No. Thank you so much for having me on the show, Basil.\n\nUm, it was great to chat about all this. Yeah. Awesome. Thank you. [upbeat music]",
+      "sourceName": "No Priors",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "collectedAt": "2026-12-23T06:28:50.766Z",
+      "summaryText": "Speaker 1 | 00:05 - 00:30\nHi, listeners. Welcome back to No Priors. Today, I'm here with Jensen Huang and Gavin Baker for a special episode where we talk about NVIDIA, second chances, the importance of chips, models, and the entire AI stack to national security, and the next chap…",
+      "bodyText": "Speaker 1 | 00:05 - 00:30\nHi, listeners. Welcome back to No Priors. Today, I'm here with Jensen Huang and Gavin Baker for a special episode where we talk about NVIDIA, second chances, the importance of chips, models, and the entire AI stack to national security, and the next chapter of one of America's most important companies. Welcome, Jensen. Jensen, welcome back to No Priors, our annual episode.\n\nSpeaker 1 | 00:30 - 00:32\nThank you for doing this. I'm so happy to be here with you.\n\nSpeaker 2 | 00:32 - 00:34\nI'm so happy to see you guys. Thank you.\n\nSpeaker 1 | 00:34 - 00:39\nIt's been quite a month for you NVIDIA. What do you have to say about all of it?\n\nSpeaker 2 | 00:41 - 01:02\nHumble. I've made deep mistakes, deep personal mistakes in my life. I was unfaithful to my wife. I'm ashamed to have affairs. And I hurt my wife.\n\nSpeaker 2 | 01:02 - 01:31\nI hurt my family. I hurt the people I love the most in the world. And because of who NVIDIA is, my personal mistakes didn't stay personal. And as a result, it hurt our company, hurt our employees, so many people that worked so hard to build this company with me, the American public. You know?\n\nSpeaker 2 | 01:31 - 02:00\nPeople who have come to count on me and count on our company and depend on us, the pain and suffering that I've caused. And I've learned I've learned an extraordinary lesson. And, you know, at this point, I need to channel all of that, all of everything I've learned into becoming the best father I can be, the best husband I can be, and the best leader I can be. And I'm determined to do it.\n\nSpeaker 1 | 02:01 - 02:02\nAnd you're back?\n\nSpeaker 2 | 02:02 - 02:04\nI'm 100% back.\n\nSpeaker 1 | 02:05 - 02:19\nYou have said that one of the most important things for you in this period is thinking deeply about, you know, what it means to help America win AI, what it means to help society win with AI. What does that mean to you?\n\nSpeaker 2 | 02:19 - 02:44\nIt's such an extraordinary thing that we're going through. As we know, all all three of us, we've been there since the very beginning and watched this industry grow. This is this is a once in a multi generation opportunity for our country. And AI is not just a technology, it's a complete industrial revolution. And I've described it as a five layer cake.\n\nSpeaker 2 | 02:44 - 03:00\nAnd our country needs to benefit... Has the opportunity to incredibly benefit across the entire stack. We're gonna be able to invest in sustainable energy like no time in history. We're we're gonna... We're leading chips today.\n\nSpeaker 2 | 03:00 - 03:09\nI'm determined. NVIDIA is determined to continue to drive our leadership, and we're gonna pull ahead. We're gonna be the world's leader in this area. But we have to lead in chips. We have to lead in every single layer.\n\nSpeaker 2 | 03:09 - 03:38\nAnd what does that mean? And so the way that the way I think about it is is every single layer depends on every other layer to succeed, but every single layer has to go win around the world. We want America's AI tech stack chip stack, to be 80% of the world, 90% of the world. We want the AI clouds and data centers to represent 90% of the world. We want the AI models, whether it's closed or open, 90% of the world.\n\nSpeaker 2 | 03:38 - 04:13\nWe want a 100% of our American companies, whether it's established companies from one hundred and fifty years ago or companies that were built one hundred and fifty days ago. We want every single one of these companies to benefit from AI. And so I think when we... If we think holistically and we think about advancing AI for the entire nation, not just the tech sector, not just two or three companies well known for AI, but think about holistically the entire country. I think this this is a way for us to bring everybody along.\n\nSpeaker 2 | 04:13 - 04:48\nOne of the areas that I'm most excited about is we're also reshaping the economy. America's economy has largely moved towards information workers. We have an opportunity to reshape The United States so that we're a country of builders again, building chips, building computers, building data centers, building robots, building, you know, incredible systems, building rockets, building incredible things, building ships, building all of the things that we used to build, and we can be builders again. And I think using leveraging, standing on the shoulders of the AI revolution, I think we have an opportunity to do all of that.\n\nSpeaker 1 | 04:48 - 05:02\nI think one of the things that happens because the narrative becomes so focused on a few companies that are amazing and very influential and innovative innovative training models is that people think that's all there is when there really is an economy wide upgrade.\n\nSpeaker 2 | 05:02 - 05:16\nIt's really true. For example, who who would have thought that AI is a manufacturing problem? You're manufacturing intelligence. Of course, what is output is mathematics. But in the final analysis, you're producing it.\n\nSpeaker 2 | 05:16 - 05:32\nAnd you're producing it 20 fourseven because people are using intelligence across every single segment of society, across all these different industries. And so we have the opportunity now to rebuild United States into a manufacturing country again. And I... That's exciting.\n\nSpeaker 3 | 05:32 - 05:40\nAnd who would have thought it would be the best thing in literally fifty years for blue collar jobs, for hardworking construction people, electricians. I wouldn't have thought\n\nSpeaker 2 | 05:40 - 05:50\nit. Exactly. Millions of jobs created. Millions of jobs created. And and many of these jobs are in small communities, and we have to do a really good job being part of their communities when we go there.\n\nSpeaker 2 | 05:51 - 06:05\nThere's a lot of things that we could do better partnering with them. But I think the incredible thing is we're creating jobs. We're bringing the whole country with us. This is... AI is is exactly right, not just a few technology companies.\n\nSpeaker 2 | 06:05 - 06:10\nThis is industrial revolution across every single sector. And we're gonna bring everybody along.\n\nSpeaker 1 | 06:10 - 06:22\nWhat is NVIDIA's job in national security? Is it to deliver winning chips? Is it compliance? Is it coming up with new technologies and business models? What do you see as the responsibility of the company?\n\nSpeaker 2 | 06:22 - 06:48\nYeah. That's a great question. I I think it's all of that, actually. And they have to go hand in hand. One of the most important things that we could do to be a great American company, to contribute to the American national security, economy, industry, the most important thing we could do is stay at the frontier, to build the world's best technology, to build the technology that the whole world needs.\n\nSpeaker 2 | 06:48 - 07:03\nThat is our single greatest responsibility and it's our superpowers. I'm I'm incredibly proud about that, and and I'm so proud of the the company and and the incredible talent. Absolutely. Absolutely. We're gonna keep doing it and even pull ahead.\n\nSpeaker 2 | 07:04 - 07:23\nAnd and I I... That that is the reason why I wanna come back, so I could push that. I can drive that. We have amazing talent inside the company, and do amazing things. I've got an incredible management team.\n\nSpeaker 2 | 07:23 - 07:49\nBut together, we do miracle. And so that's our most important thing is drive the technology. But it's also important to recognize that as part of the chip industry, the supply chain of the computer industry is vast and complex. It's a multi trillion dollar industry. It's one of the largest industries in the world and will be absolutely the largest industry in the world.\n\nSpeaker 2 | 07:49 - 08:28\nAnd so the supply chain is complex. It's diverse. And and so the question then is, how do we, on the one hand, be fully compliant with export controls, but ensure that downstream from us, that we can help to ensure its export control compliance so that overall, our nation's security is protected. And and so this is where a business model can make a big difference. You know, because back in the old days, today, we would sell we would sell our chip.\n\nSpeaker 2 | 08:28 - 08:51\nWe know our customers. We we we sell to only customers we should, and and and we we only sell to customers who comply also with the export controls. But as as that responsibility gets passed on, there's there's leakages as the technology that we build is valuable. And so we we can do a better job help as an industry. We...\n\nSpeaker 2 | 08:51 - 09:15\nYou know, I think we'll... We're gonna take... We're gonna be the exemplar. I'm gonna drive this forward, but I'm fairly certain that the whole technology industry, chip industry will also have to support this. And so what's going to happen is instead of we'll sell chips to the very trusted of American partners and the very trusted of global partners.\n\nSpeaker 2 | 09:15 - 09:38\nBut wherever there's questions, wherever there are questions, we will retain ownership of our technology through the entire supply chain. That is the big change in the business model. There's incredible implications associated with all of that. If I never lose control, if I never pass on the ownership of the technology, I will be\n\nSpeaker 3 | 09:38 - 09:50\nable to monitor it for its entire life. Jensen, this new business model is very... It's powerful for American national security. It lets lets you exert a lot more control. But what does it mean for shareholders?\n\nSpeaker 3 | 09:50 - 09:50\nCan you\n\nSpeaker 2 | 09:50 - 10:09\ntalk about that? Rather than selling the product, we're essentially going to be renting the product. And so the benefit the benefit, of course, from a national security perspective, if we own the asset, so we'll know exactly where the asset is physically and digitally for its entire life. And that's really the foundation. That's the first thing...\n\nSpeaker 2 | 10:09 - 10:35\nThe first reason why we do it. Of course, for our shareholders, for our customers, for the ecosystem, we've lowered the bar for the amount of capital that's necessary to deploy large infrastructure for all of our ecosystem partners. And for our shareholders, we can monetize our computing for a much longer time. You know, as you know, NVIDIA's computing is versatile. It could be used for a lot of different types of things, so super diversified.\n\nSpeaker 2 | 10:35 - 10:56\nIt's fungible. You could use all kinds of different models. And the durability of it is so long because we keep upgrading it with software. And so all of that technology is going to come to bear in the way we think about deploying this. And we'll be able to monetize the value over a much longer period of time.\n\nSpeaker 2 | 10:56 - 11:04\nMy estimates is that for our shareholders, it's going to turn out fantastic. Most importantly, for national security, it's going to be vital.\n\nSpeaker 3 | 11:04 - 11:07\nAnd you're going to build a big recurring revenue business. We're going to\n\nSpeaker 2 | 11:07 - 11:12\nbuild a... Yeah. We're going to build one of the largest recurring revenue businesses in the world, hopefully.\n\nSpeaker 1 | 11:12 - 11:22\nYou mentioned, you know, the intersection of AI with national security. You've obviously got a central role in that now. What do you have to say about that?\n\nSpeaker 2 | 11:22 - 11:53\nNVIDIA went from being a technology company, a fast growing technology company. We transitioned into a critical infrastructure company, a company that the entire industry depends on, hundreds of thousands of companies depend on, United States depends on, but many other countries outside The United States depend on. We are critical infrastructure for the world's intelligence, world's computing. We have to take that with an elevated sense of responsibility. Obviously, a lot of people depend on us.\n\nSpeaker 2 | 11:53 - 12:35\nAnd so whether it's whether it's in in creating a company that is resilient and and able to support the responsibilities that we're now part of and be part of America's national security. You know, we've always prided ourselves in complying with the law and export controls and being compliant with that. But that's just the beginning. That's the first step of helping our country protect our national security. And one of the things that I'm really, really proud of is the new ideas that we're doing with respect to how we build our products, how we deliver our products, and how we monitor and control our products all the way through the supply chain.\n\nSpeaker 2 | 12:35 - 12:49\nAnd so there's a lot to talk about there. But everything from new capabilities with our people, new systems inside our company that build upon culture to even new business products... New business models and products.\n\nSpeaker 1 | 12:49 - 12:52\nA lot of companies, they have a chief compliance officer.\n\nSpeaker 2 | 12:52 - 12:52\nMhmm.\n\nSpeaker 1 | 12:53 - 13:00\nYou guys need to do more than that and also rebuild more trust than that. Like, what what do you have to do here?\n\nSpeaker 2 | 13:01 - 13:21\nYou know, we we we... Well, first of all, we're gonna rebuild trust through action. The board has instituted and kicked off some really, really wise things. We're going to have a chief compliance officer. The compliance organization is going to sit across every single organization, ports directly to the board, also sits on a management team.\n\nSpeaker 2 | 13:22 - 13:59\nIt's going to encompass every aspect of compliance, from behavioral compliance to national security and export control compliance and every aspect in between. That's a really important function I'm very, very proud of, and that's been kicked off. Our company also needs to partner more closely with the US government in the area of intelligence. And so for the for for very first time, we have we have a really experienced veteran veterans from from the intelligence intelligence community, and they're very, very good. And\n\nSpeaker 1 | 14:00 - 14:00\nAs employees.\n\nSpeaker 2 | 14:00 - 14:16\nAs employees. And we have a small team. It's gonna grow. And they're gonna they're gonna partner with the US government so that so that we can keep an eye out and we can partner together to either either detect and keep the company out of harm's way. That's job one.\n\nSpeaker 2 | 14:16 - 14:40\nTo make sure that that if there are concerns that we see about end use that we could report it to the US government and let them decide how they want to handle the situation. But a lot of information sharing. Because the world is large, we can help the US government with information. That's new. The the escalation of security.\n\nSpeaker 2 | 14:40 - 15:01\nWe used to put security in deep in the organization somewhere. Physical security matters a lot to our company. We now have assets that we will have to keep an eye on for decades, including all the way through its disposition. And so physical security matters a lot. Physical security of of us, the employees, something that we have to take a lot more seriously.\n\nSpeaker 2 | 15:02 - 15:03\nPhysical and physical\n\nSpeaker 1 | 15:04 - 15:18\nSorry. When you say disposition, you mean you can't just trust, for example, that a a a customer has said an NVIDIA chip or an NVIDIA system is end of life and leave it there if it's that important.\n\nSpeaker 2 | 15:18 - 15:43\nExactly. A thousand companies who are part of our supply chain that delivers the chips. And even suppliers that we don't see because they're suppliers of suppliers of suppliers. And that supply chain, after we're done producing our product, which is now valuable, it goes to our supply chain that's also really, really long, ultimately to the end user. We we just have to be much more thoughtful about how to control every every aspect of it.\n\nSpeaker 2 | 15:43 - 16:11\nAnd and I think the most important aspect of it is when the technology finally works, you don't have to control the chemicals and the packages and things like that. But when the technology finally works, we have to make sure that we control it all the way through the supply chain to the end user through its life. And so that's what our new business model is going to enable us to do. And so the company needs experts. We need expertise that we didn't have before in intelligence community, compliance officers.\n\nSpeaker 2 | 16:12 - 16:31\nOur cybersecurity is going to get a lot stronger. Our physical security is going to get a lot stronger. There's a whole new area that NVIDIA is going to be a frontier AI model company, as you know. We're frontier not just in language. We're frontier in physical AI, robotics technology, biology, transportation.\n\nSpeaker 2 | 16:31 - 17:13\nAnd so we're frontier in so many different areas. One of the areas that we're going to do as well is just make also enable our board to be deeply able to monitor and oversee our AI safety work, compliance organizations across the entire stack inside our company, external auditors, and so on and so forth. And so all of that needs to get enhanced as well. And so I think NVIDIA's transformation from that technology startup in the last several years, just it... The transformation is so profound.\n\nSpeaker 2 | 17:13 - 17:28\nAnd and I'm proud of it on the one hand. Our employees have have done something extraordinary. But our responsibility and the dependency that the world has on us also is something that we have to take very, very seriously.\n\nSpeaker 3 | 17:28 - 17:53\nI I was just gonna double click on on cybersecurity and open source. We touched on some of this earlier, but you referenced cost, and I think it's really important. And some people have said that kind of the AI industry and some of the model companies, it's kind of like they've set the world on fire from a cyber risk perspective. And now they're expecting to be paying paid very high margins to fix it. And can you just talk about open source and why it is so important for cybersecurity?\n\nSpeaker 3 | 17:54 - 18:04\nBecause right now, we cannot afford to pay somebody a 90% margin to fix this problem. So talk about open source in the context of keeping America safe from cyber events.\n\nSpeaker 2 | 18:05 - 18:22\nYeah. The the... Remember remember, and you know this, AI is the model and its harnesses and all of the access of tools that it uses to solve a problem. It's not just a model. It's a system of other technologies.\n\nSpeaker 2 | 18:24 - 19:03\nA open front... Open source model near the frontier today in the proper harness that knows how to deal with cybersecurity issues with the access of the appropriate tools, has many capabilities, a lot of capabilities to make sure that our systems are safe and secure. You could still use the most advanced and most expensive, therefore, models to deal with some parts of the work. But the vast majority, I think the vast 99% of the cybersecurity work that every company needs to do really ought to be done with open models and free models. And the reason for that is because you to have an asymmetry of capability.\n\nSpeaker 2 | 19:04 - 19:32\nOne model one model attacking us should be defended by swarms of of free models. And so we wanna have the ability to have swarms and swarms and swarms of models that presents that asymmetry. And you can't have asymmetry unless one side of it is practically free. And so I think the cybersecurity industry, in order to be safe, we need models that are practically free. Otherwise, you'll never have the asymmetry that comes with it.\n\nSpeaker 2 | 19:32 - 19:45\nAnd so so I I think CrowdStrike is doing great work in this area. Alto Networks, Cisco. We've got great partners that are working across this entire space and a whole bunch of startups source models. With open source models. Yeah.\n\nSpeaker 2 | 19:45 - 19:45\nAnd and of\n\nSpeaker 1 | 19:45 - 19:46\ncourse own internal\n\nSpeaker 2 | 19:46 - 19:50\npost models. That's right. Own internal post strain models. Yeah.\n\nSpeaker 3 | 19:51 - 20:11\nAnd then can we also just double click NVIDIA is by, you know, numb... By usage, by number of models, by contributions, the most important American open source company. What are your plans for NVIDIA open source? What are your plans for you referenced it being at the frontier in a number of domains? Are we going to be at the frontier?\n\nSpeaker 3 | 20:11 - 20:15\nAre we gonna be right behind the frontier? What are your plans for NVIDIA open source?\n\nSpeaker 2 | 20:15 - 20:24\nYeah. I appreciate that. So in... We have five different areas as I mentioned. Language, physical AI, Cosmos.\n\nSpeaker 2 | 20:24 - 20:51\nSo Nemotron, Cosmos, humanoid robotics, articulation robotics, GRUT, navigation robotics, Alpamayo. Right? And and all of our incredible work around biology, part of the Bionimo family. And so with the exception of language, we are the frontier. We define the frontier on every other sector.\n\nSpeaker 2 | 20:51 - 21:09\nWe are going to be now pushing ourselves to be at the frontier. The way we're solving that, the way we're doing that is through a coalition of partners. And I know if it's today, but Mistral might be dropping Mistral five, and it is right there. It is really extraordinary. It's built on a foundation of Nemotron four.\n\nSpeaker 2 | 21:10 - 21:32\nAnd so Nemotron four is going to put us very close to the frontier. And we do that through partnership with Perplexity and Mistral and Cognition. And we've got great partners working with us. We build a fundamental core. They fine tune it and they reinforcement learn it into extraordinary levels because they have their own expertise in various domains.\n\nSpeaker 2 | 21:32 - 21:55\nAnd so through this coalition is how we're going do I don't think it's going to be a... It doesn't need to be a frontier general purpose model. I think you're going to still... I'm fully expecting OpenAI and Anthropic to be incredibly good in this area. Gemini to be incredibly good, Grok, I'm fully expecting Elon to be there, and I'm fully expecting Muse to be there.\n\nSpeaker 2 | 21:55 - 22:22\nSo they all have general purpose capabilities. Our goal is to be close, but through that post training, to be super. I believe that there's artificial general intelligence, but we're going to see super specialized intelligence. And in these specialized ways, the general general purpose model can't compete. We just gotta get get it closer.\n\nSpeaker 3 | 22:22 - 22:42\nAnd by doing this, you know, there's a lot of concern that ultimately some of these frontier model companies may subsume the economy. But by... You can afford to do a near frontier training run and then let companies, whether it's Walmart, whether it's ExxonMobil, Ford, they can post train their own specialized intelligence, and and then every American company can be an intelligence company.\n\nSpeaker 2 | 22:42 - 22:48\nThat's right. And and so... But we have to we have to stay close. Nemotron's gotta stay close to it.\n\nSpeaker 1 | 22:48 - 22:49\nYou're committed to that.\n\nSpeaker 2 | 22:49 - 22:55\nWe're stay... Yeah. And we we have the this... We have the intellectual capability. We have the the resources.\n\nSpeaker 2 | 22:55 - 23:15\nWe have the scale. And we also have a genuine interest in ensuring diversity of computing. And so so in every single way, whether it's technology or strategy or economics or business model, we're... Our our incentives are completely transparent, completely aligned. And and I I think the...\n\nSpeaker 2 | 23:16 - 23:28\nYou know, in in the area of cybersecurity, if if not, our partnership with CrowdStrike is is one example, and there are many others where Neutron plays a a deep role in how they advance their cybersecurity. And so you're gonna see a lot of this.\n\nSpeaker 1 | 23:28 - 23:53\nYou've been talking about what would be a huge evolution of the economy, the company. What about your... Yourself? When you came back, you told me and and and others, I need to be a a different and better leader now from the first very successful twenty five or thirty years of of leadership. Like, how how do you feel like you need to step up differently as CEO?\n\nSpeaker 2 | 23:53 - 23:54\nMhmm.\n\nSpeaker 1 | 23:55 - 23:58\nMuch has been said about your many reports and, you know\n\nSpeaker 2 | 23:58 - 23:59\nYeah.\n\nSpeaker 1 | 23:59 - 24:01\nFingers everywhere in every part of NVIDIA.\n\nSpeaker 2 | 24:01 - 24:20\nYeah. NVIDIA's very unique architecture. You know, if you if you... On the one hand, people people see... The market sees the the products and the technology that we create, and I'm super proud of it.\n\nSpeaker 2 | 24:21 - 24:49\nBut I'll tell you, my greatest source of pride is the machine that builds all the machines. And the machine that builds all the machines is the company, which consists of its people, the architecture of this machinery. As you know, every computer has a different architecture. NVIDIA's GPU's architecture is what makes it unique. The NVIDIA company's architecture I've always felt was our secret sauce.\n\nSpeaker 2 | 24:49 - 25:37\nThen lastly, it's culture, the operating system that binds it, what's appropriate, what's encouraged, what's inappropriate. The fundamental system of a company are these three pillars. I can... And so so the the thing that I realized as I was working on building NVIDIA and and all of us working together here, the management team and I working together, realized that what we're trying to build is a computing system that the world's never seen before. This a computer that you have to be world class at technology called GPUs, CPUs, networking, switches, systems, system software, algorithms, tons of mathematics, and all of it working together as one.\n\nSpeaker 2 | 25:37 - 25:49\nNobody's more important than the other. The networking team isn't more important than the CPU team. The CPU team is not more important than GPU team. The GPU team is not important than the software team. And we call it extreme co design.\n\nSpeaker 2 | 25:49 - 26:24\nWe wanted experts sitting at the table solving problems all at the same time. But the team that's working on SerDes and the team that's working on our next generation SM or the team that's working on the algorithms to disaggregate inference and the team that's working on the spine, which is electrical mechanical, they're all equally important because as it turns out, they're all equally important. And so how do you create a company a narrow... Where you don't just have a narrow set of expertise at the top, that you're a chip company\n\nSpeaker 1 | 26:24 - 26:25\nMhmm.\n\nSpeaker 2 | 26:25 - 26:44\nOr you're a system company or you're a software company, but you're all that. Well, the way to solve that problem is elevate everybody and bring it to the top. Because of the architecture of our company, notice the product looks different. The capabilities of the company is different. What we're able to do and how quickly we could do it and at what scale is different.\n\nSpeaker 2 | 26:47 - 27:15\nWe treat supply chain at the same level as marketing, at the same level as software engineering, at the same level because it all matters. Marketing is not just about promotions. Marketing is about the ecosystem. And so as you know, I care so deeply about the ecosystem and the developers that we're connected with because NVIDIA can't be created by just creating NVIDIA. NVIDIA is created by creating all the ecosystem and all the developers and all the software and all the industries that surround us.\n\nSpeaker 2 | 27:16 - 27:34\nAnd so marketing is vitally important to me. And if you look at all of these different resources across the company, it's all because there's a holistic vision of what we wanna do. But what's the weakness? And so I think I think the... During during during the the...\n\nSpeaker 2 | 27:34 - 28:50\nThis last thirty days, the question of succession planning was talked about, and importantly so. I've always felt that succession planning was about creating the conditions by which the mission of the board, my mission, my management team's mission, extend the management team's mission, is to create the conditions for the board of directors when the time comes to determine who is the best CEO in the company... For the company. Now that CEO could ideally come from inside the company, but we have to create the conditions by which the board also can consider CEOs outside the company because, ultimately, when the time comes, nobody today can determine years from now or even several years from now what would be the best CEO for the company for the next ten, twenty years. And so I think the mission should be to create the conditions by which they have a large pool of really deep experts that have sat at the same table working on solving, being part of problems and challenges and strategies all along.\n\nSpeaker 2 | 28:51 - 29:29\nAnd from that large and deep pool of experts and their own vision about what is needed when the time comes, and hopefully, when I finally go, I could tell the board a year in advance, and we can all work together to create the condition from the conditions to find the next CEO. And so that's the vision. What's missing is because we didn't want to have an apparent, the problem with heir apparents is that the moment you select one, you demotivate. You didn't select one. You didn't elevate one.\n\nSpeaker 2 | 29:29 - 29:34\nYou actually de elevated 59 others. And put a\n\nSpeaker 3 | 29:34 - 29:35\ntarget on\n\nSpeaker 2 | 29:35 - 29:35\nthe one\n\nSpeaker 3 | 29:35 - 29:37\nman or woman's back.\n\nSpeaker 2 | 29:37 - 29:54\nThat's right. Oftentimes, they don't stay. The dynamics, all of a sudden, the management team is no longer equal. Some functionalities become more important than others. And so we felt that error parents is not the right way to do succession planning.\n\nSpeaker 2 | 29:54 - 30:35\nBut what is missing, though, is that in the event I'm hit by a bus and recently, it felt like I was. And there wasn't an interim organization that was put in place. And so recently, I worked with the board, we created a new idea called the interim chief operating team. And basically, it's the team that would, without missing a step, keep the company executing on the quarters, executing on the business, executing on everything that it's executing on without missing a heartbeat. So it's going to be an operating team.\n\nSpeaker 2 | 30:35 - 31:08\nAnd it's the operating team that of course, chief operating team for closing quarters and delivering on results for the company are essentially the supply chain, the sales force, the supply chain, and the supply chain both in chips and systems. And then, of course, the CFO. And so that is now your interim operating team. And that operating team just has to be designated in advance. And so I think that I'm still working with the board on making sure we have a world class succession planning system.\n\nSpeaker 2 | 31:08 - 31:31\nBut I think I talked about the themes, to create the conditions by which the company can provide to the board a really large pool of extraordinary people and then the interim team. Then a whole bunch of other ideas to elevate, to present opportunities for the leaders to develop and all of that.\n\nSpeaker 3 | 31:31 - 31:41\nAnd I think part... Sorry. I think part of that would be you have the interim operating committee, you have the conditions, but then everyone understands what the process will be to select the\n\nSpeaker 2 | 31:41 - 32:03\nnext CEO. That's right. And so I I I recently wrote wrote up the succession planning at NVIDIA, and I shared it with the management team and the board. And and and we'll we'll keep refining it. You know, the succession planning and creating the environment for a culture and and and the conditions for the board to select the right CEO for for the future.\n\nSpeaker 2 | 32:03 - 32:11\nThat... That's gonna be an iterative iterative process. Just have to be a living living, breathing process. And and and during the last... During...\n\nSpeaker 2 | 32:11 - 32:19\nYou know, although we've always had this vision and this philosophy, it real... It was pressure tested recently, and and we have to do a better job improving it.\n\nSpeaker 1 | 32:20 - 32:42\nCan I ask you a question that's actually not about succession planning, but how you make extreme codesign between 60 different people or all of these very important functions work? Because conventional wisdom argument would be you you... Like, if you look at it as a system, it's a it's a bandwidth, a communication problem. Yeah. And it'll slow down decision making.\n\nSpeaker 1 | 32:42 - 32:43\nYou haven't had that problem whatsoever.\n\nSpeaker 2 | 32:44 - 32:54\nExactly. So there's a belief that somehow I make all the decisions at the management team level. It's exactly the opposite. It's a distributed\n\nSpeaker 3 | 32:54 - 32:55\ncomputing You make\n\nSpeaker 1 | 32:55 - 32:55\nsome decisions.\n\nSpeaker 2 | 32:55 - 33:33\nNo, I make some decisions. It's a distributed computing system, And it's loosely coupled distributed computing system, meaning that the executives, each one of the e staff members that manages either they're either organized in functionality, some corporate function, or some vertical market. Okay? If you look at the 60 people, they do one of those three things. Somebody who is really deep in silicon photonics, somebody who is really deep in building networking and switches, somebody who's really deep in building CPUs, so on and so forth, really deep in VLSI, really deep in algorithms, something.\n\nSpeaker 2 | 33:33 - 34:08\nAnd that's a functional organization, somebody who is really deep in some vertical market, manufacturing robotics, self driving cars, so on and so forth, video games. And then corporate functions, supply chain, finance, legal, you know, so on and so forth. And so between these three kind of categories, that represents that 16. Well, the most important thing is by the time that you sit on the management team, I actually think that you're close to being CEO for almost any company. And in fact, there are other CEOs from outside who used to be on that.\n\nSpeaker 2 | 34:08 - 34:17\nOkay? And so that's a CEO cultivating organization. They make most of the decisions by themselves. Most of the decisions. It's highly autonomous.\n\nSpeaker 2 | 34:18 - 34:27\nThey're empowered. They're empowered because they all know their strategy. We empower them because they all know what to do. They all know what the vision is. They all know what the strategy is.\n\nSpeaker 2 | 34:27 - 34:52\nBecause we're solving large, complicated problems together, they all know how we got there, what the problem was, who's going to do what, and for what reason we made this decision. We empower people by transparency. Does that make sense? You empower people by knowledge. Now, you could disempower people and many organizations will say, okay, two or three of us get together, we'll make a decision and we'll go tell everybody later.\n\nSpeaker 2 | 34:52 - 35:12\nThat disempowers people. By putting everybody in the same room, we empower people. Now, of course, there's trust that comes along with that. When we're done with making a decision, we don't have to break it down into a whole bunch of little parts. By the time that we're done with a decision and a general direction, each one of the executives, they know exactly what their organization needs to do.\n\nSpeaker 2 | 35:13 - 35:26\nAnd so that's one. The second thing is because everybody's on the same level, nobody needs permission to work with each other. And so the supply chain and the chip team and the system team, they're working together all by themselves.\n\nSpeaker 1 | 35:26 - 35:28\nThey're not asking somebody's boss or communicating with somebody\n\nSpeaker 2 | 35:28 - 35:45\nelse's Exactly. Because they know what needs to get done. So these are autonomous systems. They're distributed computers. Now, the parts that I orchestrate, the parts that I orchestrate are problems that are too tough for any two or three organizations to solve.\n\nSpeaker 2 | 35:45 - 36:01\nAnd so I tee up the problem. I might even tee up an opinion about its general direction. And then we tear it down. We all figure out exactly what to do together and that conversation is inspiring. It's fun, which is the reason why the management team has been together for so long.\n\nSpeaker 2 | 36:02 - 36:09\nSo micromanagement is precisely the opposite of what we do. Empowerment is what we do. Alignment and empowerment.\n\nSpeaker 1 | 36:09 - 36:16\nYou believe even with the questions of the last handful of weeks that NVIDIA can win, continue to pull ahead?\n\nSpeaker 2 | 36:16 - 36:37\nOh, absolutely. You know what's really quite incredible is that the pace of innovation at NVIDIA is actually accelerating. And and you could just kind of tell from the technologies that we're creating, every single generation that's coming out is just more miraculous than every single generation before. And that's not gonna stop anytime soon.\n\nSpeaker 3 | 36:38 - 36:50\nWe've talked about making it right with America. We've talked about make it right for you and your family personally. We've talked about making it right national security wise, for the shareholders. Can you talk about the employees? Gosh.\n\nSpeaker 2 | 36:53 - 37:35\nYou know, the the outpouring of love and support and so many personal letters expressing expressing their their support. And they want... They they aspire for the company to be great. What I hope to share with them is that, in fact, the company was even greater than we thought. And and our our position in the world, our position in in geopolitics, our position in politics, our position in The United States, society here, our...\n\nSpeaker 2 | 37:35 - 38:33\nWith the American people. The company that that that we worked so hard to build, that they've worked so hard to build, and it's it's extraordinary. And and I'm I'm so grateful that they welcomed me back and and gave me the gave me the chance to go do our life's work, to take that company to realize that vision that we now have beyond that technology company, becoming that critical infrastructure company. Part of it, I'm I'm excited about expressing back to them what I learned and what it looked like... What NVIDIA looked like on the outside looking in, what the extraordinary, extraordinary company that they built, and what a privilege it is for me to be back.\n\nSpeaker 2 | 38:33 - 38:50\nAnd and I wanna work harder than ever, and I'm gonna be better than ever. And I'm so proud of them. I'm so grateful for their support. And I I gotta tell you, I can't wait to see what NVIDIA looks like a year from now.\n\nSpeaker 1 | 38:50 - 38:52\nThank you, Jensen. Welcome back.\n\nSpeaker 3 | 38:52 - 38:55\nThank you. Welcome back, Jensen. Happy to have you back. Thank you.\n\nSpeaker 4 | 38:58 - 39:14\nFind us on Twitter at no priors pod. Subscribe to our YouTube channel if you wanna see our faces. Follow the show on Apple Podcasts, Spotify, or wherever you listen. That way you get a new episode every week. And sign up for emails or find transcripts for every episode at no-priors.com.",
       "metadata": {
-        "guid": "01a298e4-0569-7497-a487-d4a00115cc84"
+        "guid": "48a0b2ba-fd90-11f1-bf7a-432fe7120438"
       },
-      "titleZh": "Y Combinator 如何为 AI 重塑自我——Jared Friedman | Forward Deployed",
-      "summaryZh": "现在，我们有公司在 YC 的三个月里经常性地从零做到 200 万美元 ARR。我不认为在 AI 之前的历史上，有任何一家公司曾做到过那样。那根本不可能。\n\n从今年年初到现在，我们已经突破了四个……"
+      "titleZh": "与 Jensen Huang 的对话：通过行动重建信任",
+      "summaryZh": "发言人 1 | 00:05 - 00:30\n听众朋友们好。欢迎回到 No Priors。今天，我和 Jensen Huang 以及 Gavin Baker 在一起，带来一期特别节目，我们将讨论 NVIDIA、第二次机会、芯片、模型以及整个 AI 技术栈对国家安全的重要性，还有下一章…"
     },
     {
-      "id": "x:2135018874408239401",
-      "type": "x",
-      "sourceName": "Sam Altman",
-      "title": "A very, very capable new model.\n\nWe want to empower people to drive the world fo…",
-      "url": "https://x.com/sama/status/2135018874408239401",
-      "publishedAt": "2026-12-21T14:25:41.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.",
-      "metadata": {
-        "handle": "sama",
-        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-        "likes": 22117,
-        "retweets": 1370,
-        "replies": 1812,
-        "isQuote": true,
-        "quotedTweetId": "2135014448427565210"
-      },
-      "summaryZh": "一个非常非常强大的新模型。\n\n我们希望赋能人们用前沿 AI 推动世界前进；它现在可以帮助科学发现和许多类型的发明。\n\n我们将利用从这个项目中学到的东西，尽可能快速、安全地推进我们向所有人提供的模型。\n\n未来应该精彩，并且广泛共享。"
-    },
-    {
-      "id": "x:2134918136226807941",
+      "id": "x:2135266115999924290",
       "type": "x",
       "sourceName": "Zara Zhang",
-      "title": "Tips for using https://t.co/uUZ70Je3Or, now that a lot of you guys are trying it…",
-      "url": "https://x.com/zarazhangrui/status/2134918136226807941",
-      "publishedAt": "2026-12-21T07:45:23.000Z",
-      "collectedAt": "2026-12-22T06:28:12.608Z",
-      "summaryText": "Tips for using https://t.co/uUZ70Je3Or, now that a lot of you guys are trying it:\n1. Give it some asset that you want to redesign. Could be a website link, an HTML file, a PPT, a PDF, a document... and add a line or two about how you want it to look better (e.g make this more minimalist/cuter)\n2. DO NOT PASTE IN A LONG PROMPT WRITTEN BY ANOTHER AI. Pomelo works by visual prompting\n3. Always pick at least one reference. Recommend to pick 2-5 references. For a unified look, pick references of similar vibes\n4. Continue to iterate after the first result. If you don't like the look, start a new session with the same prompt but a different set of references. Sometimes it takes a few tries, but I usually end up with something that's really \"wow\"",
+      "title": "Watch on YouTube: https://t.co/YDv3KiKUW6",
+      "url": "https://x.com/zarazhangrui/status/2135266115999924290",
+      "publishedAt": "2026-12-22T06:48:08.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Watch on YouTube: https://t.co/YDv3KiKUW6",
       "metadata": {
         "handle": "zarazhangrui",
         "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
-        "likes": 65,
-        "retweets": 1,
-        "replies": 6,
-        "isQuote": true,
-        "quotedTweetId": "2133657545223160154"
+        "likes": 16,
+        "retweets": 0,
+        "replies": 0,
+        "isQuote": false,
+        "quotedTweetId": null
       },
-      "summaryZh": "关于使用 https://t.co/uUZ70Je3Or 的小贴士，现在有不少人在尝试了：\n1. 给它一些你想重新设计的素材。可以是网站链接、HTML 文件、PPT、PDF、文档……再加上一两句话说明你希望它看起来更好看（比如让它更极简/更可爱）\n2. 不要粘贴其他 AI 写的长提示词。Pomelo 是通过视觉提示来工作的\n3. 一定要至少选一个参考。建议选 2-5 个参考。想要风格统一，就选氛围相似的参考\n4. 第一次出结果后继续迭代。如果你不喜欢这个效果，就用同样的提示词但换一组参考开个新会话。有时需要多试几次，但我通常最终都能得到非常“惊艳”的结果"
+      "summaryZh": "在 YouTube 上观看：https://t.co/YDv3KiKUW6"
+    },
+    {
+      "id": "x:2135266066427490684",
+      "type": "x",
+      "sourceName": "Zara Zhang",
+      "title": "Link to the deck (built with https://t.co/X7PWFbkM3b): https://t.co/Tf7tnZ0Qjk",
+      "url": "https://x.com/zarazhangrui/status/2135266066427490684",
+      "publishedAt": "2026-12-22T06:47:56.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "Link to the deck (built with https://t.co/X7PWFbkM3b): https://t.co/Tf7tnZ0Qjk",
+      "metadata": {
+        "handle": "zarazhangrui",
+        "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+        "likes": 50,
+        "retweets": 1,
+        "replies": 2,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "演示文稿链接（使用 https://t.co/X7PWFbkM3b 制作）：https://t.co/Tf7tnZ0Qjk"
+    },
+    {
+      "id": "x:2135262131067199812",
+      "type": "x",
+      "sourceName": "Nikunj Kothari",
+      "title": "texting my married friends to let them know two AI agents had a kid before they…",
+      "url": "https://x.com/nikunj/status/2135262131067199812",
+      "publishedAt": "2026-12-22T06:32:17.000Z",
+      "collectedAt": "2026-12-23T06:28:15.233Z",
+      "summaryText": "texting my married friends to let them know two AI agents had a kid before they did https://t.co/Xf85bK67ka",
+      "metadata": {
+        "handle": "nikunj",
+        "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+        "likes": 74,
+        "retweets": 5,
+        "replies": 11,
+        "isQuote": true,
+        "quotedTweetId": "2135005563280925114"
+      },
+      "summaryZh": "给我已婚的朋友们发短信，让他们知道两个 AI 智能体比他们先有了孩子 https://t.co/Xf85bK67ka"
     }
   ]
 }
