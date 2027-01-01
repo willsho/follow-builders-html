@@ -1,0 +1,642 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T15:09:54.944Z",
+  "items": [
+    {
+      "id": "x:2138882026581422112",
+      "type": "x",
+      "sourceName": "Nikunj Kothari",
+      "title": "Heading to Dubai, after a decade, for the weekend on the way back to SF..\n\nFirst…",
+      "url": "https://x.com/nikunj/status/2138882026581422112",
+      "publishedAt": "2027-01-01T06:16:28.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Heading to Dubai, after a decade, for the weekend on the way back to SF..\n\nFirst time with kids (5/2). \n\nAny recommendations on must do things? \n\nOr places to eat?",
+      "metadata": {
+        "handle": "nikunj",
+        "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+        "likes": 4,
+        "retweets": 0,
+        "replies": 6,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "十年后重返迪拜，回旧金山的路上顺便过个周末。。\n\n第一次带孩子（5岁/2岁）。\n\n有什么必做的事情推荐吗？\n\n或者吃饭的地方？"
+    },
+    {
+      "id": "x:2138871308331160024",
+      "type": "x",
+      "sourceName": "Swyx",
+      "title": "today i was randomly reminded that i vibe named my own neighborhood of san franc…",
+      "url": "https://x.com/swyx/status/2138871308331160024",
+      "publishedAt": "2027-01-01T05:33:52.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "today i was randomly reminded that i vibe named my own neighborhood of san francisco and the nytimes just rolled with it and made it official without crediting me lol https://t.co/AXP3MP70qo",
+      "metadata": {
+        "handle": "swyx",
+        "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+        "likes": 37,
+        "retweets": 0,
+        "replies": 3,
+        "isQuote": true,
+        "quotedTweetId": "1952438203878969604"
+      },
+      "summaryZh": "今天我突然想起来，我随手给自己在旧金山的街区起了个名字，结果《纽约时报》直接照单全收，还当成官方说法，也没提我一句 lol https://t.co/AXP3MP70qo"
+    },
+    {
+      "id": "x:2138862670401171589",
+      "type": "x",
+      "sourceName": "Swyx",
+      "title": "@mntruell @amanrsanger trash chutes (one shot). compare with https://t.co/AWE8Iy…",
+      "url": "https://x.com/swyx/status/2138862670401171589",
+      "publishedAt": "2027-01-01T04:59:33.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "@mntruell @amanrsanger trash chutes (one shot). compare with https://t.co/AWE8IyHAu9 https://t.co/XCVOEwP8WE",
+      "metadata": {
+        "handle": "swyx",
+        "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+        "likes": 3,
+        "retweets": 0,
+        "replies": 0,
+        "isQuote": true,
+        "quotedTweetId": "2137812109560102977"
+      },
+      "summaryZh": "@mntruell @amanrsanger 垃圾滑道（一次成型）。对比一下 https://t.co/AWE8IyHAu9 https://t.co/XCVOEwP8WE"
+    },
+    {
+      "id": "x:2138860397189124410",
+      "type": "x",
+      "sourceName": "Peter Yang",
+      "title": "Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all…",
+      "url": "https://x.com/petergyang/status/2138860397189124410",
+      "publishedAt": "2027-01-01T04:50:31.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom's CT scans, debate, and then give me a recommendation.\n\nI made some cool 3D demos too but this is where (I hope) AI can really make a difference. https://t.co/iepSmmX6tW",
+      "metadata": {
+        "handle": "petergyang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+        "likes": 70,
+        "retweets": 0,
+        "replies": 13,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "用 @t3dotcodes 跨年：让三个 AI（Grok、Neon、Opus 全开高档）独立审阅我妈妈的 CT 扫描，互相辩论，然后给我一个建议。\n\n我还做了一些很酷的 3D 演示，但这才是我（希望）AI 真正能发挥作用的地方。https://t.co/iepSmmX6tW"
+    },
+    {
+      "id": "x:2138853131857645775",
+      "type": "x",
+      "sourceName": "Peter Yang",
+      "title": "@t3dotcodes Hey @t3dotcodes team, are there plugins and connectors to T3 code? e…",
+      "url": "https://x.com/petergyang/status/2138853131857645775",
+      "publishedAt": "2027-01-01T04:21:39.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "@t3dotcodes Hey @t3dotcodes team, are there plugins and connectors to T3 code? e.g., to Google Drive, etc",
+      "metadata": {
+        "handle": "petergyang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 2,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "@t3dotcodes 嗨 @t3dotcodes 团队，T3 code 有插件和连接器吗？比如连接到 Google Drive 之类的"
+    },
+    {
+      "id": "x:2138852796338524384",
+      "type": "x",
+      "sourceName": "Swyx",
+      "title": "Grok 5 \"explain how a car works\"\n\noneshot output\n\n@mntruell @amanrsanger cooked…",
+      "url": "https://x.com/swyx/status/2138852796338524384",
+      "publishedAt": "2027-01-01T04:20:19.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Grok 5 \"explain how a car works\"\n\noneshot output\n\n@mntruell @amanrsanger cooked https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ",
+      "metadata": {
+        "handle": "swyx",
+        "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+        "likes": 56,
+        "retweets": 3,
+        "replies": 33,
+        "isQuote": true,
+        "quotedTweetId": "2138821705309241763"
+      },
+      "summaryZh": "Grok 5「解释一下汽车是怎么工作的」\n\n一次生成的结果\n\n@mntruell @amanrsanger 绝了 https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ"
+    },
+    {
+      "id": "x:2138832658750939422",
+      "type": "x",
+      "sourceName": "Amjad Masad",
+      "title": "Took two weeks for the world to find the compute multiples Anthropic was trying…",
+      "url": "https://x.com/amasad/status/2138832658750939422",
+      "publishedAt": "2027-01-01T03:00:18.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa",
+      "metadata": {
+        "handle": "amasad",
+        "bio": "ceo @replit. civilizationist",
+        "likes": 955,
+        "retweets": 54,
+        "replies": 53,
+        "isQuote": true,
+        "quotedTweetId": "2134173987920113918"
+      },
+      "summaryZh": "世界花了两周时间才发现 Anthropic 试图隐藏的算力倍数。看涨。https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa"
+    },
+    {
+      "id": "x:2138825052661711159",
+      "type": "x",
+      "sourceName": "Garry Tan",
+      "title": "If you want to use my default software factory, I use Capy + OpenClaw plus GStac…",
+      "url": "https://x.com/garrytan/status/2138825052661711159",
+      "publishedAt": "2027-01-01T02:30:04.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "If you want to use my default software factory, I use Capy + OpenClaw plus GStack, which you can just paste to your agent to say \"use garry's software factory\" https://t.co/VPvWDzV5c0",
+      "metadata": {
+        "handle": "garrytan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+        "likes": 37,
+        "retweets": 0,
+        "replies": 7,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "如果你想用我的默认软件工厂，我用的是 Capy + OpenClaw 加上 GStack，你可以直接粘贴给你的 agent，说「使用 garry 的软件工厂」 https://t.co/VPvWDzV5c0"
+    },
+    {
+      "id": "x:2138824894683271242",
+      "type": "x",
+      "sourceName": "Garry Tan",
+      "title": "I've cut gstack down significantly in the last month and use evals to make sure…",
+      "url": "https://x.com/garrytan/status/2138824894683271242",
+      "publishedAt": "2027-01-01T02:29:26.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs https://t.co/IgqP1nYw7K",
+      "metadata": {
+        "handle": "garrytan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+        "likes": 180,
+        "retweets": 2,
+        "replies": 64,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "上个月我把 gstack 大幅精简了，并用评估来确保我们只保留那些相比不做任何技能调用的裸跑能提升模型结果的上下文 https://t.co/IgqP1nYw7K"
+    },
+    {
+      "id": "x:2138805081932001443",
+      "type": "x",
+      "sourceName": "Thibault Sottiaux",
+      "title": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world…",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "publishedAt": "2027-01-01T01:10:43.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+      "metadata": {
+        "handle": "thsottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "likes": 25508,
+        "retweets": 802,
+        "replies": 3208,
+        "isQuote": true,
+        "quotedTweetId": "2138759663550452084"
+      },
+      "summaryZh": "祝欧洲和亚洲的所有人新年快乐。很快也要轮到世界其他地方了。为我们即将到来的精彩 2027 年干杯。享受完整的用量重置，以风格开启新的一年。https://t.co/U3VdjwTKr7"
+    },
+    {
+      "id": "x:2138802423875690544",
+      "type": "x",
+      "sourceName": "Peter Yang",
+      "title": "Happy New Year! Rather than share a self-congratulatory post, I'll just share wh…",
+      "url": "https://x.com/petergyang/status/2138802423875690544",
+      "publishedAt": "2027-01-01T01:00:09.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Happy New Year! Rather than share a self-congratulatory post, I'll just share what I'm grateful for:\n\n1. All the great folks that I've interviewed from the AI labs and other places. It's a privilege to learn from you all.\n\n2. My followers for watching my videos and reading my posts. Couldn't have done this without any of you.\n\n3. My friends both IRL and online. I've found that many creators are very supportive and we want each other to succeed.\n\n4. My family and having enough money to take a few international trips every year to create great memories.\n\nHere's what I'm looking forward to in 2027:",
+      "metadata": {
+        "handle": "petergyang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+        "likes": 22,
+        "retweets": 0,
+        "replies": 6,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "新年快乐！与其发一篇自我吹嘘的帖子，不如分享一些我感恩的事：\n\n1. 所有我在 AI 实验室和其他地方采访过的优秀人士。能向你们学习是一种荣幸。\n\n2. 我的关注者们，感谢你们看我的视频、读我的帖子。没有你们中的任何一位我都做不到。\n\n3. 我现实生活和网络上的朋友们。我发现很多创作者都非常互相支持，我们都希望彼此成功。\n\n4. 我的家人，以及有足够的钱每年出国旅行几次，创造美好的回忆。\n\n以下是我对 2027 年的期待："
+    },
+    {
+      "id": "x:2138801524147134531",
+      "type": "x",
+      "sourceName": "Guillermo Rauch",
+      "title": "Incredible\nhttps://t.co/Qytrr078de https://t.co/dX4Y2LO2o1",
+      "url": "https://x.com/rauchg/status/2138801524147134531",
+      "publishedAt": "2027-01-01T00:56:35.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Incredible\nhttps://t.co/Qytrr078de https://t.co/dX4Y2LO2o1",
+      "metadata": {
+        "handle": "rauchg",
+        "bio": "@vercel CEO",
+        "likes": 244,
+        "retweets": 5,
+        "replies": 27,
+        "isQuote": true,
+        "quotedTweetId": "2138781802521039251"
+      },
+      "summaryZh": "难以置信\nhttps://t.co/Qytrr078de https://t.co/dX4Y2LO2o1"
+    },
+    {
+      "id": "x:2138769433577611699",
+      "type": "x",
+      "sourceName": "Guillermo Rauch",
+      "title": "This is huge. First model family with the explicit goal of helping you achieve R…",
+      "url": "https://x.com/rauchg/status/2138769433577611699",
+      "publishedAt": "2026-12-31T22:49:04.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.\n\nThis feels like the thing that defines the AI race. https://t.co/cqDAZPwtE6",
+      "metadata": {
+        "handle": "rauchg",
+        "bio": "@vercel CEO",
+        "likes": 2647,
+        "retweets": 106,
+        "replies": 66,
+        "isQuote": true,
+        "quotedTweetId": "2138751939575746665"
+      },
+      "summaryZh": "这是件大事。第一个明确以帮助你实现 RSI 为目标的模型家族，而不是阻挠它。\n\n这感觉就是定义 AI 竞赛的东西。https://t.co/cqDAZPwtE6"
+    },
+    {
+      "id": "x:2138763898761490819",
+      "type": "x",
+      "sourceName": "Amjad Masad",
+      "title": "Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that C…",
+      "url": "https://x.com/amasad/status/2138763898761490819",
+      "publishedAt": "2026-12-31T22:27:04.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much that he suggested we start bombing them.\n\nSuddenly I understood how some of our politicians think.",
+      "metadata": {
+        "handle": "amasad",
+        "bio": "ceo @replit. civilizationist",
+        "likes": 5534,
+        "retweets": 242,
+        "replies": 274,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "和我 6 岁的孩子一起看《60 分钟》关于比亚迪的节目。他气坏了，因为中国赢得太多，他建议我们开始轰炸他们。\n\n突然间我理解了我们一些政客是怎么想的。"
+    },
+    {
+      "id": "x:2138762552817615127",
+      "type": "x",
+      "sourceName": "Guillermo Rauch",
+      "title": "This is the research that grounds something as simple and beautiful as that visu…",
+      "url": "https://x.com/rauchg/status/2138762552817615127",
+      "publishedAt": "2026-12-31T22:21:43.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "This is the research that grounds something as simple and beautiful as that visualization. You'd have to read 10 papers, 1 book, 1 technical note, a blog post, and have in-depth WebGL / GLSL and audio programming knowledge to build it from scratch https://t.co/ZWnCG89EhK",
+      "metadata": {
+        "handle": "rauchg",
+        "bio": "@vercel CEO",
+        "likes": 28,
+        "retweets": 1,
+        "replies": 1,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "这就是为那样一个简单又漂亮的可视化提供基础的研究。要从头搭建，你得读 10 篇论文、1 本书、1 份技术说明、1 篇博客文章，还得有深入的 WebGL / GLSL 和音频编程知识 https://t.co/ZWnCG89EhK"
+    },
+    {
+      "id": "x:2138759663550452084",
+      "type": "x",
+      "sourceName": "Thibault Sottiaux",
+      "title": "5pm PST",
+      "url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "publishedAt": "2026-12-31T22:10:14.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "5pm PST",
+      "metadata": {
+        "handle": "thsottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "likes": 15859,
+        "retweets": 587,
+        "replies": 2071,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "太平洋标准时间下午 5 点"
+    },
+    {
+      "id": "x:2138751899969245523",
+      "type": "x",
+      "sourceName": "Zara Zhang",
+      "title": "One of the best use cases for Muse 👌 https://t.co/Iu13CTSdEb",
+      "url": "https://x.com/zarazhangrui/status/2138751899969245523",
+      "publishedAt": "2026-12-31T21:39:23.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "One of the best use cases for Muse 👌 https://t.co/Iu13CTSdEb",
+      "metadata": {
+        "handle": "zarazhangrui",
+        "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+        "likes": 471,
+        "retweets": 16,
+        "replies": 43,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "Muse 的最佳使用场景之一 👌 https://t.co/Iu13CTSdEb"
+    },
+    {
+      "id": "podcast:01a2ce05-ad66-7654-ad6a-6dc07f7b4612",
+      "type": "podcast",
+      "sourceName": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-31T21:37:40.000Z",
+      "collectedAt": "2027-01-01T06:29:08.097Z",
+      "summaryText": "We made it. We're here, the end of 2026. It's been kind of a long journey.\n\nAs you can see, as I told you a few days ago, we're still going on with the new studio build that you can see over here, and hopefully you'll see over time that in the background we'll just slowly accumul…",
+      "bodyText": "We made it. We're here, the end of 2026. It's been kind of a long journey.\n\nAs you can see, as I told you a few days ago, we're still going on with the new studio build that you can see over here, and hopefully you'll see over time that in the background we'll just slowly accumulate gifts and swag from our guests, and that'll be nice to see for people who are following along.\n\nToday we're putting our build in public hat on with our friends from Supabase because we're going a little bit meta. I did a podcast recently with my good friend Gergely Orosz.\n\nThat's how you pronounce his name, by the way. It's Hungarian. Gergely, not Gergely, of the Pragmatic Engineer, and he did a really good interview of me, which I'm very honored to be his last interview of 2026.\n\nSo we'll publish an excerpt. Obviously, for the full thing, go over to his channel and check it out because it's much bigger than mine.\n\nWe also cover how I published a book, and we published the books at the same time, and then I've also just recently synced the audiobook on a word-for-word level and also did the website and open sourced the entire book online.\n\nSo you can go to read it at learninpublic.org, which is nice comparison to Building Public.\n\nAnd it also covers some of my ideas on strategy, career strategy and tech strategy, which I think led to the start of Latent Space.\n\nSo everything I laid out in 2020, I ended up doing in 2022 and 2023, created Latent Space and AIE. So we're gonna do this episode in two parts.\n\nWe're gonna cut over to the Gergely episode to talk about the story of coding career and learning public and how we came to make something like Latent Space and AIE.\n\nAnd then on the second part, we're gonna review and recap the year. So we've prepared a list of the top episodes of the year. I wanna give a few shout-outs. So I'll just get right into that at the end.\n\nBecause this is the last episode of the year, I wanna make one final call before you get back to work next year.\n\nThis episode is brought to you by GiveDirectly, a nonprofit that lets you send cash straight to the world's poorest families. Juliano is nearly 70 and lives in Malawi.\n\nThis is the country I went to and, uh, saw corruption at. He lost his father when he was a boy, and for decades it weighed on him that his dad never got a proper grave.\n\nThen GiveDirectly sent him cash, no strings attached. Juliano bought foods and essentials first, then a tombstone for his dad. There's no charity that does that. Only cash does.\n\nTrust people with cash, and they'll spend it on what they need most. You should hear more stories at givedirectly.org/latent. And I think in this time of reflection and\n\nreflecting on the good fortune that has come to us that are working with AI, I think we should also think about those less fortunate than us and, and in need.\n\nAnd we also care about giving efficiently, and I can't think of a better way to do that than to give directly. So go to givedirectly.org/latent. Let's get into the episode.\n\nHow can you engineer your luck for your tech career? Few people talk about this, and even fewer have a track record that backs up their advice. Today I'm talking with one such person.\n\nSwyx is a software engineer who started the now prolific AI Engineering Conference series and hosts the Latent Space Podcast. You started to write The Coding Career Handbook, and that's actually how we met- Yeah...\n\nuh, on- online. This was a famous... It had a rubber duck on it. Rubber duck. The, the yellow rubber duck, I think, um, builds- Yeah. Honestly, one of the best branding moves.\n\nI don't know if you had a mascot for your thing. No, right? No. No. I, I should have. So you had a, you had a book at the same time. That was your first, uh- Yeah... after Uber, right? I, I, I, I was building.\n\nI, I, I wrote, uh, the tech resume inside out, yeah. Yeah, yeah, yeah, yeah. Yeah. 'Cause, 'cause I think with connected, 'cause both of us were offering advice to people in, in different ways. Yes.\n\nI wanna quote a little bit in from Learn in Public. Uh, there's this article which I think people should read, 'cause I feel a lot of your success comes from starting there. So I'll quote, quote a bit.\n\nIt says, \"Most people learn in private and lurk. They consume without creating any themselves. What you, what you do here is have a habit of creating learning exhaust.\n\nFor example, write blogs and tutorials, speak at meetups and conferences, make YouTube videos or, or Twitch streams. Avoid the walled gardens like Slack and Discord. They're not public.\n\nStart a newsletter or draw cartoons. Whatever you're, the thing it is, make the thing that you wish you had found when you were learning.\" And I guess you did a lot of that. Yeah.\n\nSo React Hacks with Qiuqiu was, was my first thing like that. And, and you, in fact, you keep doing that, right? Y- yeah. You know, and it's, it's kind of like it's, if it's useful to you, it's probably useful to others.\n\nAnd one of your other famous essays off the back of the Learn in Public, which I love these mental models of just giving just tactical advice on how to get started and how to think about it and how to not get demotivated, uh, How to Create Luck.\n\nHmm. Uh, it's a really good one. I'll, I'll link it. I've referenced it so many times, and I'll, I'll read just a- Wow... a f- a few paragraphs- Okay... uh, uh, uh, from it.\n\nYou wrote, \"My entire worldview changed when I realized that luck can be created. More precisely, you can actively create optimal conditions for lucky things to happen to you.\n\nThe more I looked into this, the more I realized this is not only a new insight, but successful people have studied this for decades, and I'm just late to the party.\" What, what did you learn about creating luck?\n\nI consider it lucky that we're doing this podcast. Like, there's no way to get on your podcast apart from you inviting people, but, like, that was sown six-plus years ago when we, we started out, and that's pretty lucky.\n\nUm- Yeah... a lot of people have this, like, sort of binary thing of either you're lucky or not, you're not lucky. I'm lucky. That guy's not lucky.\n\nI had a friend actually when I was growing up who I thought was very lucky. Like, he...\n\nJust anything he did, he would just, like, randomly succeed, and I would not, and I was like, \"Okay, well, that guy is lucky and, and I don't.\" And, like, I think that is a very sort of fatalistic view.\n\nLike, well, there's nothing you can do then. The second level of luck is kind of more, um, you want to expand your luck surface area.\n\nThat's another concept that people like a lot, which is, well, you get more lucky if there's more opportunity to catch luck. Yeah.\n\nLike, the, the catchment area for luck is wider if you do more things and you tell more people about the things that you did. I think the, the more interesting levels come in, like, level, level three and four,\n\nwhere you start to pull luck towards you, right? Like, where, where you start to be specifically prepared for a certain thing to happen. So, uh, the, the classic example here is penicillin, right?\n\nLike, I forget the, the name of the guy that discovered it, but, like, he was doing a bunch of experiments. He noticed mold. He was like, \"Hey, how come my bacteria isn't growing where the mold is?\"\n\nAnd he went and discovered it. That is considered lucky because, like, the right thing, the right mold fell into his Petri dish at the time.\n\nBut what a lot of people don't know is that he had been looking for some kind of bacteria-killing enzyme, uh, for years.\n\nAnd so his specific preparation for that field enabled him to notice that mold killing the bacteria, where a thousand people also looking at the same thing would not have noticed. So that is more specific luck.\n\nThe last, uh, form of luck is more magnetic luck.\n\nUm, so instead of you happening to chance across it, you have established so much of a personal brand, or you've built such, such, uh, in- inbound funnel that people come to you.\n\nLike, I went for a year tweeting my JavaScript, TypeScript, React stuff, and n- nothing. And, you know, it took until Dan Abramov from the React team picked me up, picked up something that I did.\n\nActually, it, it was exactly at JSConf Iceland 2018 when they launched, um, Concurrent React, where I did the first, like, real breakdown of Concurrent React, just, like, from someone sitting at home watching the live stream.\n\nAnd, like, it was a pretty good enough breakdown that he, uh, you know, signal boosted it to everything.\n\nAnd so, uh, when you pick up what others put down, w- uh, more specifically what your mentors put down, then they take notice, and if you do a good job, then they'll circulate it with their friends.\n\nThey will s- probably send you more work because they always have more work to do- Yeah... than they know what to do with.\n\nAnd if you do that enough, you become a collaborator, you can become a friend, and you can be a coworker. So that, that was, like, the four types of luck.\n\nWhen I rehash other people's ideas, right, which is a very common thing in creator circles, um, you try to put your own twist on it, right?\n\nSo, um, that was, like, for me, the twist on it was, okay, usually Mark Andreessen presents it as this of one, two, three, four.\n\nI don't remember the four, but I can remember two by two, and I can remember the axes, and so I drew the axes. Yeah.\n\nYou're also been pretty good at spotting trends somewhat early and writing them down, or maybe you spot it at the same time as other people do, but you actually just write it down, and I think you've developed a knack for it, for writing, and I wanna talk about some of these trends.\n\nOne of these trends that you spotted a lot earlier than it came is the rise of the AI engineer, so this was, like, maybe about three years ago. Uh, when, like, AI was, was ChatGPT, we would...\n\nI'm not sure we even had Cursor tab. It, it was very super early. Uh, how did you spot that this AI engineer could be a thing? What, what gave you, what tipped you off, and why were you so confident?\n\nLike, when you read that article, like, you're kinda, like, I'm now reading it as, like, duh, but back then- Yeah... this was anything but. It was the most intentional thing I've ever done. Why is it so intentional?\n\nI spent two months writing that. I looped in Sarah Guo.\n\nUh, I looped in, uh, Alessio, who was, who was my co-host for the first two years, and, uh, basically every smart people I can think of because I, I was like, \"This thing's gonna make my career. I know it's gonna be...\"\n\nI bought the domain AI Engineer for 40K. Uh, uh, you know, that, I think that's the first time I've talked about the, the price. Uh- That's a, that's a-... announced... that's a big, big dice roll. I mean- For non.com.\n\nWell, I, I think, like, y- you gotta make swings, and if you don't make swings, then you're not gonna have outsize outcomes, right? Um, and I think, uh, I think the...\n\nAnd then the last thing, I, I actually, uh, booked and organized the conference already even before starting the field. Oh. Um, and so I was, like, pretty confident that, like, I, I, this is gonna work.\n\nOkay, so that is the level of commitment to write that article. [laughs] Okay. And so, so now, now let's rewind to the work, right? So the work, there's the short one and the long one. So I'll go to the short one.\n\nThe short one was we organized a hackathon in February of 2023, so this is, like, two months after ChatGPT. Yeah, pretty much.\n\nIt was going okay, and we were showing off demos and all these things, and then I had this woman come up to me and say, like, \"I'm all in on AI. I'm so excited by everything that's going on here, but I'm not technical.\n\nWhat can I do?\" And, uh, I s- I tell this story often because it was a really, like...\n\none of those, like, you cannot do anything, you are at, at a complete mercy, and I couldn't tell her that 'cause it's not the polite thing to say. Yeah.\n\nIt's like, \"Oh yeah, you can, you know, learn some tutorials, go to deep learning AI.\" Nothing.\n\nBecause, like, you, if you cannot code, you cannot go into the pro- the, the real details of, like, how the prompts are constructed. Yeah. At a very, very simple level, you cannot do RAG.\n\nYou, like, [laughs] you are just at the mercy of software engineers who will run circles around you- Mm-hmm... and be able to call these models 100 million more times than you will, right? Like, [laughs]\n\nso, so then I was like, \"Ah.\"\n\nThe amount of difference you see now between regular engineers who are working in normal software jobs and engineers that will be able to use AI, both, um, using AI to, to improve their normal software jobs or building AI products to- Building AI functions or an end yeah...\n\nto surface products. Uh, this will widen a lot. Between that and publishing AI Engineer was about four months.\n\nI did a lot of work, like, talking to people, talking to companies, and talking to builders, and I noticed a couple more attributes which increased my conviction.\n\nOne, companies are trying to hire AI engineers, and they didn't have a name for it, right?\n\nSo it's, it's like, give me, like, you know, CS degree, six year of experience in blah, blah, blah stack, and then also dabbles with LLMs or like pro... They, they had this term prompt engineer at the time. Oh, yeah.\n\nI remember that. People writing- That, that was short-lived... people writing articles like, is prompt engineer the hardest job in Silicon Valley?\n\nSo they're just trying to hire this kind of forward-thinking person that is, like, uh, on top of things, right? That's the demand side on the labor market.\n\nThe supply side, developers are also trying to differentiate themselves and trying to, like, find their community.\n\nAnd so really, AI engineer is a shelling point where you can use two words to, in, like, the shortest amount of bits to identify yourself for, to solve demand and supply, right?\n\nAnd so clearly you have to go through a bunch of candidate names. People hated AI engineer when, when, when I originally started it because why not apply the AI engineer? That is more- Yeah... appropriate.\n\nWhy not LLM engineer? Why not blah, blah, blah? And there, I listed at the bottom of the article about, like, 20 different alternatives, but you're gonna gradient descend toward the simplest thing, which is AI engineer.\n\nYep. And so, so I think that is one thing. Uh, I also think, noticed a second trend, which is that classical ML engineers were not crossing over. Uh, so it, it was not like I have 10 years ML EE experience.\n\nI know every detail of PyTorch and Jax. Yeah.\n\nI, I know the every detail of, like, H100s versus A100s versus whatever, and that translates to me building better AI applications, or that translates to me building better agents. No translation actually whatsoever.\n\n[laughs] Yeah. But, like, the, the application layer was also very important, right? Yeah.\n\nAnd so I think, uh, it was just very clear that the kind of people that do well in the AI application era or agents era would not be the kind of people that used to do well in ML. Yeah.\n\nUh, especially if your entire thing was, like, you optimize fraud detection or you optimize credit card, uh, you know, uh, acceptance or recommendation systems, you actually did not transfer over to tr- to transformers very well.\n\nUm, so that's, that's the short form of why clearly there's a separate separation between the AI engineer and, and the ML engineer. You've got a lot of- Passion... conviction. Uh, passion, but also conviction. Correct.\n\nBecause this is an investment thesis, right? Investment thesis? Like, if I were in a hedge fund, there's a stock that hasn't been traded that I know is undervalued.\n\nAnd then you go- There's now worth 0.01- Oh, now, now, now you're, you're, you're trading background- Then I wrote-... is coming back... that was my research report, writing why this is going to be more valued higher.\n\nAnd then you, you invest. You, you invest buy. Yeah, I put a buy rating on this thing, and then I also go into it. Yeah. Well, uh, for example, this is with AI Engineer, right, the, the, the conference series.\n\nYou're, you're helping the industry as a whole. That's the dream, yeah. And, and you can... I, and you know, you and I have chatted a lot about, like, uh, the role models.\n\nSo, so yeah, I can, I can go, I can go back to the, uh, the longer form explanation or buildup of AI Engineer. Yeah, please do it.\n\nWhich is doesn't take that long, but it really gives you the, the context of, like, how to be prepared to be lucky, right? Which is, like, a little bit the, the, the theme of this podcast anyway.\n\nThe idea is I had seen various iterations of this already, and so this is just- This, this, this meaning? More of the same. So this meaning there's a general skill set of software engineering. Yep.\n\nAnd every now, every few years, we split off a new sub-discipline that becomes hot. Yep. Right? So- The, the mobile engineer, iOS engineer, the- You were mobile engineer. I was React engineer. Yeah. Right?\n\nThere, there was the Kubernetes, uh- Right... Dev engineers DevOps... DevOps. Cloud native, whatever. Cloud native, yeah. Uh, data engineer, I was also briefly a part of.\n\nUh, the, the part of my CV I don't really talk about. [laughs] And, uh, and now, and now AI engineer. So, like, it's very clear that, like... So wh-when does this happen, right?\n\nUm, it is basically when they start having a different language, different celebrities, different frameworks, different problems. So clearly that was gonna fork off, um, to its own community, uh, in 2023.\n\nAnd so I w- I, like, saw that. I was like, \"Okay, I've seen this four times now.\" Mm-hmm. Um, and, um- And you didn't do anything about it except for participate in it in the, in the past.\n\nA- and I've seen the founding essays of each of those waves. Not each of. I don't know if I've said each of, but, like, you know, let's call it, um... So Max Beauchemin, he wrote The Rise of the Data Engineer. Hmm.\n\nAnd I directly copied him and acknowledged him- Yeah... to, to write The Rise of the AI Engineer, because that basically founded the data engineering field.\n\nAnd so I, as I understand, you, you studied these things, you looked at them, and you kind of like a little bit said like, \"Okay, how can I engineer-\" Correct... \"some of this?\" It's a bit artificial because- Yeah...\n\nthose guys did not have the benefit of the previous generation. Yeah. I did. Yeah. And so it's a little bit fake. It's like I'm trying to replicate their success, and can I do it?\n\nAnd so there was a little bit of doubt in me of, of like whether or not I could, I could do it, but you know, I think you, again, you have to try.\n\nAnd, and this, this is the phase, I guess, in, in the luck, like what phase are we at?\n\nOr, or, are you, like, more intentionally going to luck, or you're trying to, you're trying to create so the, the, the magnetic field, right, it comes towards you now? Yeah, yeah, yeah.\n\nUm- You're trying to engineer- Yeah... this setup. I think I have fortune of having building a platform which is a community, right?\n\nSo I am different from other creators in a sense that, um, my actual output is creating a platform where other people can shine. Yeah. Uh, whereas like, uh, I see- With, with the AI Engineer especially.\n\nWith AI Engineer, but also LeanSpace. A failure mode of AI is that the, all the knowledge resides in labs, and everyone else is the permanent underclass. Yep. Okay? Yeah. There, there's definitely a fear of that.\n\nThe only model I've ever seen where this concentration is somehow diffused is GDC. [laughs] So Game Dev Con, why is it so amazing?\n\n'Cause the AAA game industry is so close-knit and so competitive and so capital intensive. Yeah. They- Right... they, they don't, they don't let anything out. There's one event where they share their secrets, it's GDC.\n\nWhy? Like, the big why, because they, they, one, they wanna give back to the community. Two, they wanna hire. Three, they wanna brag. Something like that, right? Yeah, yeah, yeah. Okay.\n\nSo the, the incentive structure is set up in the gaming industry such that the equivalent of the model labs of the gaming industry is the AAA studios.\n\nThis is the only way they do this stuff, and it's the only way you as a new game developer can learn your trade. We need to do that in AI.\n\nI like it, and, and I, I love because we talked about this earlier, but this, this is the mission behind AI Engineer. Yeah. Love it.\n\nSo, so like you need to instead of the incentive structure to, to like put all the labs on an equal playing field because otherwise they will just do their Dev Day code with Claude, Google IO, whatever, and like they'll never like actually compete, and you have to make them compete by like building that community where they share and hire and, and, uh, you know, market, whatever.\n\nAnd it's the same, like what I really love is that it's not a new model. It's we-- Again, I'm just copy pasting from things that already work.\n\nOne thing I really picked up that you get a lot of inspiration, and you do a lot of things- I copy paste. [laughs]... from, no, from, from reading, looking, attending\n\nthings that are not really your lane, in the sense of when you're a front-end engineer, you know, like you start to just like get into an AI meetup. You went there even though you didn't belong there.\n\nOr, uh, when, uh, you're organizing AI Engineer, uh, or, or the first one, you went to different conferences which had nothing to do with, and you went to like Game Dev Con as well, and you saw it for yourself.\n\nAnd I'm kind of wondering if more people, especially engineers or anyone working in tech, would do themselves some good to just go look at something else that is not tech, anything. It could be a sports event.\n\nIt could be, it, it could be like open a magazine that is not a tech magazine, 'cause you'll probably get some, some inspiration or pattern that we could bring over.\n\nAny last words of, uh, a-advice for, for listeners who, typical listeners, you know, like e-engineers who are a little bit worried about like how all this is going, how fast it is, worried about like how their, their skills, how, how their current position will, you know, is it gonna exist in two years' time?\n\nYeah. Yeah, so like I said, right, like, uh-\n\nTry to feel out the bounds of where you want to do things and you cannot, and ask yourself really, really introspect on why you're not able to, and try to build the solutions for it.\n\nYou'll probably start doing something interesting immediately. All right, Swyx. This was awesome. Yeah, thanks for having me.\n\nOkay, we're back in the studio with part two of this pod, looking back at 2026 in Latent space. And I just had Astra pull up and tally some numbers.\n\nWe had 134 episodes this year with 153 hours of content, uh, and that is up from 50 in 2023, 2024- uh, 57 in 2024, 82 in 2025. So growing exponentially, I think\n\nsome part of that people have said and come up to me and said that they are fans of Latent space, but they can't keep up, and, uh, that's something I'm planning to address in the new year. I have some ideas.\n\nI think that, um, you have to-- We're trying to cover AI, right? And AI is growing, so what are you gonna do?\n\nAnd to some extent, I think that other people are approaching the strategy of, okay, we'll just be really selective and only talk to lab leaders, and that's pretty much it, and we'll talk about the-- only the big, big issues.\n\nBut we are trying to be useful technical resources as well for engineers and founders, and I think that there's a role in the industry to be played for that that isn't being filled by basically anyone else, um,\n\nif we're being somewhat egotistical about that. And, uh, but regardless, we can do our job better. Our production quality can be better. I feel embarrassed when we ship, but I still ship anyway.\n\nUm, I'm really grateful to the subscribers and the sponsors that work with us regardless, even if we're not the most professional setup yet. Uh, we are increasingly putting a lot of effort into it.\n\nUm, you should see the setup that's going on in the background over here with all the cameras, um, and over there with all the equipment.\n\nWe wanna do a, uh, game show and a sort of live production studio here to give you more shows, and that's a little bit, uh, of the behind-the-scenes as well on what's going on with Latent space in 2027. Um, more numbers.\n\nWe have-- We reached 565,000 YouTube subscribers. Uh, lifetime views of 7.5 million, 200,000 active newsletter subscribers, and hundreds of thousands of audio listeners.\n\nWe don't really know because Spotify does the Spotify thing and rehosts our audio, so whatever.\n\nUh, we're not big-- Uh, for those people who keep asking about why we don't publish video on Spotify, we want you to watch on YouTube. Why? 'Cause it helps us to be discovered on YouTube. Spotify doesn't want that.\n\nAnd, uh, also we're in 48 countries and territories, uh, according to YouTube. So\n\nI don't know where that, uh, what that really maps out to, but if you're in a country that, uh, doesn't have access to this, that is one of the reasons that we're trying to do that.\n\nFor better or worse, people put us on a ranking of number of brain cells required to listen to an episode. We're up there. And I kinda like it.\n\nI mean, we would be more popular if we were dumber, and a lot of people do explain things kinda talking down to you as far as, um, their knowledge or whatever. And I wouldn't say talking down.\n\nIt's, it's more just they're targeting a different level of audience, and that's fine. Um, we need to appeal to researchers. We need to appeal to founders.\n\nWe need to appeal to, uh, the top technical minds of every company. And so if I don't do that, if I, if I, if I go after a bigger audience, then I neglect those, and that's not what we're here to do. Um, so that's that.\n\nUm, relevant to that, uh, I can also recap our top episodes of the year. I'll go in order. We'll flash them in here, and then obviously you can look them up online.\n\nOur top episode of the year was, was Cerebras CTO, Sean Li.\n\nUm, we-- Well, not only did they IPO, they also, um, had a lot of discussion of CS-4 and CS-5, which was, uh, they did a fantastic deal with OpenAI, where they power a lot of their ultra-fast inference.\n\nAnd we also-- there was a lot of discussion about Hawk Chips and Jalapeño, which, um, we managed to do all that the day after the Ha-Ha-Haw-Jalapeño was announced, which I think was really, uh, fun and I'm, I'm really grateful to Sarah and the Cerebras team for working with us to do that.\n\nSame with Jev. Uh, Diogo, you know, I happen to know, and we, we did the very, very first Jev podcast in the world. Um, and, um, I'm very grateful for Diogo and K to have-- let us have that opportunity.\n\nBut I think it is also my responsibility because I know Diogo, because I understood System One models and people\n\nimmediately went to, uh, criticize decision models and criticize a lot of the APIs and make competitors and not really understand that company.\n\nUh, it was sort of on me to try to get that story out of him, and I think he trusted me enough to do that. And that's what I think we try to do with a lot of our founders.\n\nOther top episodes in quick order, Richard Socher with Recursive Intelligence, the Eureka Machine, and Periodic Labs with Doge and Liam. Anj Mittal also with Periodic Labs, but also with OpenRouter.\n\nMark Chen, chief research officer of OpenAI on the very fun cooking episode. It's brilliant. Ellen did a fantastic job. Ellen really, really cooked on the cooking episode.\n\nWe also had episodes obviously on CloudCode and GrokBot, two of the biggest, um, coding agents of, of the year and personal agents as well. June of Simili, also one of the top...\n\nSurprisingly controversial, I think, that I think occasionally YouTube gets the ire of some of the people who professionally hate AI, and that episode got the, um, the hate.\n\nAnd I can see that maybe because they're replacing humans in surveys, but To be honest, who likes to fill out those surveys? Uh, and there's always gonna be a place for humans in surveys.\n\nI mean, um, you know, June is basically providing a cheaper alternative to real humans who don't answer phone calls, and don't fill out hour-long surveys about their life, and why, why should they, right?\n\nSo, uh, it's a very innovative approach.\n\nI honestly, again, I, I said it on this episode, and I'll say it again, like, when you discover a new scaling law, you should really go for it, and, uh, I think June realized it earlier than anyone.\n\nA lot of people praised the Smallville paper, but never really got the simulation thesis, which he and a bunch of others are now getting.\n\nUh, and then finally, the OpenAI Dev Day pod, which, um, I think people really enjoyed as well. We try to have a really good relationship with all the labs, and I try to, try to cover them if, uh, fairly.\n\nYou know, we, uh, do DeepMind pods. We do SpaceX pods. We do OpenAI. We do Cursor and CloudCode. Um, and we do Cognition and Factory and all its competitors.\n\nAnd I think I try to be as neutral and reflective of the industry meta game as much as possible.\n\nWe have an editorial policy of just trying to cover companies when they've reached some kind of breakout, usually Series B now. It used to be Series A, but, uh, there's too many Series As.\n\nAnd, and for those who are interested, uh, I do have editorial disclaimers up now on the, on the site that discloses my investments if they do have investments, and usually we acknowledge it on the pod as well.\n\nRegardless, I have not covered things where I ha- I am invested, but they're just not working out. I'm not interested, so I will never sacrifice Litn space for that because honestly, the money's not that big, right?\n\nSo as... I think people get really hung up about vested interests and disclosures and all those things. And sure, I've done it, but also it's not that big a deal, guys. Right?\n\nWe were a audio podcast well before we were a video podcast, mostly because I really did not want to become a YouTuber. I think that YouTuber is a very specific job.\n\nUm, it has, um, tune- it tunes for a very specific part of the algo, and it does tend to fry your brain or crowd out space for deeper technical discussion or founder coverage if you do everything that YouTube demands.\n\nUm, and we have hired YouTube consultants. They have given us standard YouTuber advice, and we've ignored it. And I know that our views are lower than they could be because of that, and I, I think we're happy with that.\n\nI think we wanna succeed in our own way. I think we want your support to do that. We could use advice, and I'm not above doing some tricks like making our thumbnails more interesting or whatever, right?\n\nUh, one of my inspirations is Veritasium, who I- and I know people have mixed feelings because he sold to private equity, but I think he does a good balance.\n\nHe did a video about how he does the balance between clickbait and educational content, and we are educational content.\n\nAnd so check that out if you are interested, the, the sort of science of thumbnails or, like, what's the sort of 80 per- 80/20 of doing what the algorithm wants and then doing what you're actually here to do.\n\nAnd I think that is something that we're following.\n\nUm, I would like to start more of a fellowship around serious YouTube creators who are trying to produce educational content instead of brain rot, and, uh, hopefully there will be more of that in 2027.\n\nIf you're in San Francisco, you wanna join the YouTube Society of San Francisco, uh, come check us out.\n\nUh, the audio-- So all of which to say is that actually our audio downloads are very, very different than the video pod, and you cannot see them because that's how podcasts work. They're distributed in private, right?\n\nSo but I have my stats, and I can tell you the top audio episodes of the year, and they're very different. Um, one way to see public stats, by the way, is to go onto Snipd.\n\nSnipd is our friend and creator and guest, uh, Kevin Ben Smith, who created snipd.com, I think, I think still the top AI podcast player. And we're friends with them.\n\nUh, I'm obviously-- Fuck, I, I hate having to say this. We don't have investments. Why? They're bootstrapped, okay? Like, shut the fuck up. Like, I, I just like them. I use them personally, right? Like, that's it, right?\n\nLike [chuckles] anyway, um,\n\nso Snipd, uh, has public Snipd counts, and so you can see which the most ep- what the most popular podcasts are, what the most popular episodes are on Snipd by just scrolling the number of Snipd counts.\n\nAnd I think visibility on podcasting is something I care about, and it's why we're investing more into, more into YouTube.\n\nUm, but I obviously also care about just the native RSS MP3 distributed form, which Spotify doesn't care about.\n\nSo top episodes of audio, Mark Andreessen, Autonomous Drones with Noah, Noah Smith, Extreme Harness Engineering with Ryan Lopopolo, Cloud Cowork with Felix, Felix Rysberg, Shopify, Jeff Dean, Notion, Vi, Vi Physics with Alex Dubsaca.\n\nUm, I forgot we did Jeff Dean this year. Uh, that is still a crazy one, um, that he's did it with us and then also that he left for-- uh, left Google to start Discovery Loop, and it's going extremely well.\n\nWe're gonna have some Discovery Loop episodes next year. I'm very excited about that.\n\nOkay, and in terms of our top articles of the year, 'cause we also have a, a decent writing section, and actually that's how a lot of you discover this podcast.\n\nHow to Kill the Code Review was launched at the start of the year and still has not been topped.\n\nUm, that is pretty much something that we ended up referring to again and again, most recently with the Atlassian CEO, Mike Cannon-Brookes, where we talked about how we don't wanna turn off the dart factory, and I think that is something that a lot of people have come to, uh, that people have c- gone through the token maxing, the psychosis era of the summer, and now people are back to having some-\n\nVisibility on your code, uh, I think that is really important. I also talked about why OpenAI should build Slack. We talked about adversarial world models, uh, from one of our guest writers, Ankit Malu.\n\nUh, we al- by the way, we have a great guest writer program. Richard is now administering, which means that we actually respond to people, which is great. And we also try to surface really good articles.\n\nI think I would like for Latent Space to become a magazine, you know? One thing that I think I'm,\n\nmentioned in the Gergay episode, which I am realizing that is my strength, is that I try to build platforms where people that are not me can succeed as well, and I think we are more robust for it, right?\n\nLike, you're, you get more out of subscribing to one thing, whether it's AI or Latent Space, because it's a stream of people's work that they think is their best work.\n\nAnd so I'm the cura- curation layer for now, but I think that you need multiple voices so that you can start to have a bench of people that cover it. You saw how good our bench is becoming.\n\nWe had the handshake episode, which is basically the Avengers of Latent Space podcast hosts, and we'll talk a little abou- little bit about that strategy.\n\nI'm getting a little bit ahead of myself, but anyway, I'm really, I'm really happy about that. Uh, the last two popular, um, posts of the year was about the Cloud Code source leak.\n\nUm, remember [laughs] that the source of Cloud Code leaked and nobody cared. And then also Anthopic's agent autonomy study, which, uh, Anthopic puts out so much good research. You should read all of it.\n\nAlso, you don't have time to read all of it. So we try to read it for you. Um, and that brings us to our team, which has changed and grown.\n\nI should acknowledge for those people who've listened for, to us for a long time that Alessio left the pod this year, uh, mostly due to personal reasons. Uh, but he left very amicably. He's still texting with us.\n\nHe handed over everything as much as needed. Um, and we wish him well on his new journey. I think he's moving to, uh, out of SF too. And, uh, we owe a lot to Alessio.\n\nUm, we basically, when I was thinking about starting a pod, he was also thinking of starting a pod, so we were both hanging out in the Latent Space Discord, which is Discord first before it was a podcast.\n\nAnd I was saying like, \"Yeah, well, you know, I'm looking for funding to start a pod,\" and he, Decibel had funding, and I was like, \"Okay, well, you know, um, I, I, I will bring, you know, the audience and do the publishing work.\"\n\nAnd they, they, they funded the studio and, and provided Alessio, and I think that was a really good relationship for, uh, a few years as well. And then we moved to\n\nNewton, we moved to Kernel, we had, uh, the Chroma Studio. We've had so many. We've had more than one studio per year, which is very, very stressful as far as people trying to have a stable recording setup is concerned.\n\nUm, but hopefully this is it for two years [laughs]. Um, it's been at risk already. Uh, so, uh, never say never. Um, we, we are always looking for help. Okay. Um, we are really grateful for him. I think that is great.\n\nBut, uh, the other departure from the team is Alan, who you've seen on screen as well with the cooking show, but also off screen.\n\nHe's mostly the producer sitting in the producer chair, making sure that we are recording audio and video, making sure that we're pulling up screens as and when they're needed, and making sure that guests have everything set up, making sure that after recording, everything's properly uploaded and all that stuff.\n\nAnd then also even guiding through and editing and publishing, uh, everything, and even sourcing guests. So the job of a producer on any podcast is super underrated. It spans so many things. I always wondered\n\nhow to get one of those, and Alan just kinda cold emailed me and said he wanted to do it. And so he took, he was with us for a year. He took us from wherever we were at, like fifty K subscribers to now five hundred K.\n\nAnd now he's on, now he's on, uh, doing other things. But we're really grateful to him. I'm hoping that the cooking show continues. It is definitely his baby, and I think we wanna offer more innovative things like that.\n\nI think part of our job isn't just education, it's also entertainment. And so that mix, [clears throat] that ratio of edutainment right now for us is probably ninety-five percent education, but it could be fifty-fifty,\n\nand that's more of like the dining episode. You saw our high taste testers co- um, pilot episode. You saw, and maybe our game show might be coming up soon as well. So,\n\nuh, he's done a lot of really innovative work this year. I wanna thank him for that. Um, we have hired a new producer. You're gonna meet him in a little bit. And yeah, the team's growing.\n\nSo, um, that brings us to the team. The new, the, the twenty twenty-seven Latent Space team, uh, is Vibhu, who has now taken over as the main co-host with me.\n\nUm, we've also had Brandon and Ami- uh, Brandon and RJ on the Science Pod, um, who have now completed a full year with us and have launched some of the top episodes of the year.\n\nLet's do a brief interlude on the Science Pod, because I forgot to do that as well.\n\nSo the thing about science is that I don't know any science, and it does require some grounding in usually biology, some physics, maybe some math, but really, uh, advanced degrees and, you know, so we have to ha- get two PhDs to cover these topics 'cause I'm not gonna ask the right questions.\n\nAnd so RJ has been a friend for a long time.\n\nBrandon has been part of the community for a long time, leading paper clubs on the bio AI papers, and both of them are, um, really, you know, uh, insightful people in their own right, and I love talking with them.\n\nAnd so they started at NeurIPS last year- Recording outdoors in like the worst possible conditions, and they've come through a long way this year, and if you really appreciated their episode, you should shout them out.\n\nUm, this guy Jeff Huber just did, uh, published his top ten favorite podcast episodes of the year. Three of the pods were ours. Um, so it was the AlphaFold pod with Pushmeet and Sal.\n\nIt was the Periodic Labs pod with me and Brandon, with Liam and, uh, Doge, and a GPU for biology with Dyno Therapeutics, uh, which we just put out recently. So that has the, a few less views.\n\nOther highlights that we really liked was Alec Gupsaka, uh, from OpenAI talking about how basically GPT-6 was able to completely recreate his original research, um, and solve like, you know, quantum string, black hole theory, whatever stuff.\n\nAnd [laughs] and, uh, Lila Sciences, Viren Jain, and Multiply Labs. And so we are really grateful to build out and turn into a multi-show format. AI for Science was definitely like the next frontier.\n\nIf you think about it, as coding gets solved, as knowledge work gets solved, you want to go into harder problems, and the best evidence for this is actually artificial analysis.\n\nIf you look at our pod, we talked a little bit about how terminal bench science, the science, uh, benchmarks are now twenty-five percent.\n\nThey went from zero to twenty-five percent of what frontier benchmarking looks like now. Why? 'Cause most coding is saturated. So it makes sense.\n\nI do think that it also means that we as an AI podcast has to, have to evolve and recruit and make room\n\nand understand how to cover it, because obviously there's a higher bar or a different community that is the in AI for science.\n\nAnd mostly actually my direction to RJ and Brandon is to try to do for our industry or this industry what we did for AI engineering, which is basically give it a name, give it a perspective, right?\n\nGive it a point of view, give it a job, whatever it is, that we are then, uh, the n- well, number one in because obviously we, we made it up.\n\nBut I think the problem with AI for science is because science is so big, and science is too big.\n\nSo how can one person focus on virtual cell biology talk to another person who's focused on quantum physics and black holes? They can because they're all nerds. But, um, what is the common thread?\n\nWhat is the why now, right? Why, why not ten years ago? And that's something that we're trying to explore as well. Um, regardless, I think RJ actually has really good thesis on\n\nwhy things, what things are working now and, uh, as before.\n\nUh, a lot of people are very excited about personalized biology and, uh, improved drug discovery, but like in what process in the drug discovery, I think that is the key debate.\n\nWe opened the show with, I think this year, talking about molecular dynamics.\n\nAnd personally for me, I would even listen back all the way to the podcast that we did with Priscilla Chan and Mark Zuckerberg of Biohub, which we've continued to have a very close relationship with.\n\nBrandon spoke at the recent Biohub launch as well this year, and I think that's really interesting.\n\nLike the, the, the amount of impact that is not just money, but health and lifespan and sickness and disease and cancer, um, is so motivational for me that I almost don't care that it has less views sometimes.\n\nAnd because like it is more valuable to the views that do matter [laughs]. So [laughs] we will continue to make room for that, and if you don't like it, you can skip it, but you should like it. Okay.\n\nThe other new show that is an interesting one is, uh, the FDE show, and that is, uh, different in the sense that we don't own that show.\n\nWe collab on that show with Basil, who is our, uh, the host of Forward Deployed, his own podcast. We like what he's doing.\n\nUh, he's a newer creator, so we kind of fund him and, uh, give him the space, and he, he honestly helps set up the studio as well. So there's a lot of back and forth. So basically, you'll see us intermingling.\n\nThe idea is that we're becoming more of a network where, um, there's a bunch of recurring guest characters. Some of our, of our guests are our friends, and they will just come in whenever 'cause they can.\n\nAnd hopefully you get to understand AI with us.\n\nYou trust us to give you what is important and what it's worth paying attention to, and we will try to improve our own skills as well intentionally, because I don't think you get there by doing this as a creator pursuit.\n\nI think you get there by sincerely trying to participate in this industry, right? Like, the reason I care a lot about things or I know things is I am a builder. Uh, we're still building small. We're still building AIE.\n\nUm, and, and out of my work comes, uh, insights on the industry that people who are professional full-time documentary writers or YouTubers or even just, just podcasters, they don't get because they don't engage in the tools the way that we do.\n\nThey don't talk to industry the way that we do. And that's fine. You can listen to us, and you can listen to them. Same for science, right? RJ and Brandon, their day job is in atomic, uh, is in\n\nmiromics, and I think that is something that you only get from people who are like professionally in this industry. They have stakes in the industry. They have known biases and just you work around it, right?\n\nLike, uh, trust that we are here to genuinely try to learn in public. That is our goal. But, uh, you only get\n\nthe real industry talk from people who are actually involved, and people with no skin in the game also don't have any perspective [laughs] that is, that is battle-tested by, uh, real life.\n\nUm, and so Basil, um, is building a practice in forward deployed engineering. Uh, we- Did our, our very first podcast with Anthropic's Ode, and, uh, I, I think we're gonna do a lot more.\n\nFDE is one of the breakout jobs of the year. It's the only job category that's growing faster than AI engineering.\n\nAnd if I'm being super pedantic about it, it's AI engineering, but applied, you know, to, uh, services, and I think that's fine. Lots of our listeners are FDEs, and we love them. Uh, but again, I've never done the job.\n\nBasil is all about that, so we'll cover that a little bit more as well. I think I also wanna talk about, a little bit about behind the scenes. Uh, we've got two other staff.\n\nAlejandro does a lot of the editing over in Argentina. Um, he is great and, uh, very much of a team player and team-oriented, and a lot of the great intros that we're, that you're seeing on the YouTube now, it's all him.\n\nAnd Adeline is our new head of ops, and she just started, uh, with AIU Singapore.\n\nUh, she basically rescued AIU Singapore, and then I was like, \"Okay, well, I need you [chuckles] I need someone like you to rescue us, because we don't have our operations together.\"\n\nAnd, um, I think that enabled us finally to take on sponsors. We have been sort of no sponsor for a long time, uh, basically listener-funded, uh, through donations from, on Substack.\n\nBut I think that we not only want to work with really good sponsors that are coming inbound, I think that the funding helps us to produce a better show for you guys.\n\nAnd so the w- everything, you know, I'm not taking money from the In Space. Everything that we're getting, I'm gonna reinvest into the studio,\n\nmake a better show, get better reach for the kinda stories that people wanna tell, uh, and try to hire better as well. I think these are all things where, like, we care enough about making this into a,\n\na- people call it a lifestyle business, but, like, I, I think it's in the mission. Like, I-- you know, that it's the one thing I, I, I made Lane Space very separate from AIU because I'm never ever gonna sell Lane Space.\n\nUm, why?\n\nBecause, like, this is my personal project of covering AI and, like, you know, hopefully we'll never run out of things to say, never run out of interesting incidents to cover, and have a growing community of supporters and staff and hosts and guests to lean on to tell the story live, right?\n\nThis is an oral history of AI as it happens. So that's really it. I just wanted to introduce the team. You can see their photos here. And I think the last thing is also how we're using AI to make this AI podcast as well.\n\nI think there's a lot of slop. [sighs] Uh, gotta-- It's hard, uh, because we're working on a time crunch. We are trying to ship on schedule and with a lot of players at stake, all that stuff.\n\nSo I think the, uh, the automation that is available to us now is better, but it's not perfect yet. So we-- there's still a lot of manual effort that needs to be done.\n\nUm, just to give you an idea, I think I take roughly about four to five hours to publish an episode after it's approved by a guest, um, and that's too long.\n\nUm, that's why we try to hire this new producer that's coming in. We have open-sourced a lot of the skills, um, so if you go onto my GitHub, sixeyeo/skills, you can see our video production skills as well.\n\nIt's all there. That's how we do our overlays. That's what, that's what you're seeing on here right now.\n\nI'm just on my iPhone recording this, and I got my script here, uh, my notes here, um, kinda yammering, and hopefully Astra does a good job of cutting everything up, which it, it, it can do.\n\nIt has native audio and video understanding, so when I do this [snaps fingers] uh, that's a cut, and then I can restate my, myself, and, uh, Astra mostly gets it. Occasionally it does mistakes.\n\nI listen back to basically every single thing we ever ship, so I catch it in post, and then I cut it out so most of you never see it. Small is something that we've been mentioning on, on and off for a few years now.\n\nIt is reinvented for this age of internal production. I basically run two small businesses, and so Small serves small businesses, and it is now our internal Google Drive, chat system, podcast editing agent,\n\nblah, blah, blah. I don't think you're that interested yet. We're not launching it, so I'm just letting you know that that's how this thing is behind the scenes.\n\nIt is pretty much we take all the video and audio from all these cameras and microphones up here and ship it into Small, and we tell the AI to edit it together, do overlays, publish to YouTube, full autonomy.\n\nI think that's not that interesting to you, like, except, uh, unless you actually do this, because some of the wiring is hard, and some of the, the taste elements is hard.\n\nI think the process of aligning an agent and stress testing it, uh, aligning it for hundreds of gigabytes of files and, uh, injecting context across our entire repository of, um, prev-previous episodes and references to tweets and blog posts and videos, that's how...\n\nThat's super interesting for Content Factory.\n\nHarrison from LangChain talked a lot about how they do their content factory, and I think [clears throat] that is something that we are, uh, investing a lot in, and I'm pretty open about.\n\nUm, we want to scale without slop, right? I think that is something that I started as our-- I stated as our 2026 strategy. We've mostly done it, I would say, in a good way, so I, I, I like that.\n\nUh, we've mostly s- kept to our words, and the strategy has worked out. But we need a different strategy for twenty twenty-seven. I, I absolutely acknowledge that.\n\nBecause I think the average listener and the average reader is struggling from content overwhelm. It is not just because it is so much easier to produce with AI, so there's a ton of AI slop. That's the lazy explanation.\n\nIt is also just there is more news. [chuckles] There are more companies, there are more news.\n\n[chuckles] It's hard for people at OpenAI to keep up with OpenAI, so how do you res- how do you expect, uh, anyone to, to cover the entire industry? It's- Very hard.\n\nAnd I think for me, the general direction I'm mis- I'm leaning towards is the being, making Latent Space useful for learning just in time rather than just in case.\n\nA lot of the normal subscription media, which is podcasts and newsletters, is learning just in case.\n\nYou like this person's work, you like this company's work, you put in your email, you put it in your podcast player, you see it on like a daily, weekly, monthly basis, and then you don't read it.\n\nAnd then you fall off, and you discover new hotness, and you go and subscribe to that, and then you unsubscribe, and then it's this whole endless cycle, and you never really get anywhere that is im- measurably increa- increasing your permanent skill set.\n\nAnd I think that's something I'm trying to evolve. Uh, we've transcribed every [clears throat] AIU talk.\n\nWe're gonna do the same with Latent Space, but also I wanna build up the Latent Space or the knowledge base, maybe expose it as an MCP and an agent that you can access so that you can pull it in whenever you want.\n\nThe source material's all gonna be there. We're not stopping with any of the original source content. But I think we can post-process and make more consumable a lot of these ideas and insights,\n\num, with more work on our end. So we have hired Reese, who's gonna be working on our AEO, but also our other software efforts hopefully.\n\nWe need more, more software work inside of Latent Space as well to make it more consumable by agents and humans. So that's the long ramble for 2027. Basically, I've recorded a second podcast here.\n\nAh, the last thing I'm gonna ask is, we've given you all this content mostly for free. [smacks lips] Uh, we would love a minute back to rate us on Apple Podcasts.\n\nWe, uh, it really does matter for rankings [chuckles], and rankings really do matter for discoverability. That really does matter for our guests that we can book.\n\nThat really does matter for our sponsors that help us fund the show. So, um, leave us a Apple Podcast review. I wanna shout out a few people who have left us good reviews.\n\nGoDJMike, who just said, \"Nice to hear a truly technical podcast.\" Willem50, who said, \"I pretty much walk away from every show with something I can apply with in my work.\" That's great.\n\nThat's our goal, news you can use. Yeah. And Jess Martin, this is a friend, so, um, thanks for, thanks Jess for, uh, listening in.\n\nHe appreciates the depth and the breadth, uh, and that is something that we try to balance as well.\n\nUh, and also we ha- we hear, we-- I see a lot of complaints about talking like insiders, talking about this terminology that we don't explain.\n\nUh, I'll say briefly in our defense, you guys are smart enough to figure it out. Google is your friend. ChatGPT is your friend. Claude is your friend. So I'm not too concerned about it.\n\nMaybe we can slow down and pause and explain. And I, I mean, if you actually watch, like sometimes I do that. Like the guest will start on a thing, and I, I will, I'll say like, \"Well, here's the thing.\n\nDo you agree with it?\" Or I ask them to explain with it. Sometimes I like having differences in opinion, so I will be the straw man. I'll say like, \"Here's what most people think. Can you correct me?\"\n\nAnd the guest will correct me, and then we'll learn from the difference. And I think that is a better way of introducing this terminology. But at the end of the day, one of our goals is to immerse you, right?\n\nA lot of AI podcasters surprisingly don't live in SF, and unfortunately, AI is very, very San Francisco-centric. Um, I pay taxes and pay stupidly high cost of living to live here, uh, so that we can immerse.\n\nAnd I think, uh, part of it is to export the culture to the rest of the world, to the 48 countries that we're in, to help you understand what's going on because then you can plug into the conversations that are online.\n\nYou can get hired by these companies. You can market your stuff to them, whatever, right? And I think it's very important to immerse, including when learning a foreign language, like this is a foreign language.\n\nThis is a different culture. Like AI engineering, I've always said to be an exercise of anthropology as well as it is a technical differentiation.\n\nAnd I think that every society, every social subgroup develops its own language, its own references, and own, its own jokes, its own celebrities, and its own acronyms and jargon.\n\nAnd I'm not scared about that, and neither should you be. We are always open to better tooling, better feedback, but I'm always gonna keep pressing on to represent the frontier, right?\n\nBecause I, I think that other people can explain to you those terminologies. You can research for yourself. As long as we try to accurately reflect the frontier, you can figure out the rest.\n\nSo leave us Apple Podcast reviews. That's the only ask, basically. I'm gonna end with something that Andre said about just online public discussion of AI. Uh, I think there's a lot in our spaces to discuss\n\nAI topics, and particularly technical topics well, and have a sort of default positive assumption of intents, of collaboration, of teaching, of not looking down on you if you don't know a thing.\n\nAnd yeah, like I won't apologize for using jargon, but also I don't wanna look down on you for not knowing something that you, that you're nowhere knowing.\n\nSo what I basically am envisioning for a future Latent Space, which we haven't done yet, so cannot claim victory, is somewhere between the cacophony of Twitter and the cloisters of Anthropic Slack.\n\nSo a lot of reason that people will join Anthropic is to read Anthropic Slack, right? Where people have very, very thoughtful essays in Slack.\n\nUm, that's presumably where, uh, Andre spends most of his time now and not on Twitter. And then there's, there's Twitter, which is publicly available, people yelling at each other for all sorts of things.\n\nAnd I think, um, that's also useful because people need their most pub, uh, public thoughts to be dissected, taken out of context, criticized, built upon, agreed with, promoted, all that good stuff. So\n\nI want to help people learn just in time and not to doom scroll all the time, not to get caught up too much in drama, although drama is valid and sometimes, uh, is justified and will happen.\n\nBut um, we want to create more of a platform, right? Where people can learn and be useful in their work. Um, ultimately, news you can use is our North Star.\n\nUh, I've said this to everyone on the team, and we'll continue to try to push for that. Uh, we're three years into this journey, and I don't know everything that I'm doing, and I appreciate the advice.\n\nThe best way you can leave that advice, Apple Podcasts. So [chuckles] go ahead. Uh, and YouTube. YouTube, we like YouTube. Um, so that's where it is.\n\nWe are going to continue to innovate for you, working really hard for you. I mean, I, we work all, all hours on this thing, man, and, and, um, it's been such a privilege to work on it. I hope we'll see you in 2027.\n\nHappy New Year.",
+      "metadata": {
+        "guid": "01a2ce05-ad66-7654-ad6a-6dc07f7b4612"
+      },
+      "titleZh": "创造运气与潜空间，嘉宾 Gergely Orosz，以及 2026 年度精选（年度回顾）",
+      "summaryZh": "我们做到了。我们到了，2026 年的终点。这一路走来还挺漫长的。\n\n正如你所见，就像我几天前告诉你们的，我们还在继续新工作室的搭建，你在这边可以看到，希望随着时间推移，你会看到在背景里我们只是慢慢积累…"
+    },
+    {
+      "id": "x:2138744417746125163",
+      "type": "x",
+      "sourceName": "Josh Woodward",
+      "title": "Happy New Year! https://t.co/gNdUzfJ6Du",
+      "url": "https://x.com/joshwoodward/status/2138744417746125163",
+      "publishedAt": "2026-12-31T21:09:39.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Happy New Year! https://t.co/gNdUzfJ6Du",
+      "metadata": {
+        "handle": "joshwoodward",
+        "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+        "likes": 3000,
+        "retweets": 84,
+        "replies": 66,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "新年快乐！https://t.co/gNdUzfJ6Du"
+    },
+    {
+      "id": "x:2138714722228937046",
+      "type": "x",
+      "sourceName": "Zara Zhang",
+      "title": "Great list https://t.co/FNNc7cCaMy",
+      "url": "https://x.com/zarazhangrui/status/2138714722228937046",
+      "publishedAt": "2026-12-31T19:11:39.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Great list https://t.co/FNNc7cCaMy",
+      "metadata": {
+        "handle": "zarazhangrui",
+        "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+        "likes": 45,
+        "retweets": 3,
+        "replies": 2,
+        "isQuote": true,
+        "quotedTweetId": "2138295005382881357"
+      },
+      "summaryZh": "很棒的一份清单 https://t.co/FNNc7cCaMy"
+    },
+    {
+      "id": "x:2138712457728172170",
+      "type": "x",
+      "sourceName": "Matt Turck",
+      "title": "Ivan got flak for tweeting this last holiday season, but fast forward to the 202…",
+      "url": "https://x.com/mattturck/status/2138712457728172170",
+      "publishedAt": "2026-12-31T19:02:39.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Ivan got flak for tweeting this last holiday season, but fast forward to the 2026/27 holidays, turns out he was onto something https://t.co/lqYw9mHPDL https://t.co/0aMBsyl8Xk",
+      "metadata": {
+        "handle": "mattturck",
+        "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+        "likes": 155,
+        "retweets": 7,
+        "replies": 9,
+        "isQuote": true,
+        "quotedTweetId": "2138683605320679845"
+      },
+      "summaryZh": "伊万去年假日季因为发了这条推文而遭到抨击，但快进到2026/27年假日季，事实证明他确实说中了 https://t.co/lqYw9mHPDL https://t.co/0aMBsyl8Xk"
+    },
+    {
+      "id": "x:2138706645165203738",
+      "type": "x",
+      "sourceName": "Dan Shipper",
+      "title": "recording my 2027 AI predictions pod today with @NataliaZarina \n\nwhat do you wan…",
+      "url": "https://x.com/danshipper/status/2138706645165203738",
+      "publishedAt": "2026-12-31T18:39:34.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "recording my 2027 AI predictions pod today with @NataliaZarina \n\nwhat do you want to hear about?",
+      "metadata": {
+        "handle": "danshipper",
+        "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+        "likes": 29,
+        "retweets": 0,
+        "replies": 33,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "今天我和 @NataliaZarina 录制我的2027年AI预测播客\n\n你们想听什么内容？"
+    },
+    {
+      "id": "x:2138705110570336332",
+      "type": "x",
+      "sourceName": "Thibault Sottiaux",
+      "title": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we…",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "publishedAt": "2026-12-31T18:33:28.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+      "metadata": {
+        "handle": "thsottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "likes": 11913,
+        "retweets": 632,
+        "replies": 1584,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "关于 https://t.co/zSr65Ut903\n\n首先，如果你在 Codex 中关闭了训练，我们就不会用你的数据训练模型。无论客户端向我们发送什么，我们都会在服务器端强制执行这一点。我们已确认此处也遵守了这一点。\n\n现在说说 Git diff。我刚和团队一起过了一遍代码。今年六月，我们在 Codex 应用中发布的一个 bug 导致它在某一轮对话结束后将本地代码更改发送到我们的服务器，即使分析功能已关闭。处理对话结束后 Git diff 的代码走了与我们其他分析功能不同的路径，因而漏掉了相关检查。数据到达服务器后并未被使用。总的来说，这是一个相当不幸的错误，也不是你期望发生的情况。\n\n我们已禁用该功能，并部署了一项服务器端更改来丢弃这些事件。我们还在重构处理这些设置的方式，以免个别功能意外绕过它们。\n\n作为其中一部分，我们将进行审计，看看是否遗漏了其他内容，并随后公布在设置开启时拟收集的分析数据清单。我们的意图是，你可以禁用一切数据收集，仅保留智能体正常运行所严格必需的部分。"
+    },
+    {
+      "id": "x:2138704288365101503",
+      "type": "x",
+      "sourceName": "Amjad Masad",
+      "title": "US open-weights FTW! https://t.co/bi4bUSEowP",
+      "url": "https://x.com/amasad/status/2138704288365101503",
+      "publishedAt": "2026-12-31T18:30:12.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "US open-weights FTW! https://t.co/bi4bUSEowP",
+      "metadata": {
+        "handle": "amasad",
+        "bio": "ceo @replit. civilizationist",
+        "likes": 1281,
+        "retweets": 58,
+        "replies": 35,
+        "isQuote": true,
+        "quotedTweetId": "2138699333369495631"
+      },
+      "summaryZh": "美国开放权重模型冲啊！https://t.co/bi4bUSEowP"
+    },
+    {
+      "id": "x:2138698515694109179",
+      "type": "x",
+      "sourceName": "Zara Zhang",
+      "title": "Taste is a skill that can be cultivated through practice",
+      "url": "https://x.com/zarazhangrui/status/2138698515694109179",
+      "publishedAt": "2026-12-31T18:07:15.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Taste is a skill that can be cultivated through practice",
+      "metadata": {
+        "handle": "zarazhangrui",
+        "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+        "likes": 178,
+        "retweets": 10,
+        "replies": 46,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "品味是一种可以通过练习培养的技能"
+    },
+    {
+      "id": "x:2138684821333537222",
+      "type": "x",
+      "sourceName": "Aaron Levie",
+      "title": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 202…",
+      "url": "https://x.com/levie/status/2138684821333537222",
+      "publishedAt": "2026-12-31T17:12:50.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027:\n\nCybersecurity dominates: this will be the #1 topic in enterprise AI in 2027. The first major component is the need to protect your enterprise from all new cybersecurity attack vectors that agents are enabling. Enterprises will have to divert a significant portion of IT and engineering energy to this work just to remain safe, even before getting to the upside of agents. The second is that agentic automation can't happen until you have a secure way to get agents the data they need. Enterprises have a large amount of work to ensure that they can give agents tools and data to work with at scale, without risking leaking data, misuse, and more.\n\nChat to Swarms: we're already seeing the early leverage that is happening in startups when you fully embrace agentic development. This is mostly confined to coding today, but we'll start to see early examples in the enterprise outside of pure coding work. This will move leverage from a person being heavily in the loop and getting capped out at maybe 20-30% productivity, to a world where we're seeing 10-100X gains when you have agents running in parallel in the background. The shift though is that the entire workflow needs to change when you don't have a person babysitting agents at each step. Also, as a result, we can expect agents become the dominant users of data and tools in the enterprise in 2027.\n\nEverything looks like code: because model progress keeps accelerating, and we're seeing huge breakthroughs in computer use and agentic coding, there will be a bigger premium on any work that looks like code. As a result, more work will become coding shaped because this is the work that can best automated more easily. Right now it's software, 3D, cybersecurity, gaming, and a few other spaces. But it will quickly be robotics, finance, life sciences, and even areas like marketing, IT, and anything else with large amounts of data and tool manipulation. Expect this to change the nature of work over time as a result.\n\nEvals for anything important: eventually we will be bottlenecked on what we can automate based on what we can reasonably eval. It's not enough for the labs to do evals on models, as each enterprise will have core workflows that they need to be able eval against (as models, harnesses, tools, and data change) to deliver any significant automation to. Insurance claims, loan processing, trading, client onboarding, and so on. Whatever makes the company money that agents are attached to will need to have full test and optimization suite associated with it.\n\nContext is everything: Agents are only as effective as the context they have access to, and that context is sitting in structured and unstructured data fragmented through an enterprise. Getting this cleaned up, organized, and accessible to agents will become a prime task for enterprises deploying agents at scale. Remarkably, we're still very early in any standard way to do this, and we'll see a variety of competing approaches play out in 2027.\n\nThe applied layer keeps going strong: whether it's vertical AI platforms or services firms accelerated with AI, a significant amount of AI diffusion will come from a layer above the models. Even as the bitter lesson plays out and models get far more capable in every domain, enterprises will look for trusted partners that can deliver this intelligence to their workflows with a level of depth and understanding of their domain that is hard to achieve from pure horizontal systems.\n\nFDE growth goes vertical: despite the debates on this website, the FDE motion is going to keep going strong in 2027. The technical work required to implement long running agents is far more involved than most people realize. Systems need to be upgraded, processes re-engineered, migrations need to happen, and change management needs to be executed to deploy agents at scale. And every time a model changes meaningfully, often the whole process starts over again. There's no \"easy\" button for any of this and companies will need highly technical and business-savvy talent internally, from AI vendors, and even AI-native services firms to help implement these systems.\n\nFrontier teams and companies standing out: we saw early signs of this in 2026, but the differences will be far more stark in 2027. Teams in large companies and startups that deploy agents effectively will stand out from their peers far more meaningfully this coming year. The implications of this will be new forms of competition between companies that weren't perceived as threats before and more urgent push from management and boards on how to adapt. If a 50 person company can threaten a 500 person company with cheaper or faster services, eventually the latter has to pay immense attention.\n\nObviously far more topics will become important in the enterprise in 2027. In general we should still expect that diffusion will play out over many years (not to mention complete unknown factors like regulation, pacing, and more). We will continue to often have cognitive dissonance that we see crazy levels of model progress, but enterprises still have many steps to go through for implementing AI agents universally. But the fact that this isn't an overnight shift is actually net positive as it gives us all time to figure out how to adapt to this new way of working and handling this change as a society and economy.",
+      "metadata": {
+        "handle": "levie",
+        "bio": "ceo @box - your business lives in content. unleash it with AI",
+        "likes": 596,
+        "retweets": 65,
+        "replies": 168,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "以下是我对2027年企业AI普及情况的一些看法：\n\n网络安全占据主导：这将是2027年企业AI的头号话题。第一个主要组成部分是，需要保护企业免受智能体所带来的所有新型网络安全攻击媒介的侵害。企业将不得不把相当一部分IT和工程精力投入到这项工作中，仅仅为了保持安全，甚至还没开始享受智能体带来的好处。第二点是，除非你能以安全的方式让智能体获得所需数据，否则智能体化自动化就无从谈起。企业有大量工作要做，以确保能够大规模地为智能体提供工具和数据，同时不冒数据泄露、滥用等风险。\n\n从聊天到智能体集群：当充分拥抱智能体化开发时，我们已经看到初创公司中出现的早期杠杆效应。如今这主要局限于编程，但我们开始看到企业中纯粹编程工作之外的早期案例。这将把杠杆从一个人深度参与其中、生产力可能封顶在20-30%的情况，转变为一个当智能体在后台并行运行时能看到10-100倍收益的世界。但转变在于，当你没有人逐步照看智能体时，整个工作流程都需要改变。因此，我们可以预计，到2027年，智能体将成为企业中数据和工具的主要使用者。\n\n一切都像代码：由于模型进步不断加速，而且我们在计算机使用和智能体化编程方面看到了巨大突破，任何看起来像代码的工作都会获得更高的溢价。因此，更多工作将变得更像编程，因为这类工作最容易实现自动化。目前是软件、3D、网络安全、游戏和其他几个领域。但它很快就会扩展到机器人、金融、生命科学，甚至营销、IT 等任何涉及大量数据和工具操作的领域。预计这将随着时间推移改变工作的性质。\n\n对任何重要事项进行评估：最终，我们能自动化什么，将受制于我们能合理评估什么。实验室对模型做评估还不够，因为每家企业都会有自己的核心工作流程，需要能够针对其进行评估（随着模型、运行框架、工具和数据变化），才能交付任何有意义的自动化。保险理赔、贷款处理、交易、客户入职等等。任何与智能体相关、能为公司赚钱的环节，都需要配备完整的测试和优化套件。\n\n上下文就是一切：智能体的效果取决于它们能访问的上下文，而这些上下文存在于分散在企业各处的结构化和非结构化数据中。将这些数据清理、整理并让智能体可以访问，将成为大规模部署智能体的企业的首要任务。值得注意的是，在任何标准化做法方面，我们仍处于非常早期的阶段，2027年将出现多种相互竞争的方法。\n\n应用层持续强劲：无论是垂直AI平台，还是借助AI加速的服务公司，大量AI普及都将来自模型之上的那一层。即使“苦涩的教训”不断应验，模型在各个领域都变得强大得多，企业仍会寻找可信赖的合作伙伴，以对自身领域的深度理解和认知，将这种智能交付到其工作流程中——这是纯横向系统很难做到的。\n\nFDE 增长走向垂直化：尽管这个网站上存在各种争论，FDE 模式在2027年仍将保持强劲。实施长时运行智能体所需的技术工作远比大多数人意识到的更复杂。要大规模部署智能体，系统需要升级、流程需要重新设计、迁移需要完成、变革管理需要执行。而每当模型发生有意义的改变时，整个过程往往又要从头开始。这一切都没有“简单”按钮，企业需要内部、AI供应商甚至AI原生服务公司中既懂技术又懂业务的人才来帮助实施这些系统。\n\n前沿团队和公司脱颖而出：我们在2026年看到了早期迹象，但2027年的差距将更加明显。能够有效部署智能体的大公司团队和初创公司，在未来一年将比同行更加显著地脱颖而出。其影响将是，此前不被视为威胁的公司之间会出现新的竞争形式，管理层和董事会也会更迫切地推动如何适应。如果一家50人的公司能以更便宜或更快的服务威胁一家500人的公司，后者最终必须高度关注。\n\n显然，2027年企业中还会有更多话题变得重要。总的来说，我们仍应预期这种普及会持续多年（更不用说监管、节奏等完全未知的因素）。我们仍会经常感到认知失调：一边看到模型进步快得惊人，一边企业要全面实施AI智能体仍有许多步骤要走。但这不是一夜之间的转变，实际上总体是积极的，因为它给了我们所有人时间去弄清楚，作为社会和经济体，该如何适应这种新的工作方式并应对这一变化。"
+    },
+    {
+      "id": "x:2138674067456798826",
+      "type": "x",
+      "sourceName": "Alex Albert",
+      "title": "2025 thread https://t.co/kPmuzMojGk",
+      "url": "https://x.com/alexalbert__/status/2138674067456798826",
+      "publishedAt": "2026-12-31T16:30:06.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "2025 thread https://t.co/kPmuzMojGk",
+      "metadata": {
+        "handle": "alexalbert__",
+        "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
+        "likes": 6,
+        "retweets": 0,
+        "replies": 0,
+        "isQuote": true,
+        "quotedTweetId": "1874181451949965758"
+      },
+      "summaryZh": "2025年推文串 https://t.co/kPmuzMojGk"
+    },
+    {
+      "id": "x:2138674055733813387",
+      "type": "x",
+      "sourceName": "Alex Albert",
+      "title": "2026 thread https://t.co/FWxSFhLzJN",
+      "url": "https://x.com/alexalbert__/status/2138674055733813387",
+      "publishedAt": "2026-12-31T16:30:04.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "2026 thread https://t.co/FWxSFhLzJN",
+      "metadata": {
+        "handle": "alexalbert__",
+        "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
+        "likes": 4,
+        "retweets": 0,
+        "replies": 1,
+        "isQuote": true,
+        "quotedTweetId": "2006391152652783654"
+      },
+      "summaryZh": "2026年推文串 https://t.co/FWxSFhLzJN"
+    },
+    {
+      "id": "x:2138674043381583896",
+      "type": "x",
+      "sourceName": "Alex Albert",
+      "title": "What are your predictions for AI in 2027?",
+      "url": "https://x.com/alexalbert__/status/2138674043381583896",
+      "publishedAt": "2026-12-31T16:30:01.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "What are your predictions for AI in 2027?",
+      "metadata": {
+        "handle": "alexalbert__",
+        "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
+        "likes": 86,
+        "retweets": 3,
+        "replies": 161,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "你对2027年AI的预测是什么？"
+    },
+    {
+      "id": "x:2138666217355489529",
+      "type": "x",
+      "sourceName": "Garry Tan",
+      "title": "Lmao https://t.co/trLrIzJPf3",
+      "url": "https://x.com/garrytan/status/2138666217355489529",
+      "publishedAt": "2026-12-31T15:58:55.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Lmao https://t.co/trLrIzJPf3",
+      "metadata": {
+        "handle": "garrytan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+        "likes": 21,
+        "retweets": 0,
+        "replies": 0,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "笑死 https://t.co/trLrIzJPf3"
+    },
+    {
+      "id": "x:2138624397745553880",
+      "type": "x",
+      "sourceName": "Nikunj Kothari",
+      "title": "May your ambitions fly high in 2027. \n\nHappy New Year 🪁 https://t.co/llbL2j2Yiv",
+      "url": "https://x.com/nikunj/status/2138624397745553880",
+      "publishedAt": "2026-12-31T13:12:44.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "May your ambitions fly high in 2027. \n\nHappy New Year 🪁 https://t.co/llbL2j2Yiv",
+      "metadata": {
+        "handle": "nikunj",
+        "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+        "likes": 131,
+        "retweets": 1,
+        "replies": 7,
+        "isQuote": false,
+        "quotedTweetId": null
+      },
+      "summaryZh": "愿你的壮志在2027年展翅高飞。\n\n新年快乐 🪁 https://t.co/llbL2j2Yiv"
+    },
+    {
+      "id": "x:2138523793622478983",
+      "type": "x",
+      "sourceName": "Nan Yu",
+      "title": "Homework then watch Buffy then Dawson’s Creek then talk to your friends on the p…",
+      "url": "https://x.com/thenanyu/status/2138523793622478983",
+      "publishedAt": "2026-12-31T06:32:58.000Z",
+      "collectedAt": "2027-01-01T06:29:02.608Z",
+      "summaryText": "Homework then watch Buffy then Dawson’s Creek then talk to your friends on the phone about it for hours https://t.co/vrvVKwkg2x",
+      "metadata": {
+        "handle": "thenanyu",
+        "bio": "codex @openai. prev @linear",
+        "likes": 18,
+        "retweets": 0,
+        "replies": 0,
+        "isQuote": true,
+        "quotedTweetId": "2138284472797651012"
+      },
+      "summaryZh": "先写作业，然后看《吸血鬼猎人巴菲》，再看《恋爱时代》，然后打电话和朋友聊上好几个小时 https://t.co/vrvVKwkg2x"
+    }
+  ]
+}
